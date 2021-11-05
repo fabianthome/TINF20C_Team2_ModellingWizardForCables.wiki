@@ -1,0 +1,76 @@
+# 1. Introduction
+
+The goal of this project is to develop a web-based application which allows the user to easily configure cables, add
+device interfaces, ports, and data attachments using a user-friendly GUI. AutomationML packages corresponding to the
+rules for AML component models are to be created as file output.
+
+## 1.1. Glossary
+
+**AML**     Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
+
+**AML DD**  AML Device Description
+
+**AMLX**    AML Package
+
+**GUI**     Graphical User Interface
+
+# 2. System Overview
+
+The system will work by providing users a GUI within which they can configure the properties of cable. For that, the
+user will be presented with different connector types and various other attributes to select. Upon request, the
+application will parse these desired properties to an AutomationML file.
+
+## 2.1. System Environment
+
+The modelling wizard for cable-models is accessible through the Angular front-end within the website of the cable online
+shop. The user can export the configuration, he made, to an AutomationML file. This export alongside other logic, is
+handled by a backend (C#, Node.js ?).
+
+## 2.2. Software Environment
+
+The application relies on the framework [Angular](https://angular.io/), which uses the back-end JavaScript runtime
+environment [Node.js](https://nodejs.org/). When the application running, the user can access the GUI with any browser
+supporting the [HTML 5 standard](https://html.spec.whatwg.org/multipage/).
+
+## 2.3. Quality Goals
+
+The primary goal of this system is to surpass the solutions of other cable online shops. In order to archive this,
+different criteria of goals are considered. These include:
+
+### 2.3.1 Usability
+
+As usability is a key aspect for this software, the GUI is needed to ensure a pleasant experience, as well as an
+effective and efficient workflow. An intuitive layout with simple controls is therefore very important. The system
+should also simplify as many work steps for the user as possible without reducing the user's options in cable
+properties. A visual attractiveness within the design should provide a pleasant user experience.
+
+### 2.3.2 Functionality
+
+The export of the configuration to an AutomationML file, should allow for better storage and exchange of these
+configurations between systems and stakeholders. Because AML is an open standard, this export would enable a better
+distribution of cable-configurations within the industry.
+
+### 2.3.3 Maintainability
+
+Because every system needs maintenance, a major focus of this project lies within dividing the system into maintainable
+modules. Dividing the software into smaller modules should help to make the software easier to analyse, maintain and
+modify.
+
+# 3. Architectural Concept (Tim)
+
+<!--
+Ich hatte eine Skizze gemacht, wie ich mir die Architektur vorstellen könnte, bin mir halt nicht sicher, ob sich
+das auch so umsetzen lässt, weil ja noch unklar ist wie wir die AML Dateien erstellen.
+(Würde das später mit drawio gescheit machen ^^) - Thorsten
+-->
+![Skizze](skizze.jpg)
+
+# 4. System Design (Max)
+
+![System Design](system-design.png)
+
+# 5. Subsystem Specification (Tim)
+
+# 6. Technical Concepts (Thorsten)
+
+<!-- kommt noch ^^ -->
