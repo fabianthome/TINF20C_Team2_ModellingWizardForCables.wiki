@@ -73,11 +73,6 @@ modify.
 
 # 3. Architectural Concept (Tim)
 
-<!--
-Ich hatte eine Skizze gemacht, wie ich mir die Architektur vorstellen könnte, bin mir halt nicht sicher, ob sich
-das auch so umsetzen lässt, weil ja noch unklar ist wie wir die AML Dateien erstellen.
-(Würde das später mit drawio gescheit machen ^^) - Thorsten
--->
 ![Skizze](skizze.jpg)
 
 # 4. System Design (Max)
@@ -87,5 +82,3 @@ das auch so umsetzen lässt, weil ja noch unklar ist wie wir die AML Dateien ers
 # 5. Subsystem Specification (Tim)
 
 # 6. Technical Concepts (Thorsten)
-
-<!-- kommt noch ^^ -->
