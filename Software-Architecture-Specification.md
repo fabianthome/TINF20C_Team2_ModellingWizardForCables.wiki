@@ -8,21 +8,21 @@
     + [2.3.1 Usability](#231-usability)
     + [2.3.2 Functionality](#232-functionality)
     + [2.3.3 Maintainability](#233-maintainability)
-- [3. Architectural Concept](#3-architectural-concept--tim-)
+- [3. Architectural Concept](#3-architectural-concept)
 - [4. System Design](#4-system-design--max-)
-- [5. Subsystem Specification](#5-subsystem-specification--tim-)
-- [6. Technical Concepts](#6-technical-concepts--thorsten-)
-  * [6.1. Persistence]
-  * [6.2. User Interface]
-  * [6.3. Ergonomics]
-  * [6.4. Communication with other IT-Systems]
-  * [6.5. Deployment]
-  * [6.6. Data Validation]
-  * [6.7. Exception Handling]
-  * [6.8. Logging]
-  * [6.9. Internationalisation]
-  * [6.10. Testability]
-  * [6.11. Availability]
+- [5. Subsystem Specification](#5-subsystem-specification)
+- [6. Technical Concepts](#6-technical-concepts)
+  * [6.1. Persistence](#61-persistence)
+  * [6.2. User Interface](#62-user-interface)
+  * [6.3. Ergonomics](#63-ergonomics)
+  * [6.4. Communication with other IT-Systems](#64-communication-with-other-it-systems)
+  * [6.5. Deployment](#65-deployment)
+  * [6.6. Data Validation](#66-data-validation)
+  * [6.7. Exception Handling](#67-exception-handling)
+  * [6.8. Logging](#68-logging)
+  * [6.9. Internationalisation](#69-internationalisation)
+  * [6.10. Testability](#610-testability)
+  * [6.11. Availability](#611-availability)
 
 
 # 1. Introduction
