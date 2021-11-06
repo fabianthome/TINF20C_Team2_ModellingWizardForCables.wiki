@@ -1,4 +1,4 @@
-<small><b>Table of contents</b></small>
+### Table of Contents
 - [1. Introduction](#1-introduction)
   * [1.1. Glossary](#11-glossary)
 - [2. System Overview](#2-system-overview)
