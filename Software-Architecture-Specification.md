@@ -12,6 +12,18 @@
 - [4. System Design](#4-system-design--max-)
 - [5. Subsystem Specification](#5-subsystem-specification--tim-)
 - [6. Technical Concepts](#6-technical-concepts--thorsten-)
+  * [6.1. Persistence]
+  * [6.2. User Interface]
+  * [6.3. Ergonomics]
+  * [6.4. Communication with other IT-Systems]
+  * [6.5. Deployment]
+  * [6.6. Data Validation]
+  * [6.7. Exception Handling]
+  * [6.8. Logging]
+  * [6.9. Internationalisation]
+  * [6.10. Testability]
+  * [6.11. Availability]
+
 
 # 1. Introduction
 
