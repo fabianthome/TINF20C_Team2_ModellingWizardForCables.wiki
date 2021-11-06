@@ -81,11 +81,13 @@ modify.
 
 # 5. Subsystem Specification (Tim)
 
-# 6. Technical Concepts
+# 6. Technical Concepts (Thorsten)
 
 ## 6.1. Persistence
 
 ## 6.2. User Interface
+
+The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select from connector types and cable properties and then download the product data in the form of an AML file.
 
 ## 6.3. Ergonomics
 
