@@ -73,7 +73,7 @@ modify.
 
 # 3. Architectural Concept (Tim)
 
-![Skizze](skizze.jpg)
+![Architecture diagram](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/dev/PROJECT/SAS/architecture.png)
 
 # 4. System Design (Max)
 
