@@ -81,4 +81,36 @@ modify.
 
 # 5. Subsystem Specification (Tim)
 
-# 6. Technical Concepts (Thorsten)
+# 6. Technical Concepts
+
+6.1. Persistence
+
+6.2. User Interface
+
+6.3. Ergonomics
+
+6.4. Communication with other IT-Systems
+
+The software currently does not require communication with external IT-Systems. Developers can integrate the application into other websites.
+
+6.5. Deployment
+
+6.6. Data Validation
+
+Data validation is guaranteed by only providing the user valid cable properties to choose from.
+
+6.7. Exception Handling
+
+6.8. Logging
+
+6.9. Internationalisation
+
+The language used within the GUI as well as the manual and readme files is english. Other languages are not supported.
+
+6.10. Testability
+
+The software is composed of different modules. These modules are tested separately. The system tests the system test plan will provice more information and the system test report will contain the results.
+
+6.11. Availability
+
+The software is only distributed on Github
