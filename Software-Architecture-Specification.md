@@ -109,13 +109,19 @@ The software currently does not require communication with external IT-Systems. 
 
 ## 6.5. Deployment
 
+To deploy the application, the contents production build directory must be moved to a web server. Because these files are static, they can be hosted on any web server capable of serving files, such as Node.js, Java, or .NET.
+
 ## 6.6. Data Validation
 
 Data validation is guaranteed by only providing the user valid cable properties to choose from.
 
 ## 6.7. Exception Handling
 
+If unexpected exceptions are thrown, its stack trace will be written out in order to allow finding and resolving the issue in future builds.
+
 ## 6.8. Logging
+
+The application generates log files while running. These logs contain relevant information about occuring events within the application combined with timestamps.
 
 ## 6.9. Internationalisation
 
