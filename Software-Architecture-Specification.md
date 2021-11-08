@@ -1,33 +1,33 @@
 ### Table of Contents
 
 - [1. Introduction](#1-introduction)
-  - [1.1. Glossary](#11-glossary)
+    - [1.1. Glossary](#11-glossary)
 - [2. System Overview](#2-system-overview)
-  - [2.1. System Environment](#21-system-environment)
-  - [2.2. Software Environment](#22-software-environment)
+    - [2.1. System Environment](#21-system-environment)
+    - [2.2. Software Environment](#22-software-environment)
 - [3. Quality Concept](#3-quality-concept)
-  - [3.1. Functionality](#31-functionality)
-  - [3.2. Maintainability](#32-maintainability)
-  - [3.3. Usability Concept](#33-usability-concept)
+    - [3.1. Functionality](#31-functionality)
+    - [3.2. Maintainability](#32-maintainability)
+    - [3.3. Usability Concept](#33-usability-concept)
 - [4. Architectural Concept](#4-architectural-concept)
 - [5. System Design](#5-system-design)
 - [6. Subsystem Specification](#6-subsystem-specification)
-  - [6.1. MOD.001 Graphical User Interface (GUI)](#61-mod001-graphical-user-interface-gui)
-  - [6.2. MOD.002 Controller](#62-mod002-controller)
-  - [6.3. MOD.003 AML-Serializer](#63-mod003-aml-serializer)
-  - [6.4. MOD.004 Logger](#64-mod004-logger)
+    - [6.1. MOD.001 Graphical User Interface (GUI)](#61-mod001-graphical-user-interface-gui)
+    - [6.2. MOD.002 Controller](#62-mod002-controller)
+    - [6.3. MOD.003 AML-Serializer](#63-mod003-aml-serializer)
+    - [6.4. MOD.004 Logger](#64-mod004-logger)
 - [7. Technical Concepts](#7-technical-concepts)
-  - [7.1. Persistence](#71-persistence)
-  - [7.2. User Interface](#72-user-interface)
-  - [7.3. Ergonomics](#73-ergonomics)
-  - [7.4. Communication with other IT-Systems](#74-communication-with-other-it-systems)
-  - [7.5. Deployment](#75-deployment)
-  - [7.6. Data Validation](#76-data-validation)
-  - [7.7. Exception Handling](#77-exception-handling)
-  - [7.8. Logging](#78-logging)
-  - [7.9. Internationalisation](#79-internationalisation)
-  - [7.10. Testability](#710-testability)
-  - [7.11. Availability](#711-availability)
+    - [7.1. Persistence](#71-persistence)
+    - [7.2. User Interface](#72-user-interface)
+    - [7.3. Ergonomics](#73-ergonomics)
+    - [7.4. Communication with other IT-Systems](#74-communication-with-other-it-systems)
+    - [7.5. Deployment](#75-deployment)
+    - [7.6. Data Validation](#76-data-validation)
+    - [7.7. Exception Handling](#77-exception-handling)
+    - [7.8. Logging](#78-logging)
+    - [7.9. Internationalisation](#79-internationalisation)
+    - [7.10. Testability](#710-testability)
+    - [7.11. Availability](#711-availability)
 
 # 1. Introduction
 
@@ -87,25 +87,58 @@ modify.
 
 ## 3.3. Usability Concept
 
-As usability is a key aspect for this software, the GUI is needed to ensure a pleasant experience, as well as an
-effective and efficient workflow. An intuitive layout with simple controls is therefore very important. The system
-should also simplify as many work steps for the user as possible without reducing the user's options in cable
-properties. A visual attractiveness within the design should provide a pleasant user experience.
+The usability of the application is the main factor that determines whether users will consider it worth using. In order
+to assure usability, the following criteria are to be considered and maintained:
+
+- **Intuitiveness**: The user should not require training or much experience with the application in order to understand
+  and use it. Thus, the layout and features should be self-explanatory.
+
+- **Efficiency**: The application should enable users to achieve high productivity when used. Therefore, the application
+  should require low amount of steps to be taken in order for the user to reach a desired result. Additionally, it
+  should provide powerful features that make skipping trivial work possible.
+
+- **Reliability**: The application should also have a low error rate, so users can trust it to produce the correct
+  results consistently. Additionally, it should aid users in avoiding mistakes enable them to fix occurring mistakes
+  quickly.
+
+- **Satisfaction**: The application should feel pleasant to use and get users to subjectively determine that they like
+  it.
+
+It is critical that these characteristics are incorporated within the application, however, they must be balanced and
+compromised between them have to be made, while the functionality of the application has to be maintained.
+
+In order for the GUI to maintain these characteristics, the following guidelines are taken into consideration.
+
+- **Appearance**: The GUI should feature a pleasant color palette, featuring a soft primary and matching secondary
+  color, as well as a vibrant accent color for highlighting. Additional colors are generally to be avoided, but may be
+  used to signal special meaning, such as green for success and red for warnings.
+
+- **Consistency**: The GUI should use the same color palette across all of its elements and display elements objects in
+  similar ways. Likewise, elements that look similar should behave similarly.
+
+- **Simplicity**: The GUI should always contain a limited about of elements at one time to allow the user to quickly
+  recognize the displayed elements and their functionality. Different parts of the GUI should be accessible with few and
+  non-convoluted steps.
+
+- **Expressiveness**: Texts should generally be kept short and concise in order to convey meaning quickly. When
+  possible, expressive icons should be used to convey meaning visually. Elements representing physical objects should
+  contain images displaying that object. Special elements, such as input fields, should be marked in a special manner to
+  easily distinguish them.
 
 # 4. Architectural Concept
 
-Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.<br>
+Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and
+contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.<br>
 
-![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)<br>
+![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)
 
-The controller is the main control unit. It is responsible for the communication with the GUI and the external systems added. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration of additional functions like listing or loading AMLX packages.
+The controller is the main control unit. It is responsible for the communication with the GUI and the external systems
+added. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration
+of additional functions like listing or loading AMLX packages.
 
 # 5. System Design
 
-![System Design](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/System_Design.png)
-
-The system of the modelling wizard for cable-models is characterized by its web-GUI for cable online-shops. This web-GUI is implemented with ANGULAR. 
-The users use to the system for configuration of their cables within the browser interface. Afterwards they can download the current configuration in form of an AutomationML-package that applies to the rules for AML-Component models (AML-DDs).
+![System Design](system-design.png)
 
 # 6. Subsystem Specification
 
@@ -137,7 +170,8 @@ Module documentation | t.b.d.
 
 ## 6.3. MOD.003 AML Serializer
 
-The serializer converts the information about a particular cable in the database into a AutomationML-compliant format and transfer that data to the controller.
+The serializer converts the information about a particular cable in the database into a AutomationML-compliant format
+and transfer that data to the controller.
 
 <MOD.003> | AML Serializer
 --- | ---
@@ -150,7 +184,8 @@ Module documentation | t.b.d.
 
 ## 6.4. MOD.004 Logger
 
-The Logging module provides the logic for logging the systems status and the current state of <br>conversion. This information will help the users to understand the converting process and achieve error information if necessary.
+The Logging module provides the logic for logging the systems status and the current state of <br>conversion. This
+information will help the users to understand the converting process and achieve error information if necessary.
 
 <MOD.004> | Logger
 --- | ---
