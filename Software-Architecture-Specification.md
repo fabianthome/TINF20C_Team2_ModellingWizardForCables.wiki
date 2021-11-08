@@ -105,17 +105,17 @@ modify.
 System requirements covered |
 Services |
 Interfaces |
-Storage Location |
+Storage Location | SOURCE/app/
 Module documentation |
 
 ## 5.2. MOD.002 Controller
 
-<MOD.002> |  Controller
+<MOD.002> | Controller
 --- | ---
 System requirements covered |
 Services |
 Interfaces |
-Storage Location |
+Storage Location | SOURCE/app/controller/
 Module documentation |
 
 ## 5.3. MOD.003 AML Serializer
@@ -125,7 +125,7 @@ Module documentation |
 System requirements covered |
 Services |
 Interfaces |
-Storage Location |
+Storage Location | SOURCE/app/aml-serializer/
 Module documentation |
 
 ## 5.4. MOD.004 Logger
@@ -135,7 +135,7 @@ Module documentation |
 System requirements covered |
 Services |
 Interfaces |
-Storage Location |
+Storage Location | SOURCE/app/logger/
 Module documentation |
 
 # 6. Technical Concepts
