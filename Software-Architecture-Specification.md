@@ -94,7 +94,7 @@ modify.
 
 # 3. Architectural Concept
 
-![Architecture diagram](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/dev/PROJECT/SAS/architecture.png)
+![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/tree/master/PROJECT/Git/Architectural Concept.png)
 
 # 4. System Design (Max)
 
