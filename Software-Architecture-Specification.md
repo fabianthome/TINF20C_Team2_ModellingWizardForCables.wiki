@@ -104,6 +104,9 @@ The controller is the main control unit. It is responsible for the communication
 
 ![System Design](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/System_Design.png)
 
+The system of the modelling wizard for cable-models is characterized by its web-GUI for cable online-shops. This web-GUI is implemented with ANGULAR. 
+The users use to the system for configuration of their cables within the browser interface. Afterwards they can download the current configuration in form of an AutomationML-package that applies to the rules for AML-Component models (AML-DDs).
+
 # 6. Subsystem Specification
 
 ## 6.1. MOD.001 Graphical User Interface (GUI)
