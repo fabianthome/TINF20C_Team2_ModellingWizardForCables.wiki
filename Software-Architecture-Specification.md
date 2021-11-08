@@ -37,6 +37,8 @@ rules for AML component models are to be created as file output.
 
 **AML**     Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
 
+**Angular** Angular is an open-source web application framework based on TypeScript.
+
 **HTML**    HyperText Markup Language is the standard language for documents meant to be displayed in browsers.
 
 **GUI**     Graphical User Interface.
