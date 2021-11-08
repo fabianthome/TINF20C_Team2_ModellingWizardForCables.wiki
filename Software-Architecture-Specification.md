@@ -105,7 +105,6 @@ modify.
 System requirements covered |
 Services |
 Interfaces |
-External Data |
 Storage Location |
 Module documentation |
 
@@ -116,7 +115,6 @@ Module documentation |
 System requirements covered |
 Services |
 Interfaces |
-External Data |
 Storage Location |
 Module documentation |
 
@@ -127,7 +125,6 @@ Module documentation |
 System requirements covered |
 Services |
 Interfaces |
-External Data |
 Storage Location |
 Module documentation |
 
@@ -138,7 +135,6 @@ Module documentation |
 System requirements covered |
 Services |
 Interfaces |
-External Data |
 Storage Location |
 Module documentation |
 
