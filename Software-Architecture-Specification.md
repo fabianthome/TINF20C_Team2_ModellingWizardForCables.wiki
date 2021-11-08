@@ -92,7 +92,7 @@ Because every system needs maintenance, a major focus of this project lies withi
 modules. Dividing the software into smaller modules should help to make the software easier to analyse, maintain and
 modify.
 
-# 3. Architectural Concept (Tim)
+# 3. Architectural Concept
 
 ![Architecture diagram](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/dev/PROJECT/SAS/architecture.png)
 
@@ -100,47 +100,59 @@ modify.
 
 ![System Design](system-design.png)
 
-# 5. Subsystem Specification (Tim)
+# 5. Subsystem Specification
 
 ## 5.1. MOD.001 Graphical User Interface (GUI)
 
+This module specifies and implements the graphical user interface and manages all possible in- and outputs.
+
 <MOD.001> | Graphical User Interface (GUI)
 --- | ---
-System requirements covered |
-Services |
-Interfaces |
+System requirements covered | /LF ???
+Services | - Handle user session login <br>- Handle the user input <br>- View existing cable model files <br>- Download specific cable information as separate file <br>- Display all possible outputs, including any kind of occurring exceptions
+Interfaces | ---
+External Data | - Logging
 Storage Location | src/app/
-Module documentation |
+Module documentation | t.b.d
 
 ## 5.2. MOD.002 Controller
 
+The controller manages incoming request and the conversation between the user and the database.
+
 <MOD.002> | Controller
 --- | ---
-System requirements covered |
-Services |
-Interfaces |
+System requirements covered | /LF ???
+Services | - Check user authentication <br>- React to the GUI requests and pull the predetermined files
+Interfaces | ---
+External Data | ---
 Storage Location | src/app/controller/
-Module documentation |
+Module documentation | t.b.d
 
 ## 5.3. MOD.003 AML Serializer
 
+The serializer converts the information about a particular cable in the database into a AutomationML-compliant format and transfer that data to the controller.
+
 <MOD.003> | AML Serializer
 --- | ---
-System requirements covered |
-Services |
-Interfaces |
+System requirements covered | /LF ???
+Services | - Convert cable information to file <br>- Provide structured AML packages 
+Interfaces | ---
+External Data | ---
 Storage Location | src/app/aml-serializer/
-Module documentation |
+Module documentation | t.b.d
 
 ## 5.4. MOD.004 Logger
 
+The Logging module provides the logic for logging the systems status and the current state of <br>conversion. This information will help the users to understand the converting process and achieve error information if necessary.
+
 <MOD.004> | Logger
 --- | ---
-System requirements covered |
-Services |
-Interfaces |
-Storage Location | src/app/logger/
-Module documentation |
+System requirements covered | /LF ???
+Services | - Implementing a logger based on the interface for the GUI tool 
+Interfaces | ---
+External Data | - Log files
+Storage Location | src/app/aml-serializer/
+Module documentation | t.b.d
 
 # 6. Technical Concepts
 
