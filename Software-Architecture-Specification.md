@@ -1,29 +1,29 @@
 ### Table of Contents
+
 - [1. Introduction](#1-introduction)
-  * [1.1. Glossary](#11-glossary)
+    * [1.1. Glossary](#11-glossary)
 - [2. System Overview](#2-system-overview)
-  * [2.1. System Environment](#21-system-environment)
-  * [2.2. Software Environment](#22-software-environment)
-  * [2.3. Quality Goals](#23-quality-goals)
-    + [2.3.1 Usability](#231-usability)
-    + [2.3.2 Functionality](#232-functionality)
-    + [2.3.3 Maintainability](#233-maintainability)
+    * [2.1. System Environment](#21-system-environment)
+    * [2.2. Software Environment](#22-software-environment)
+    * [2.3. Quality Goals](#23-quality-goals)
+        + [2.3.1 Usability](#231-usability)
+        + [2.3.2 Functionality](#232-functionality)
+        + [2.3.3 Maintainability](#233-maintainability)
 - [3. Architectural Concept](#3-architectural-concept)
-- [4. System Design](#4-system-design--max-)
+- [4. System Design](#4-system-design)
 - [5. Subsystem Specification](#5-subsystem-specification)
 - [6. Technical Concepts](#6-technical-concepts)
-  * [6.1. Persistence](#61-persistence)
-  * [6.2. User Interface](#62-user-interface)
-  * [6.3. Ergonomics](#63-ergonomics)
-  * [6.4. Communication with other IT-Systems](#64-communication-with-other-it-systems)
-  * [6.5. Deployment](#65-deployment)
-  * [6.6. Data Validation](#66-data-validation)
-  * [6.7. Exception Handling](#67-exception-handling)
-  * [6.8. Logging](#68-logging)
-  * [6.9. Internationalisation](#69-internationalisation)
-  * [6.10. Testability](#610-testability)
-  * [6.11. Availability](#611-availability)
-
+    * [6.1. Persistence](#61-persistence)
+    * [6.2. User Interface](#62-user-interface)
+    * [6.3. Ergonomics](#63-ergonomics)
+    * [6.4. Communication with other IT-Systems](#64-communication-with-other-it-systems)
+    * [6.5. Deployment](#65-deployment)
+    * [6.6. Data Validation](#66-data-validation)
+    * [6.7. Exception Handling](#67-exception-handling)
+    * [6.8. Logging](#68-logging)
+    * [6.9. Internationalisation](#69-internationalisation)
+    * [6.10. Testability](#610-testability)
+    * [6.11. Availability](#611-availability)
 
 # 1. Introduction
 
@@ -33,7 +33,8 @@ rules for AML component models are to be created as file output.
 
 ## 1.1. Glossary
 
-**.NET**    The .NET Framework is a software development and runtime environment developed by Microsoft for Microsoft Windows.
+**.NET**    The .NET Framework is a software development and runtime environment developed by Microsoft for Microsoft
+Windows.
 
 **AML**     Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
 
@@ -97,27 +98,78 @@ modify.
 
 # 5. Subsystem Specification (Tim)
 
-# 6. Technical Concepts (Thorsten)
+## 5.1. MOD.001 Graphical User Interface (GUI)
+
+<MOD.001> | Graphical User Interface (GUI)
+--- | ---
+System requirements covered |
+Services |
+Interfaces |
+External Data |
+Storage Location |
+Module documentation |
+
+## 5.2. MOD.002 Controller
+
+<MOD.002> |  Controller
+--- | ---
+System requirements covered |
+Services |
+Interfaces |
+External Data |
+Storage Location |
+Module documentation |
+
+## 5.3. MOD.003 AML Serializer
+
+<MOD.003> | AML Serializer
+--- | ---
+System requirements covered |
+Services |
+Interfaces |
+External Data |
+Storage Location |
+Module documentation |
+
+## 5.4. MOD.004 Logger
+
+<MOD.004> | Logger
+--- | ---
+System requirements covered |
+Services |
+Interfaces |
+External Data |
+Storage Location |
+Module documentation |
+
+# 6. Technical Concepts
 
 ## 6.1. Persistence
 
-The application does not require to store data between sessions. The data required for possible connectors and cable attributes is read but never modified by the application. The files containing this data can be manually edited to change the sortiment.
+The application does not require storing data between sessions. The data required for possible connectors and cable
+attributes is read but never modified by the application. The files containing this data can be manually edited to
+change the product range.
 
 ## 6.2. User Interface
 
-The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select from connector types and cable properties and then download the product data in the form of an AML file.
+The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select
+from connector types and cable properties and then download the product data in the form of an AML file.
 
 ## 6.3. Ergonomics
 
-It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively understands how to use it.
+It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes
+making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively
+understands how to use it.
 
 ## 6.4. Communication with other IT-Systems
 
-The software currently does not require communication with external IT-Systems. Developers can integrate the application into other websites.
+The software currently does not require communication with external IT-Systems. Developers can integrate the application
+into other websites.
 
 ## 6.5. Deployment
 
-To deploy the application, the contents production build directory must be moved to a web server. Because these files are static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
+To deploy the application, the content of production build directory must be moved to a web server. Because these files
+are static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
 
 ## 6.6. Data Validation
 
@@ -125,11 +177,13 @@ Data validation is guaranteed by only providing the user valid cable properties 
 
 ## 6.7. Exception Handling
 
-If unexpected exceptions arrise, its stack trace will be written out in order to allow finding and resolving the issue in future builds.
+If unexpected exceptions arise, its stack trace will be written out in order to allow finding and resolving the issue in
+future builds.
 
 ## 6.8. Logging
 
-The application generates log files while running. These logs contain relevant information about occuring events within the application combined with timestamps.
+The application generates log files while running. These logs contain relevant information about occurring events within
+the application combined with timestamps.
 
 ## 6.9. Internationalisation
 
@@ -137,8 +191,9 @@ The language used within the GUI as well as the manual and readme files is engli
 
 ## 6.10. Testability
 
-The software is composed of different modules. These modules are tested separately. The system tests the system test plan will provice more information and the system test report will contain the results.
+The software is composed of different modules. These modules are tested separately. The system tests the system test
+plan will provide more information, and the system test report will contain the results.
 
 ## 6.11. Availability
 
-The software is only distributed on Github.
+The software is only distributed on GitHub.
