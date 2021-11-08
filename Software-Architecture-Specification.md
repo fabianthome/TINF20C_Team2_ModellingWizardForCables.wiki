@@ -1,33 +1,33 @@
 ### Table of Contents
 
 - [1. Introduction](#1-introduction)
-    - [1.1. Glossary](#11-glossary)
+  - [1.1. Glossary](#11-glossary)
 - [2. System Overview](#2-system-overview)
-    - [2.1. System Environment](#21-system-environment)
-    - [2.2. Software Environment](#22-software-environment)
-    - [2.3. Quality Goals](#23-quality-goals)
-        - [2.3.1 Usability](#231-usability)
-        - [2.3.2 Functionality](#232-functionality)
-        - [2.3.3 Maintainability](#233-maintainability)
-- [3. Architectural Concept]()
-- [4. System Design]()
-- [5. Subsystem Specification]()
-    - [5.1. MOD.001 Graphical User Interface (GUI)](#51-mod001-graphical-user-interface-gui)
-    - [5.2. MOD.002 Controller](#52-mod002-controller)
-    - [5.3. MOD.003 AML-Serializer](#53-mod003-aml-serializer)
-    - [5.4. MOD.004 Logger](#54-mod004-logger)
-- [6. Technical Concepts](#6-technical-concepts)
-    - [6.1. Persistence](#61-persistence)
-    - [6.2. User Interface](#62-user-interface)
-    - [6.3. Ergonomics](#63-ergonomics)
-    - [6.4. Communication with other IT-Systems](#64-communication-with-other-it-systems)
-    - [6.5. Deployment](#65-deployment)
-    - [6.6. Data Validation](#66-data-validation)
-    - [6.7. Exception Handling](#67-exception-handling)
-    - [6.8. Logging](#68-logging)
-    - [6.9. Internationalisation](#69-internationalisation)
-    - [6.10. Testability](#610-testability)
-    - [6.11. Availability](#611-availability)
+  - [2.1. System Environment](#21-system-environment)
+  - [2.2. Software Environment](#22-software-environment)
+- [3. Quality Concept](#3-quality-concept)
+  - [3.1. Functionality](#31-functionality)
+  - [3.2. Maintainability](#32-maintainability)
+  - [3.3. Usability Concept](#33-usability-concept)
+- [4. Architectural Concept](#4-architectural-concept)
+- [5. System Design](#5-system-design)
+- [6. Subsystem Specification](#6-subsystem-specification)
+  - [6.1. MOD.001 Graphical User Interface (GUI)](#61-mod001-graphical-user-interface-gui)
+  - [6.2. MOD.002 Controller](#62-mod002-controller)
+  - [6.3. MOD.003 AML-Serializer](#63-mod003-aml-serializer)
+  - [6.4. MOD.004 Logger](#64-mod004-logger)
+- [7. Technical Concepts](#7-technical-concepts)
+  - [7.1. Persistence](#71-persistence)
+  - [7.2. User Interface](#72-user-interface)
+  - [7.3. Ergonomics](#73-ergonomics)
+  - [7.4. Communication with other IT-Systems](#74-communication-with-other-it-systems)
+  - [7.5. Deployment](#75-deployment)
+  - [7.6. Data Validation](#76-data-validation)
+  - [7.7. Exception Handling](#77-exception-handling)
+  - [7.8. Logging](#78-logging)
+  - [7.9. Internationalisation](#79-internationalisation)
+  - [7.10. Testability](#710-testability)
+  - [7.11. Availability](#711-availability)
 
 # 1. Introduction
 
@@ -68,31 +68,31 @@ The application relies on the framework [Angular](https://angular.io/), which us
 environment [Node.js](https://nodejs.org/). When the application running, the user can access the GUI with any browser
 supporting the [HTML 5 standard](https://html.spec.whatwg.org/multipage/).
 
-## 2.3. Quality Goals
+# 3. Quality Concept
 
 The primary goal of this system is to surpass the solutions of other cable online shops. In order to archive this,
 different criteria of goals are considered. These include:
 
-### 2.3.1 Usability
+## 3.1. Functionality
+
+The export of the configuration to an AutomationML file, should allow for better storage and exchange of these
+configurations between systems and stakeholders. Because AML is an open standard, this export would enable a better
+distribution of cable-configurations within the industry.
+
+## 3.2. Maintainability
+
+Because every system needs maintenance, a major focus of this project lies within dividing the system into maintainable
+modules. Dividing the software into smaller modules should help to make the software easier to analyze, maintain and
+modify.
+
+## 3.3. Usability Concept
 
 As usability is a key aspect for this software, the GUI is needed to ensure a pleasant experience, as well as an
 effective and efficient workflow. An intuitive layout with simple controls is therefore very important. The system
 should also simplify as many work steps for the user as possible without reducing the user's options in cable
 properties. A visual attractiveness within the design should provide a pleasant user experience.
 
-### 2.3.2 Functionality
-
-The export of the configuration to an AutomationML file, should allow for better storage and exchange of these
-configurations between systems and stakeholders. Because AML is an open standard, this export would enable a better
-distribution of cable-configurations within the industry.
-
-### 2.3.3 Maintainability
-
-Because every system needs maintenance, a major focus of this project lies within dividing the system into maintainable
-modules. Dividing the software into smaller modules should help to make the software easier to analyze, maintain and
-modify.
-
-# 3. Architectural Concept
+# 4. Architectural Concept
 
 Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.<br>
 
@@ -100,13 +100,13 @@ Almost all the logic is contained in the controller, which thus forms the center
 
 The controller is the main control unit. It is responsible for the communication with the GUI and the external systems added. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration of additional functions like listing or loading AMLX packages.
 
-# 4. System Design
+# 5. System Design
 
 ![System Design](system-design.png)
 
-# 5. Subsystem Specification
+# 6. Subsystem Specification
 
-## 5.1. MOD.001 Graphical User Interface (GUI)
+## 6.1. MOD.001 Graphical User Interface (GUI)
 
 This module specifies and implements the graphical user interface and manages all possible in- and outputs.
 
@@ -119,7 +119,7 @@ External Data | - Logging
 Storage Location | src/app/
 Module documentation | t.b.d.
 
-## 5.2. MOD.002 Controller
+## 6.2. MOD.002 Controller
 
 The controller manages incoming request and the conversation between the user and the database.
 
@@ -132,84 +132,84 @@ External Data | ---
 Storage Location | src/app/controller/
 Module documentation | t.b.d.
 
-## 5.3. MOD.003 AML Serializer
+## 6.3. MOD.003 AML Serializer
 
 The serializer converts the information about a particular cable in the database into a AutomationML-compliant format and transfer that data to the controller.
 
 <MOD.003> | AML Serializer
 --- | ---
 System requirements covered | /LF50/
-Services | - Convert cable information to file <br>- Provide structured AML packages 
+Services | - Convert cable information to file <br>- Provide structured AML packages
 Interfaces | ---
 External Data | ---
 Storage Location | src/app/aml-serializer/
 Module documentation | t.b.d.
 
-## 5.4. MOD.004 Logger
+## 6.4. MOD.004 Logger
 
 The Logging module provides the logic for logging the systems status and the current state of <br>conversion. This information will help the users to understand the converting process and achieve error information if necessary.
 
 <MOD.004> | Logger
 --- | ---
 System requirements covered | /LF10/, /LF40/
-Services | - Implementing a logger based on the interface for the GUI tool 
+Services | - Implementing a logger based on the interface for the GUI tool
 Interfaces | ---
 External Data | - Log files
 Storage Location | src/app/aml-serializer/
 Module documentation | t.b.d.
 
-# 6. Technical Concepts
+# 7. Technical Concepts
 
-## 6.1. Persistence
+## 7.1. Persistence
 
 The application does not require storing data between sessions. The data required for possible connectors and cable
 attributes is read but never modified by the application. The files containing this data can be manually edited to
 change the product range.
 
-## 6.2. User Interface
+## 7.2. User Interface
 
 The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select
 from connector types and cable properties and then download the product data in the form of an AML file.
 
-## 6.3. Ergonomics
+## 7.3. Ergonomics
 
 It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes
 making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively
 understands how to use it.
 
-## 6.4. Communication with other IT-Systems
+## 7.4. Communication with other IT-Systems
 
 The software currently does not require communication with external IT-Systems. Developers can integrate the application
 into other websites.
 
-## 6.5. Deployment
+## 7.5. Deployment
 
 To deploy the application, the content of production build directory must be moved to a web server. Because these files
 are static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
 
-## 6.6. Data Validation
+## 7.6. Data Validation
 
 Data validation is guaranteed by only providing the user valid cable properties to choose from.
 
-## 6.7. Exception Handling
+## 7.7. Exception Handling
 
 If unexpected exceptions arise, its stack trace will be written out in order to allow finding and resolving the issue in
 future builds.
 
-## 6.8. Logging
+## 7.8. Logging
 
 The application generates log files while running. These logs contain relevant information about occurring events within
 the application combined with timestamps.
 
-## 6.9. Internationalisation
+## 7.9. Internationalisation
 
 The language used within the GUI as well as the manual and readme files is english. Other languages are not supported.
 
-## 6.10. Testability
+## 7.10. Testability
 
 The software is composed of different modules. These modules are tested separately. The system tests the system test
 plan will provide more information, and the system test report will contain the results.
 
-## 6.11. Availability
+## 7.11. Availability
 
 The software is only distributed on GitHub.
