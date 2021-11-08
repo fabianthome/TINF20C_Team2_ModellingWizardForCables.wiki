@@ -89,14 +89,18 @@ distribution of cable-configurations within the industry.
 ### 2.3.3 Maintainability
 
 Because every system needs maintenance, a major focus of this project lies within dividing the system into maintainable
-modules. Dividing the software into smaller modules should help to make the software easier to analyse, maintain and
+modules. Dividing the software into smaller modules should help to make the software easier to analyze, maintain and
 modify.
 
 # 3. Architectural Concept
 
-![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/tree/master/PROJECT/Git/Architectural Concept.png)
+Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.<br>
 
-# 4. System Design (Max)
+![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)<br>
+
+The controller is the main control unit. It is responsible for the communication with the GUI and the external systems added for conversions. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration of additional functions like saving or loading AMLX packages.
+
+# 4. System Design
 
 ![System Design](system-design.png)
 
@@ -108,12 +112,12 @@ This module specifies and implements the graphical user interface and manages al
 
 <MOD.001> | Graphical User Interface (GUI)
 --- | ---
-System requirements covered | /LF ???
+System requirements covered | /LF10/, /LF20/, /LF50/
 Services | - Handle user session login <br>- Handle the user input <br>- View existing cable model files <br>- Download specific cable information as separate file <br>- Display all possible outputs, including any kind of occurring exceptions
 Interfaces | ---
 External Data | - Logging
 Storage Location | src/app/
-Module documentation | t.b.d
+Module documentation | t.b.d.
 
 ## 5.2. MOD.002 Controller
 
@@ -121,12 +125,12 @@ The controller manages incoming request and the conversation between the user an
 
 <MOD.002> | Controller
 --- | ---
-System requirements covered | /LF ???
+System requirements covered | /LF10/, /LF30/, /LF40/
 Services | - Check user authentication <br>- React to the GUI requests and pull the predetermined files
 Interfaces | ---
 External Data | ---
 Storage Location | src/app/controller/
-Module documentation | t.b.d
+Module documentation | t.b.d.
 
 ## 5.3. MOD.003 AML Serializer
 
@@ -134,12 +138,12 @@ The serializer converts the information about a particular cable in the database
 
 <MOD.003> | AML Serializer
 --- | ---
-System requirements covered | /LF ???
+System requirements covered | /LF50/
 Services | - Convert cable information to file <br>- Provide structured AML packages 
 Interfaces | ---
 External Data | ---
 Storage Location | src/app/aml-serializer/
-Module documentation | t.b.d
+Module documentation | t.b.d.
 
 ## 5.4. MOD.004 Logger
 
@@ -147,12 +151,12 @@ The Logging module provides the logic for logging the systems status and the cur
 
 <MOD.004> | Logger
 --- | ---
-System requirements covered | /LF ???
+System requirements covered | /LF10/, /LF40/
 Services | - Implementing a logger based on the interface for the GUI tool 
 Interfaces | ---
 External Data | - Log files
 Storage Location | src/app/aml-serializer/
-Module documentation | t.b.d
+Module documentation | t.b.d.
 
 # 6. Technical Concepts
 
