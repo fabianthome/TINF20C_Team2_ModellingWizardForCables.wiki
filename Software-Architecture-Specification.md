@@ -101,11 +101,15 @@ modify.
 
 ## 6.1. Persistence
 
+The application does not require to store data between sessions. The data required for possible connectors and cable attributes is read but never modified by the application. The files containing this data can be manually edited to change the sortiment.
+
 ## 6.2. User Interface
 
 The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select from connector types and cable properties and then download the product data in the form of an AML file.
 
 ## 6.3. Ergonomics
+
+
 
 ## 6.4. Communication with other IT-Systems
 
