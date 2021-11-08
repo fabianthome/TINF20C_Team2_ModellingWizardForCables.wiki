@@ -109,7 +109,7 @@ The graphical user interface (GUI) is the interface between user and program log
 
 ## 6.3. Ergonomics
 
-
+It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively understands how to use it.
 
 ## 6.4. Communication with other IT-Systems
 
