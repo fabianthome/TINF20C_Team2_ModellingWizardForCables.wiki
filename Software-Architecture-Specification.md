@@ -33,13 +33,15 @@ rules for AML component models are to be created as file output.
 
 ## 1.1. Glossary
 
+**.NET**    The .NET Framework is a software development and runtime environment developed by Microsoft for Microsoft Windows.
+
 **AML**     Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
 
-**AML DD**  AML Device Description
+**HTML**    HyperText Markup Language is the standard language for documents meant to be displayed in browsers.
 
-**AMLX**    AML Package
+**GUI**     Graphical User Interface.
 
-**GUI**     Graphical User Interface
+**Node.js** Node.js is an open-source back-end JavaScript runtime environment.
 
 # 2. System Overview
 
@@ -109,7 +111,7 @@ The software currently does not require communication with external IT-Systems. 
 
 ## 6.5. Deployment
 
-To deploy the application, the contents production build directory must be moved to a web server. Because these files are static, they can be hosted on any web server capable of serving files, such as Node.js, Java, or .NET.
+To deploy the application, the contents production build directory must be moved to a web server. Because these files are static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
 
 ## 6.6. Data Validation
 
@@ -117,7 +119,7 @@ Data validation is guaranteed by only providing the user valid cable properties 
 
 ## 6.7. Exception Handling
 
-If unexpected exceptions are thrown, its stack trace will be written out in order to allow finding and resolving the issue in future builds.
+If unexpected exceptions arrise, its stack trace will be written out in order to allow finding and resolving the issue in future builds.
 
 ## 6.8. Logging
 
@@ -133,4 +135,4 @@ The software is composed of different modules. These modules are tested separate
 
 ## 6.11. Availability
 
-The software is only distributed on Github
+The software is only distributed on Github.
