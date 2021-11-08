@@ -98,7 +98,7 @@ Almost all the logic is contained in the controller, which thus forms the center
 
 ![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)<br>
 
-The controller is the main control unit. It is responsible for the communication with the GUI and the external systems added for conversions. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration of additional functions like saving or loading AMLX packages.
+The controller is the main control unit. It is responsible for the communication with the GUI and the external systems added. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration of additional functions like listing or loading AMLX packages.
 
 # 4. System Design
 
