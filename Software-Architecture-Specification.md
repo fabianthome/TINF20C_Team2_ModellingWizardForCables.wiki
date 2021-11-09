@@ -138,7 +138,7 @@ of additional functions like listing or loading AMLX packages.
 
 # 5. System Design
 
-![System Design](system-design.png)
+![System Design](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/System_Design.png)
 
 # 6. Subsystem Specification
 
