@@ -1,5 +1,3 @@
-### Table of Contents
-
 # 1. Purpose
 
 The ultimate end goal of this software shall be to create cable models though a web-based interface written in Angular. The software shall then be capable of exporting the created cable models in AutomationML-Format utilizing CAEX 2.0 and 3.15.
