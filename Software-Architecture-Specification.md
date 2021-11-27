@@ -1,4 +1,4 @@
-### Table of Contents
+<!--### Table of Contents
 
 - [1. Introduction](#1-introduction)
     - [1.1. Glossary](#11-glossary)
@@ -49,7 +49,7 @@ Windows.
 **GUI** Graphical User Interface.
 
 **Node.js** Node.js is an open-source back-end JavaScript runtime environment.
-
+-->
 # 2. System Overview
 
 The system will work by providing users a GUI within which they can configure the properties of cable. For that, the
