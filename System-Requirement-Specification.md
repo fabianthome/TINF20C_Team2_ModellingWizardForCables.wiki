@@ -1,256 +1,157 @@
 ### Table of Contents
 
-- [1. Purpose](#1-introduction)
-    - [1.1. Glossary](#11-glossary)
-- [2. Product Environment](#2-system-overview)
-    - [2.1. System Environment](#21-system-environment)
-    - [2.2. Software Environment](#22-software-environment)
-- [3. Quality Concept](#3-quality-concept)
-    - [3.1. Functionality](#31-functionality)
-    - [3.2. Maintainability](#32-maintainability)
-    - [3.3. Usability Concept](#33-usability-concept)
-- [4. Architectural Concept](#4-architectural-concept)
-- [5. System Design](#5-system-design)
-- [6. Subsystem Specification](#6-subsystem-specification)
-    - [6.1. MOD.001 Graphical User Interface (GUI)](#61-mod001-graphical-user-interface-gui)
-    - [6.2. MOD.002 Controller](#62-mod002-controller)
-    - [6.3. MOD.003 AML-Serializer](#63-mod003-aml-serializer)
-    - [6.4. MOD.004 Logger](#64-mod004-logger)
-- [7. Technical Concepts](#7-technical-concepts)
-    - [7.1. Persistence](#71-persistence)
-    - [7.2. User Interface](#72-user-interface)
-    - [7.3. Ergonomics](#73-ergonomics)
-    - [7.4. Communication with other IT-Systems](#74-communication-with-other-it-systems)
-    - [7.5. Deployment](#75-deployment)
-    - [7.6. Data Validation](#76-data-validation)
-    - [7.7. Exception Handling](#77-exception-handling)
-    - [7.8. Logging](#78-logging)
-    - [7.9. Internationalisation](#79-internationalisation)
-    - [7.10. Testability](#710-testability)
-    - [7.11. Availability](#711-availability)
+# 1. Purpose
 
-# 1. Introduction
+The ultimate end goal of this software shall be to create cable models though a web-based interface written in Angular. The software shall then be capable of exporting the created cable models in AutomationML-Format utilizing CAEX 2.0 and 3.15.
 
-The goal of this project is to develop a web-based application which allows the user to easily configure cables, add
-device interfaces, ports, and data attachments using a user-friendly GUI. AutomationML packages corresponding to the
-rules for AML component models are to be created as file output.
+# 2. Product Environment
 
-## 1.1. Glossary
+The resulting application shall be able to run in a docker container, ensuring portability between systems and future-proofing for a cloud-native environment.
 
-**.NET** The .NET Framework is a software development and runtime environment developed by Microsoft for Microsoft
-Windows.
+The product shall be designed to assist in managing cables, not as an inventory management system with counts and locations, instead as a repository of potentially available cables inside or from a company.
 
-**AML** Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
+# 3. Use Cases
 
-**Angular** Angular is an open-source web application framework based on TypeScript.
+## 3.1. <UC.001> New Cable Registration
 
-**HTML** HyperText Markup Language is the standard language for documents meant to be displayed in browsers.
-
-**GUI** Graphical User Interface.
-
-**Node.js** Node.js is an open-source back-end JavaScript runtime environment.
-
-# 2. System Overview
-
-The system will work by providing users a GUI within which they can configure the properties of cable. For that, the
-user will be presented with different connector types and various other attributes to select. Upon request, the
-application will parse these desired properties to an AutomationML file.
-
-## 2.1. System Environment
-
-The modelling wizard for cable-models is accessible through the Angular front-end within the website of the cable online
-shop. The user can export the configuration, he made, to an AutomationML file. This export alongside other logic, is
-handled by a backend (C#, Node.js ?).
-
-## 2.2. Software Environment
-
-The application relies on the framework [Angular](https://angular.io/), which uses the back-end JavaScript runtime
-environment [Node.js](https://nodejs.org/). When the application running, the user can access the GUI with any browser
-supporting the [HTML 5 standard](https://html.spec.whatwg.org/multipage/).
-
-# 3. Quality Concept
-
-The primary goal of this system is to surpass the solutions of other cable online shops. In order to archive this,
-different criteria of goals are considered. These include:
-
-## 3.1. Functionality
-
-The export of the configuration to an AutomationML file, should allow for better storage and exchange of these
-configurations between systems and stakeholders. Because AML is an open standard, this export would enable a better
-distribution of cable-configurations within the industry.
-
-## 3.2. Maintainability
-
-Because every system needs maintenance, a major focus of this project lies within dividing the system into maintainable
-modules. Dividing the software into smaller modules should help to make the software easier to analyze, maintain and
-modify.
-
-## 3.3. Usability Concept
-
-The usability of the application is the main factor that determines whether users will consider it worth using. In order
-to assure usability, the following criteria are to be considered and maintained:
-
-- **Intuitiveness**: The user should not require training or much experience with the application in order to understand
-  and use it. Thus, the layout and features should be self-explanatory.
-
-- **Efficiency**: The application should enable users to achieve high productivity when used. Therefore, the application
-  should require low amount of steps to be taken in order for the user to reach a desired result. Additionally, it
-  should provide powerful features that make skipping trivial work possible.
-
-- **Reliability**: The application should also have a low error rate, so users can trust it to produce the correct
-  results consistently. Additionally, it should aid users in avoiding mistakes enable them to fix occurring mistakes
-  quickly.
-
-- **Satisfaction**: The application should feel pleasant to use and get users to subjectively determine that they like
-  it.
-
-It is critical that these characteristics are incorporated within the application, however, they must be balanced and
-compromised between them have to be made, while the functionality of the application has to be maintained.
-
-In order for the GUI to maintain these characteristics, the following guidelines are taken into consideration.
-
-- **Appearance**: The GUI should feature a pleasant color palette, featuring a soft primary and matching secondary
-  color, as well as a vibrant accent color for highlighting. Additional colors are generally to be avoided, but may be
-  used to signal special meaning, such as green for success and red for warnings.
-
-- **Consistency**: The GUI should use the same color palette across all of its elements and display elements objects in
-  similar ways. Likewise, elements that look similar should behave similarly.
-
-- **Simplicity**: The GUI should always contain a limited about of elements at one time to allow the user to quickly
-  recognize the displayed elements and their functionality. Different parts of the GUI should be accessible with few and
-  non-convoluted steps.
-
-- **Expressiveness**: Texts should generally be kept short and concise in order to convey meaning quickly. When
-  possible, expressive icons should be used to convey meaning visually. Elements representing physical objects should
-  contain images displaying that object. Special elements, such as input fields, should be marked in a special manner to
-  easily distinguish them.
-
-# 4. Architectural Concept
-
-Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and
-contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.<br>
-
-![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)
-
-The controller is the main control unit. It is responsible for the communication with the GUI and the external systems
-added. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration
-of additional functions like listing or loading AMLX packages.
-
-# 5. System Design
-
-![System Design](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/System_Design.png)
-
-The system of the modelling wizard for cable-models is characterized by its web-GUI for cable online-shops. This web-GUI is implemented with Angular. 
-The users need the system for configuration of their cables within the browser interface. Afterwards they can download the current configuration in form of an AutomationML-package that applies to the rules for AML-Component models (AML-DDs).
-
-# 6. Subsystem Specification
-
-## 6.1. MOD.001 Graphical User Interface (GUI)
-
-This module specifies and implements the graphical user interface and manages all possible in- and outputs.
-
-<MOD.001> | Graphical User Interface (GUI)
+<UC.001> | New Cable Registration
 --- | ---
-System requirements covered | /LF10/, /LF20/, /LF50/
-Services | - Handle user session login <br>- Handle the user input <br>- View existing cable model files <br>- Download specific cable information as separate file <br>- Display all possible outputs, including any kind of occurring exceptions
-Interfaces | ---
-External Data | - Logging
-Storage Location | src/app/
-Module documentation | t.b.d.
+Related Business Process | New Cable is registered in inventory system
+Use Cases Objective | User wants to store information about a new cable in a safe environment where it is easily accessible
+System Boundary | Inventory system
+Precondition | The cable must not be already registered, the program has to run without errors.
+Postcondition on success | The cable is successfully registered with all specifications
+Involved Users | User and inventory system
+Triggering Event | The user acquires a new cable which they want to be registered in the inventory system
 
-## 6.2. MOD.002 Controller
+![UC.001 Diagram]()
 
-The controller manages incoming request and the conversation between the user and the database.
+## 3.2 <UC.002> Lookup/Search of Cable Information
 
-<MOD.002> | Controller
+<UC.002> | Lookup/Search of Cable Information
 --- | ---
-System requirements covered | /LF10/, /LF30/, /LF40/
-Services | - Check user authentication <br>- React to the GUI requests and pull the predetermined files
-Interfaces | ---
-External Data | ---
-Storage Location | src/app/controller/
-Module documentation | t.b.d.
+Related Business Process | Customer Lookup of Cable Information
+Use Cases Objective | User wants to access the information and data of a specific cable with known identifier
+System Boundary | Application
+Precondition | The user must be aware of the exact identifier of the cable
+Postcondition on success | The correct cable is returned to the user
+Involved Users | User and Application
+Triggering Event | The user requires information on a specific cable for any reason
 
-## 6.3. MOD.003 AML Serializer
+![UC.002 Diagram]()
 
-The serializer converts the information about a particular cable in the database into a AutomationML-compliant format
-and transfer that data to the controller.
+## 3.3 <UC.003> Download of Cable Information in AML format
 
-<MOD.003> | AML Serializer
+<UC.003> | Download of Cable Information in AML format
 --- | ---
-System requirements covered | /LF50/
-Services | - Convert cable information to file <br>- Provide structured AML packages
-Interfaces | ---
-External Data | ---
-Storage Location | src/app/aml-serializer/
-Module documentation | t.b.d.
+Related Business Process | Customer Lookup of Cable Information
+Use Cases Objective | User wants to download the information of a cable in AML format
+System Boundary | Application
+Precondition | The user must be aware of the exact identifier of the cable the user wants to download
+Postcondition on success | The download of cable information is initiated by the application
+Involved Users | User and Application
+Triggering Event | The user requires the portability of cable data for any reason, such as compatibility or use-case-analysis on the user side
 
-## 6.4. MOD.004 Logger
+![UC.003 Diagram]()
 
-The Logging module provides the logic for logging the systems status and the current state of <br>conversion. This
-information will help the users to understand the converting process and achieve error information if necessary.
+# 4. Product Requirements
 
-<MOD.004> | Logger
+The following functions shall be implemented in the applications.
+
+## 4.1. /LF10/ Get Folder & File Structure
+
+To ensure a pleasant user experience, the application must be able to present the user with a listing of currently available cable connectors. To this end, the application must gather all the files inside a folder and be able to display them to the user. This part of the function shall ensure that the application can be pointed to a folder location and report back all the files it encounters.
+
+Input Description | Expected Output
 --- | ---
-System requirements covered | /LF10/, /LF40/
-Services | - Implementing a logger based on the interface for the GUI tool
-Interfaces | ---
-External Data | - Log files
-Storage Location | src/app/aml-serializer/
-Module documentation | t.b.d.
+Folder path | File containing the file and folder names of the provided folder path
 
-# 7. Technical Concepts
+## 4.2. /LF20/ Generate Display List
 
-## 7.1. Persistence
+The application shall be able to interpret a description file containing file locations and display them as a listing of cable connectors with accompanying information.
 
-The application does not require storing data between sessions. The data required for possible connectors and cable
-attributes is read but never modified by the application. The files containing this data can be manually edited to
-change the product range.
+Input Description | Expected Output
+--- | ---
+File describing files in a folder | List of cable connectors located inside the folder described by the file
 
-## 7.2. User Interface
+## 4.3. /LF30/ Refresh Display Page
 
-The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select
-from connector types and cable properties and then download the product data in the form of an AML file.
+The application shall be able to refresh the list of available cable connectors.
 
-## 7.3. Ergonomics
+Input Description | Expected Output
+--- | ---
+Current display list | Updated display list containing newly added cable connectors
 
-It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes
-making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively
-understands how to use it.
+## 4.4. /LF40/ Delete File from File System
 
-## 7.4. Communication with other IT-Systems
+The application must be able to delete a cable connector from the file system to remove it from the list of available cable connectors.
 
-The software currently does not require communication with external IT-Systems. Developers can integrate the application
-into other websites.
+Input Description | Expected Output
+--- | ---
+Path to file to delete | Acknowledgement of successful file delection
 
-## 7.5. Deployment
+## 4.5. /LF50/ Search Display List for String
 
-To deploy the application, the content of production build directory must be moved to a web server. Because these files
-are static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
+The application shall be capable of receiving a search string by a user and then filter the current display list for that string. This way, the listed cable connectors can be narrowed down.
 
-## 7.6. Data Validation
+Input Description | Expected Output
+--- | ---
+Search string | New display list containing only listings matching the search string
 
-Data validation is guaranteed by only providing the user valid cable properties to choose from.
+## 4.6. /LF60/ Navigation
 
-## 7.7. Exception Handling
+The user shall be able to navigate through the cable connectors. To this end, the application must be able to accept clicks on the current display list of cables and open up the selected cable connector for viewing in a separate details page.
 
-If unexpected exceptions arise, its stack trace will be written out in order to allow finding and resolving the issue in
-future builds.
+Input Description | Expected Output
+--- | ---
+Click on specific cable | Clearing of current display list and entering of connector detail view
 
-## 7.8. Logging
+## 4.7. /LF70/ Cable Detail View
 
-The application generates log files while running. These logs contain relevant information about occurring events within
-the application combined with timestamps.
+The application shall be able to display the details to any cable model in a list of cables.
 
-## 7.9. Internationalisation
+Input Description | Expected Output
+--- | ---
+Path to cable model | Cable detail view containing the cable model and a way to initiate data download as well as a way to edit cable details
 
-The language used within the GUI as well as the manual and readme files is english. Other languages are not supported.
+## 4.8. /LF80/ Save New Cable Data
 
-## 7.10. Testability
+The application shall be able to take the user input data as file and save it in a suitable location on disk.
 
-The software is composed of different modules. These modules are tested separately. The system tests the system test
-plan will provide more information, and the system test report will contain the results.
+Input Description | Expected Output
+--- | ---
+Path to unused file | File at the expected location
 
-## 7.11. Availability
+## 4.9. /LF90/ Export Cable Data as AML
 
-The software is only distributed on GitHub.
+If not yet so, the application shall be able to convert a cable model to AML compliant format and export it for user download.
+
+Input Description | Expected Output
+--- | ---
+File path to cable model | AML-compliant file
+
+# 5 Non-functional Requirements
+
+## 5.1. Security
+
+The system shall not need authentication by password, because the application shall only be run internally and should be accessible by all personnel dealing with the creation and management of cables inside the company. Storage of proprietary information in the application will neither be supported nor recommended.
+
+## 5.2. Reliability
+
+The application must be designed for optimal uptime. In the event of a fatal crash, the application container shall signal failure using an integrated health check. Outside action shall be necessary to determine cause of failure and to rectify any bugs.
+
+## 5.3. Performance
+
+The application shall be as performant as possible. Angular is known for its relatively high resource consumption in comparison to native applications, but any sufficiently powerful server that can run company operations shall also be capable of running this application.
+
+## 5.4. Maintainability
+
+The application container shall be easy to maintain by employing a code version control system that makes code changes over time obvious to any future maintainer.
+
+## 5.5. Scalability
+
+Each instance of the application shall be able to support one concurrent user. If more users are desired to work simultaneously with different cable models, more application instances shall be able to be spun up using docker or some other container orchestration tool.
+
+## 5.6. Future-Proofing
+
+The application shall be delivered packaged inside a docker container, ensuring compatibility with the emerging industry trend of running on premise applications in cloud-like container orchestration software.
