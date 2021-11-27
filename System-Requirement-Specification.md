@@ -24,7 +24,7 @@ Postcondition on success | The cable is successfully registered with all specifi
 Involved Users | User and inventory system
 Triggering Event | The user acquires a new cable which they want to be registered in the inventory system
 
-![UC.001 Diagram]()
+![UC.001 Diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/SRS_UC_001.png)
 
 ## 3.2 <UC.002> Lookup/Search of Cable Information
 
@@ -38,7 +38,7 @@ Postcondition on success | The correct cable is returned to the user
 Involved Users | User and Application
 Triggering Event | The user requires information on a specific cable for any reason
 
-![UC.002 Diagram]()
+![UC.002 Diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/SRS_UC_002.png)
 
 ## 3.3 <UC.003> Download of Cable Information in AML format
 
@@ -52,7 +52,7 @@ Postcondition on success | The download of cable information is initiated by the
 Involved Users | User and Application
 Triggering Event | The user requires the portability of cable data for any reason, such as compatibility or use-case-analysis on the user side
 
-![UC.003 Diagram]()
+![UC.003 Diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/SRS_UC_003.png)
 
 # 4. Product Requirements
 
