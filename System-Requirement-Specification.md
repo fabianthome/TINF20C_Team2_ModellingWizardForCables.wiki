@@ -196,11 +196,17 @@ The cable data model shall support the definition of the color of a cable.
 
 - Pictures next to cables
 
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/balluff.png)
+
 ### Weaknesses:
 
 - Product search jarring, interrupts experience with full screen loading animation
 
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/balluffweakness.png)
+
 - Two separate search bars visible at once
+
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/balluffsearch.png)
 
 ## 7.2. LAPP Deutschland
 
@@ -210,6 +216,8 @@ The cable data model shall support the definition of the color of a cable.
 
 - Wide range of specifications for in cable configurator
 
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/ppstrength.png)
+
 ### Weaknesses
 
 - Outdated design
@@ -218,11 +226,15 @@ The cable data model shall support the definition of the color of a cable.
 
 - No pictures for cables
 
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/lappweakness.png)
+
 ## 7.3. MURR Elektronik
 
 ### Strengths
 
 - Aesthetically pleasing design
+
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/murrstrengths.png)
 
 ### Weaknesses
 
@@ -230,17 +242,21 @@ The cable data model shall support the definition of the color of a cable.
 
 ## 7.4. PHOENIX CONTACT
 
-### Strength
+### Strengths
 
 - Pictures of cables in configurator
 
 - Easy selection process for specifications
+
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/phoenixstrength.png)
 
 ### Weaknesses
 
 - Outdated design
 
 - Overwhelming number of options in product navigation
+
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/phoenixweakness.png)
 
 ## 7.5. Harting
 
@@ -258,6 +274,10 @@ The cable data model shall support the definition of the color of a cable.
 
 - Most important details and picture already visible from list
 
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/hartingstrength.png.png)
+
 ### Weaknesses
 
 - Due to the wide variety of different selection options, it is hard to keep a good overview
+
+![Image](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/hartingweakness.png)
