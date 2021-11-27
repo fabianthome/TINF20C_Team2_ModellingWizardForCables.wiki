@@ -153,3 +153,111 @@ Each instance of the application shall be able to support one concurrent user. I
 ## 5.6. Future-Proofing
 
 The application shall be delivered packaged inside a docker container, ensuring compatibility with the emerging industry trend of running on premise applications in cloud-like container orchestration software.
+
+# 6. Cable Data Model
+
+## 6.1. /LD10/ Cable Sleeve
+
+The cable data model shall support the definition of a cable sleeve material.
+
+## 6.2. /LD20/ Cable Diameter
+
+The cable data model shall support setting a cable diameter.
+
+## 6.3. /LD30/ Cable Material(s)
+
+The cable data model shall define the cable material.
+
+## 6.4. /LD40/ Cable Connector Side 1 & 2
+
+The cable data model shall define the connectors on both ends of the cable according to an existing list of available connector types.
+
+## 6.5. /LD50/ Cable Max Current Rating
+
+The cable data model shall define the maximum rated electrical current supported by the cable.
+
+## 6.6. /LD60/ Cable Length
+
+The cable data model shall support the definition of length of a particular cable.
+
+## 6.7. /LD70/ Cable Color
+
+The cable data model shall support the definition of the color of a cable.
+
+# 7. Analysis of Existing Solutions
+
+## 7.1. Balluff
+
+### Strengths
+
+- Products are easy to locate in list
+
+- Sidebar for filtering
+
+- Pictures next to cables
+
+### Weaknesses:
+
+- Product search jarring, interrupts experience with full screen loading animation
+
+- Two separate search bars visible at once
+
+## 7.2. LAPP Deutschland
+
+### Strengths
+
+- Easy to find products
+
+- Wide range of specifications for in cable configurator
+
+### Weaknesses
+
+- Outdated design
+
+- Cable configuration design is overwhelming
+
+- No pictures for cables
+
+## 7.3. MURR Elektronik
+
+### Strengths
+
+- Aesthetically pleasing design
+
+### Weaknesses
+
+- Hard to find configurator
+
+## 7.4. PHOENIX CONTACT
+
+### Strength
+
+- Pictures of cables in configurator
+
+- Easy selection process for specifications
+
+### Weaknesses
+
+- Outdated design
+
+- Overwhelming number of options in product navigation
+
+## 7.5. Harting
+
+### Strengths
+
+- Wide range of specifications for in cable configurator
+
+- Can compare different cable models
+
+- Easy download of a type sheet with product Data
+
+- Has a Wishlist option
+
+- Can sort by article number or release date
+
+- Most important details and picture already visible from list
+
+### Weaknesses
+
+- Due to the wide variety of different selection options, it is hard to keep a good overview
