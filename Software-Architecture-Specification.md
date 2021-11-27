@@ -28,7 +28,7 @@
     - [7.9. Internationalisation](#79-internationalisation)
     - [7.10. Testability](#710-testability)
     - [7.11. Availability](#711-availability)
-
+-->
 # 1. Introduction
 
 The goal of this project is to develop a web-based application which allows the user to easily configure cables, add
@@ -49,7 +49,7 @@ Windows.
 **GUI** Graphical User Interface.
 
 **Node.js** Node.js is an open-source back-end JavaScript runtime environment.
--->
+
 # 2. System Overview
 
 The system will work by providing users a GUI within which they can configure the properties of cable. For that, the
