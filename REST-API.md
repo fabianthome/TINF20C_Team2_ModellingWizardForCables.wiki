@@ -142,7 +142,7 @@ See above.
 
 ## 3.4. `DELETE /api/v2/product-details`
 
-Create or update a specific component.
+Delete a specific component.
 
 ### Parameters
 
