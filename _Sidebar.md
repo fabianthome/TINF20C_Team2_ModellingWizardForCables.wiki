@@ -1,5 +1,5 @@
 - [[System Requirement Specification]]
-- [[Softwarae Architecture Specification]]
+- [[Software Architecture Specification]]
   - [[MOD.001 Graphical User Interface]]
   - [[MOD.002 Controller]]
   - [[MOD.003 AML Serializer]]
