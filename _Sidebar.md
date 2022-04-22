@@ -4,4 +4,4 @@
   - [[MOD.002 Controller]]
   - [[MOD.003 AML Serializer]]
   - [[MOD.004 Logger]]
-  - [[API]]
+  - [[REST API]]
