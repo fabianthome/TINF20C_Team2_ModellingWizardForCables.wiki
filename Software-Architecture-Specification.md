@@ -156,7 +156,7 @@ Services | - Handle user session login <br>- Handle the user input <br>- View ex
 Interfaces | ---
 External Data | - Logging
 Storage Location | src/app/
-Module documentation | t.b.d.
+Module documentation | [[MOD.001 Graphical User Interface]]
 
 ## 6.2. MOD.002 Controller
 
@@ -169,7 +169,7 @@ Services | - Check user authentication <br>- React to the GUI requests and pull 
 Interfaces | ---
 External Data | ---
 Storage Location | src/app/controller/
-Module documentation | t.b.d.
+Module documentation | [[MOD.002 Controller]]
 
 ## 6.3. MOD.003 AML Serializer
 
@@ -183,7 +183,7 @@ Services | - Convert cable information to file <br>- Provide structured AML pack
 Interfaces | ---
 External Data | ---
 Storage Location | src/app/aml-serializer/
-Module documentation | t.b.d.
+Module documentation | [[MOD.003 AML Serializer]]
 
 ## 6.4. MOD.004 Logger
 
@@ -197,7 +197,7 @@ Services | - Implementing a logger based on the interface for the GUI tool
 Interfaces | ---
 External Data | - Log files
 Storage Location | src/app/aml-serializer/
-Module documentation | t.b.d.
+Module documentation | [[MOD.004 Logger]]
 
 # 7. Technical Concepts
 
