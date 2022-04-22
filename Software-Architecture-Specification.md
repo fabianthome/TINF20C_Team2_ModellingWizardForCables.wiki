@@ -145,11 +145,11 @@ The users need the system for configuration of their cables within the browser i
 
 # 6. Subsystem Specification
 
-## 6.1. MOD.001 Graphical User Interface (GUI)
+## 6.1. MOD.001 Graphical User Interface
 
-This module specifies and implements the graphical user interface and manages all possible in- and outputs.
+This module specifies and implements the graphical user interface (GUI) and manages all possible in- and outputs.
 
-<MOD.001> | Graphical User Interface (GUI)
+<MOD.001> | Graphical User Interface
 --- | ---
 System requirements covered | /LF10/, /LF20/, /LF50/
 Services | - Handle user session login <br>- Handle the user input <br>- View existing cable model files <br>- Download specific cable information as separate file <br>- Display all possible outputs, including any kind of occurring exceptions
