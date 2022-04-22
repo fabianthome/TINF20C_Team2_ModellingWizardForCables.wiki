@@ -13,23 +13,21 @@ application. They communicate via a REST API defined here.
 
 # 3. Routes
 
-## 3.1. `/api/v2/products`
-
-### 3.1.1 `GET /api/v2/products`
+## 3.1. `GET /api/v2/products`
 
 Get a list of components with minimal information-
 
-#### Parameters
+### Parameters
 
 None
 
-#### Responses
+### Responses
 
 | Code | Description |
 |------|-------------|
 | 200  | Success     |
 
-#### Schema
+### Schema
 
 JSON
 
@@ -43,26 +41,24 @@ JSON
 ]
 ```
 
-## `/api/v2/product-details`
-
-### 3.2.1. `GET /api/v2/product-details`
+## 3.2. `GET /api/v2/product-details`
 
 Get detailed information about a component with a simplified format to store the properties contained within AML.
 
-#### Parameters
+### Parameters
 
 | Key | Description                 |
 |-----|-----------------------------|
 | id  | Id of the desired component |
 
-#### Responses
+### Responses
 
 | Code | Description |
 |------|-------------|
 | 200  | Success     |
 | 404  | Not found   |
 
-#### Schema
+### Schema
 
 JSON
 
@@ -121,46 +117,46 @@ JSON
 }
 ```
 
-### 3.2.2. `POST /api/v2/product-details`
+## 3.3. `POST /api/v2/product-details`
 
 Create or update a specific component.
 
-#### Parameters
+### Parameters
 
 | Key | Description                  |
 |-----|------------------------------|
 | id  | Id of the specific component |
 
-#### Responses
+### Responses
 
 | Code | Description |
 |------|-------------|
 | 200  | Success     |
 | 400  | Bad request |
 
-#### Schema
+### Schema
 
 JSON
 
 See above.
 
-### 3.2.3. `DELETE /api/v2/product-details`
+## 3.4. `DELETE /api/v2/product-details`
 
 Create or update a specific component.
 
-#### Parameters
+### Parameters
 
 | Key | Description                  |
 |-----|------------------------------|
 | id  | Id of the specific component |
 
-#### Responses
+### Responses
 
 | Code | Description |
 |------|-------------|
 | 200  | Success     |
 | 404  | Not found   |
 
-#### Schema
+### Schema
 
 None
