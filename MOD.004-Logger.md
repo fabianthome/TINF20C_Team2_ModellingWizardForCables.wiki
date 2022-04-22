@@ -2,8 +2,9 @@
 
 # 1. Scope
 
-The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. The individual functions are tested in advance and their results are documented here.
-It can also serve as a programming or integration manual for the module.
+The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. The
+individual functions are tested in advance and their results are documented here. It can also serve as a programming or
+integration manual for the module.
 
 # 2. Abbreviations
 
@@ -19,16 +20,45 @@ It can also serve as a programming or integration manual for the module.
 
 ## 3.1. User View
 
+The logger module is a non-essential module to log important events, warnings and error messages. It provides methods to
+other modules that these can call to log information.
+
+The logger module should implement the following aspects:
+
+1. Log events, warnings and error messages.
+2. Print logs to the console and logfiles.
+3. Provide a logging interface for other modules.
+
 ## 3.2. Requirements
+
+The logger module is related to the requirements described in /NF40/, which states that the software should be
+maintainable, which requires the usage of logs to deal with unexpected errors.
 
 ## 3.3. Module Context
 
+The logger module interacts with most of the other modules. It's methods called every time an error occurs, a warning is
+to be given or an important event occurs.
+
+The modules that interface with the logger module are responsible for providing the logger with the information to log.
+
 # 4. Analysis
+
+This module deals with warnings, error messages and logging events within the application. The logger add the time of
+occurrence to the information provided by other modules. The logger should write individual log files for each
+execution. These logfiles should be available for the users and therefore be stored locally.
 
 # 5. Design
 
+todo:
+
+interface: info, warning, error, fatal
+listen and write to console
+store in unique file
+
 # 6. Implementation
+
+tbd
 
 # 7. Module Tests
 
-# 8. Appendix
+tbd
