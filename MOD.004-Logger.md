@@ -65,6 +65,11 @@ level of severity is prepended to the message before it is written to the Consol
 For each time the application is launched, a new logfile is created with the current date and time being part the filename
 and `.log` being the file extension.
 
+## 5.1. Risks
+
+The logger module uses the File API built in C#. Writing files on the system the application is running enables the potential
+for directory traversal attacks. For this reason the filepath for the logfiles should be fully encapsulated from users.
+
 # 6. Implementation
 
 tbd
