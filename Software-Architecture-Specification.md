@@ -152,10 +152,10 @@ This module specifies and implements the graphical user interface (GUI) and mana
 <MOD.001> | Graphical User Interface
 --- | ---
 System requirements covered | /LF10/, /LF20/, /LF50/
-Services | - Handle user session login <br>- Handle the user input <br>- View existing cable model files <br>- Download specific cable information as separate file <br>- Display all possible outputs, including any kind of occurring exceptions
-Interfaces | ---
-External Data | - Logging
-Storage Location | src/app/
+Services | - Handle the user input <br>- View existing cables <br>- Create, modify and delete cables<br>- Provide images and documents for specific cables <br>- Communicate changes to backend
+Interfaces | Frontend of the [[REST API]]
+External Data | ---
+Storage Location | frontend/src/app/
 Module documentation | [[MOD.001 Graphical User Interface]]
 
 ## 6.2. MOD.002 Controller
@@ -165,10 +165,10 @@ The controller manages incoming request and the conversation between the user an
 <MOD.002> | Controller
 --- | ---
 System requirements covered | /LF10/, /LF30/, /LF40/
-Services | - Check user authentication <br>- React to the GUI requests and pull the predetermined files
-Interfaces | ---
+Services | - Respond to the GUI requests <br>- Load requested files and other data <br>- Get AML data from AML Serizalizer
+Interfaces | - Backend of the [[REST API]]<br>- Send information to Logger<br>- Control operations in AML Serializer
 External Data | ---
-Storage Location | src/app/controller/
+Storage Location | CableWizardBackend/Controllers/
 Module documentation | [[MOD.002 Controller]]
 
 ## 6.3. MOD.003 AML Serializer
@@ -180,9 +180,9 @@ and transfer that data to the controller.
 --- | ---
 System requirements covered | /LF50/
 Services | - Convert cable information to file <br>- Provide structured AML packages
-Interfaces | ---
-External Data | ---
-Storage Location | src/app/aml-serializer/
+Interfaces | - Getting and setting AML data for Controller <br>- Logging events and errors
+External Data | - AML files
+Storage Location | CableWizardBackend/AmlSerializer.cs
 Module documentation | [[MOD.003 AML Serializer]]
 
 ## 6.4. MOD.004 Logger
@@ -193,10 +193,10 @@ information will help the users to understand the converting process and achieve
 <MOD.004> | Logger
 --- | ---
 System requirements covered | /LF10/, /LF40/
-Services | - Implementing a logger based on the interface for the GUI tool
-Interfaces | ---
+Services | - Write timestamped information about events to the console and logfiles.
+Interfaces | - Info, Warn, Error and Fatal methods to communicate messaged to be logged.
 External Data | - Log files
-Storage Location | src/app/aml-serializer/
+Storage Location | CableWizardBackend/Logger.cs
 Module documentation | [[MOD.004 Logger]]
 
 # 7. Technical Concepts
