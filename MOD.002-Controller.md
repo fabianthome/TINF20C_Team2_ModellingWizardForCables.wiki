@@ -35,6 +35,18 @@ The controller module should implement the following aspects:
 
 ## 3.3. Module Context
 
+The Controller module functions as the core of the application and thus interacts with all of the other modules in order
+to control them.
+
+It provides the GUI (MOD.001) with content for the user to view and modify. It receives requests from the GUI via the
+[[REST API]] it provides and responds to these. It may receive get, modify and delete cables, as well es associated files.
+
+Upon receiving these requests, they are validated and then passed to the AML Serializer (MOD.003), which fulfils the tasks
+given by the Controller and provides it with the data and files to send back to the GUI.
+
+The Controller module also interfaces with the Logger (MOD.004) in order to keep track of important events and give detailed
+information about errors.
+
 ![Module context](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/6ed62be043eed63ff1a9939bd093b8a941fd028a/PROJECT/Git/module-context.drawio.png)
 
 # 4. Analysis
