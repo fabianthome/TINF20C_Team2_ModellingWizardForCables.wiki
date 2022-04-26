@@ -1,8 +1,6 @@
-#### Table of Contents
-
 # 1. Scope
 
-The Graphical User Interace (MOD.001) serves as the frontend and the Controller (MOD.002) serves the backend of this web
+The Graphical User Interface (MOD.001) serves as the frontend and the Controller (MOD.002) serves the backend of this web
 application. They communicate via a REST API defined here.
 
 # 2. Abbreviations
@@ -15,7 +13,7 @@ application. They communicate via a REST API defined here.
 
 ## 3.1. `GET /api/v2/products`
 
-Get a list of components with minimal information-
+Get a list of components with minimal information.
 
 ### Parameters
 
