@@ -52,12 +52,12 @@ execution. These logfiles should be available for the users and therefore be sto
 The logger module provides an interface for other modules to write log messages. These consist of four methods that
 represent the severity of the event that is to be logged.
 
-| Level | Desciption                                                                       |
-| ----- | -------------------------------------------------------------------------------- |
-| Info  | An important event occured without problems.                                     |
-| Warn  | A minor problem has occured and thus a task may have been completed incorrectly. |
-| Error | An issue prevented a task from being completed succesfully.                      |
-| Fatal | An issue has caused the application to stop functioning.                         |
+| Level of severity / method name | Desciption                                                                       |
+| ------------------------------- | -------------------------------------------------------------------------------- |
+| Info                            | An important event occured without problems.                                     |
+| Warn                            | A minor problem has occured and thus a task may have been completed incorrectly. |
+| Error                           | An issue prevented a task from being completed succesfully.                      |
+| Fatal                           | An issue has caused the application to stop functioning.                         |
 
 These four methods take a message of type string as an argument. When logging this message, the date, time and respective
 level of severity is prepended to the message before it is written to the Console and logfile.
