@@ -1,5 +1,3 @@
-#### Table of Contents
-
 # 1. Scope
 
 The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. The
@@ -20,7 +18,10 @@ integration manual for the module.
 
 ## 3.1. User View
 
-//todo
+The controller module is the core of this application as it connects the GUI (MOD.001) that provides communication with
+users with the AML Serializer (MOD.003) that provides the main functionality of the application. It receives HTTP Requests
+via the [[REST API]] validates them and then controls the AML Serializer to generate the correct results, which it then
+responds to the GUI with.
 
 The controller module should implement the following aspects:
 
@@ -34,6 +35,7 @@ The controller module should implement the following aspects:
 
 ## 3.3. Module Context
 
+![Module context](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/6ed62be043eed63ff1a9939bd093b8a941fd028a/PROJECT/Git/module-context.drawio.png)
 
 # 4. Analysis
 
