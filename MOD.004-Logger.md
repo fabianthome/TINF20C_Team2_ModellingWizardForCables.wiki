@@ -34,8 +34,8 @@ maintainable, which requires the usage of logs to deal with unexpected errors.
 
 ## 3.3. Module Context
 
-The logger module interacts with most of the other modules. It's methods called every time an error occurs, a warning is
-to be given or an important event occurs.
+The logger module interacts with most of the other modules. Its provided methods are called by these every time an error occurs,
+a warning is to be given or an important event arises.
 
 The modules that interface with the logger module are responsible for providing the logger with the information to log.
 
