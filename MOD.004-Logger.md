@@ -41,6 +41,8 @@ to be given or an important event occurs.
 
 The modules that interface with the logger module are responsible for providing the logger with the information to log.
 
+![Module context](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/6ed62be043eed63ff1a9939bd093b8a941fd028a/PROJECT/Git/module-context.drawio.png)
+
 # 4. Analysis
 
 This module deals with warnings, error messages and logging events within the application. The logger add the time of
