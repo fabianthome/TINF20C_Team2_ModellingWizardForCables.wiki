@@ -1,5 +1,3 @@
-#### Table of Contents
-
 # 1. Scope
 
 The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. The
