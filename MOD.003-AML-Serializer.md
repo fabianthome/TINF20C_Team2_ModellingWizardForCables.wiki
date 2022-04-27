@@ -33,6 +33,7 @@ The logger module should implement the following aspects:
 
 ## 3.3. Module Context
 
+![Module context](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/6ed62be043eed63ff1a9939bd093b8a941fd028a/PROJECT/Git/module-context.drawio.png)
 
 # 4. Analysis
 
