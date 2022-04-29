@@ -130,27 +130,27 @@ File path to cable model | AML-compliant file
 
 # 5 Non-functional Requirements
 
-## 5.1. Security
+## 5.1. /NF10/ Security
 
 The system shall not need authentication by password, because the application shall only be run internally and should be accessible by all personnel dealing with the creation and management of cables inside the company. Storage of proprietary information in the application will neither be supported nor recommended.
 
-## 5.2. Reliability
+## 5.2. /NF20/ Reliability
 
 The application must be designed for optimal uptime. In the event of a fatal crash, the application container shall signal failure using an integrated health check. Outside action shall be necessary to determine cause of failure and to rectify any bugs.
 
-## 5.3. Performance
+## 5.3. /NF30/ Performance
 
 The application shall be as performant as possible. Angular is known for its relatively high resource consumption in comparison to native applications, but any sufficiently powerful server that can run company operations shall also be capable of running this application.
 
-## 5.4. Maintainability
+## 5.4. /NF40/ Maintainability
 
 The application container shall be easy to maintain by employing a code version control system that makes code changes over time obvious to any future maintainer.
 
-## 5.5. Scalability
+## 5.5. /NF50/ Scalability
 
 Each instance of the application shall be able to support one concurrent user. If more users are desired to work simultaneously with different cable models, more application instances shall be able to be spun up using docker or some other container orchestration tool.
 
-## 5.6. Future-Proofing
+## 5.6. /NF60/ Future-Proofing
 
 The application shall be delivered packaged inside a docker container, ensuring compatibility with the emerging industry trend of running on premise applications in cloud-like container orchestration software.
 
