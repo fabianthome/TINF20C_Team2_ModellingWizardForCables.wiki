@@ -128,7 +128,7 @@ Input Description | Expected Output
 --- | ---
 File path to cable model | AML-compliant file
 
-# 5 Non-functional Requirements
+# 5. Non-functional Requirements
 
 ## 5.1. /NF10/ Security
 
