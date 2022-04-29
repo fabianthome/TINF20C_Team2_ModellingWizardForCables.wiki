@@ -63,8 +63,8 @@ JSON
 ```json
 {
   "id": 1,
-  "name": "cable-name",
-  "producer": "BCC M313-M313-30-300-EX43T2-050",
+    "name": "BCC M313-M313-30-300-EX43T2-050",
+    "producer": "Balluff"
   "wires": [
     "C1",
     "C2",
