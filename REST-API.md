@@ -31,11 +31,7 @@ JSON
 
 ```json
 [
-  {
-    "id": 1,
-    "name": "BCC M313-M313-30-300-EX43T2-050",
-    "producer": "Balluff"
-  }
+  "97c27f39-5aac-4d26-b305-6bfc256d05a6", "c64d11f4-bb03-4554-948c-38dab940ac97", "a40c8efe-9cac-4103-9b96-36cf8fbb73ed"
 ]
 ```
 
@@ -63,8 +59,9 @@ JSON
 ```json
 {
   "id": 1,
-    "name": "BCC M313-M313-30-300-EX43T2-050",
-    "producer": "Balluff"
+  "name": "BCC M313-M313-30-300-EX43T2-050",
+  "attributes": {
+  }
   "wires": [
     "C1",
     "C2",
