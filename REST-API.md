@@ -37,7 +37,7 @@ JSON
 ]
 ```
 
-## 3.2. `GET /api/v2/product-details`
+## 3.2. `GET /api/v2/product-details/{id}`
 
 Get detailed information about a component with a simplified format to store the properties contained within AML.
 
