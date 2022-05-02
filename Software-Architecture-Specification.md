@@ -59,23 +59,23 @@ application will parse these desired properties to an AutomationML file.
 ## 2.1. System Environment
 
 The modelling wizard for cable-models is accessible through the Angular front-end within the website of the cable online
-shop. The user can export the configuration, he made, to an AutomationML file. This export alongside other logic, is
-handled by a backend (C#, Node.js ?).
+shop. Users are able to export their configurations to AutomationML-compliant files. This export alongside other logic, is
+handled by a C# .NET backend.
 
 ## 2.2. Software Environment
 
 The application relies on the framework [Angular](https://angular.io/), which uses the back-end JavaScript runtime
-environment [Node.js](https://nodejs.org/). When the application running, the user can access the GUI with any browser
+environment [Node.js](https://nodejs.org/). When the application is running, the user can access the GUI with any browser
 supporting the [HTML 5 standard](https://html.spec.whatwg.org/multipage/).
 
 # 3. Quality Concept
 
 The primary goal of this system is to surpass the solutions of other cable online shops. In order to archive this,
-different criteria of goals are considered. These include:
+different criteria have to be considered. These include:
 
 ## 3.1. Functionality
 
-The export of the configuration to an AutomationML file, should allow for better storage and exchange of these
+The export of the configuration to an AutomationML file should allow for better storage and exchange of these
 configurations between systems and stakeholders. Because AML is an open standard, this export would enable a better
 distribution of cable-configurations within the industry.
 
@@ -127,14 +127,12 @@ In order for the GUI to maintain these characteristics, the following guidelines
 
 # 4. Architectural Concept
 
-Almost all the logic is contained in the controller, which thus forms the center of the entire system architecture and
-contains the functionalities. There is basically only one layer that is accessible to the user, the GUI.<br>
+Almost all the logic is contained in the controller, which forms the center of the entire system architecture and
+contains all functionality. There is only one layer that is user-facing, the GUI.<br>
 
 ![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)
 
-The controller is the main control unit. It is responsible for the communication with the GUI and the external systems
-added. This interface is the core of the whole plugin and is responsible for functionalities, but also the integration
-of additional functions like listing or loading AMLX packages.
+The controller is the main control unit. It is responsible for the communication between the GUI and host system. This controller is the core of the application and is responsible for all AML file management and file system access.
 
 # 5. System Design
 
