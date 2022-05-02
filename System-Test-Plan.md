@@ -1,5 +1,3 @@
-# System Test Plan
-
 **Table of Contents**
 
 [1.Introduction 2](#_Toc225217702)
