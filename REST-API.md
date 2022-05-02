@@ -60,10 +60,24 @@ JSON
 
 ```json
 {
-  "id": 1,
+  "id": "a9c79bdb-81d4-4098-9eb8-bebb796d2842",
   "name": "BCC M313-M313-30-300-EX43T2-050",
+  "library": "ProductLibrary_BALLUFF",
   "attributes": {
-  }
+    "manufacturer": "Balluff GmbH",
+    "manufacturerUri": "www.balluff.com",
+    "deviceClass": "Double-Ended Cordsets",
+    "model": "BCC M313-M313-30-300-EX43T2-050",
+    "productCode": "BCC051J",
+    "ipCode": "IP67",
+    "material": "Zinc",
+    "length": 224,
+    "width": 68,
+    "height": 38,
+    "weight": 695,
+    "temperatureMin": -5,
+    "temperatureMax": 70
+  },
   "wires": [
     "C1",
     "C2",
