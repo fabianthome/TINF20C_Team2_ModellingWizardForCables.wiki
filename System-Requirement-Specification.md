@@ -56,21 +56,21 @@ Triggering Event | The user requires the portability of cable data for any reaso
 
 The following functions shall be implemented in the applications.
 
-## 4.1. /LF10/ Get Folder & File Structure
+## 4.1. /LF10/ Display Available Cables
 
-To ensure a pleasant user experience, the application must be able to present the user with a listing of currently available cable connectors. To this end, the application must gather all the files inside a folder and be able to display them to the user. This part of the function shall ensure that the application can be pointed to a folder location and report back all the files it encounters.
-
-Input Description | Expected Output
---- | ---
-Folder path | File containing the file and folder names of the provided folder path
-
-## 4.2. /LF20/ Generate Display List
-
-The application shall be able to interpret a description file containing file locations and display them as a listing of cable connectors with accompanying information.
+To ensure a pleasant user experience, the application must be able to present the user with a listing of currently available cables. To this end, the application must request a listing of all cables from a backend server and display them to the user.
 
 Input Description | Expected Output
 --- | ---
-File describing files in a folder | List of cable connectors located inside the folder described by the file
+REST Endpoint | String containing the requested cable IDs
+
+## 4.2. /LF20/ Navigation
+
+The user shall be able to navigate through the application by clickable user interface. For example, the user shall be able to open the cable details editor by clicking on a cable name or image.
+
+Input Description | Expected Output
+--- | ---
+User input | Change of user interface based on user input
 
 ## 4.3. /LF30/ Refresh Display Page
 
@@ -96,31 +96,23 @@ Input Description | Expected Output
 --- | ---
 Search string | New display list containing only listings matching the search string
 
-## 4.6. /LF60/ Navigation
-
-The user shall be able to navigate through the cable connectors. To this end, the application must be able to accept clicks on the current display list of cables and open up the selected cable connector for viewing in a separate details page.
-
-Input Description | Expected Output
---- | ---
-Click on specific cable | Clearing of current display list and entering of connector detail view
-
-## 4.7. /LF70/ Cable Detail View
+## 4.6. /LF60/ Cable Detail View
 
 The application shall be able to display the details to any cable model in a list of cables.
 
 Input Description | Expected Output
 --- | ---
-Path to cable model | Cable detail view containing the cable model and a way to initiate data download as well as a way to edit cable details
+Click on cable model | Cable detail view containing the cable model and a way to initiate data download as well as a way to edit cable details
 
-## 4.8. /LF80/ Save New Cable Data
+## 4.7. /LF70/ Save New Cable Data
 
 The application shall be able to take the user input data as file and save it in a suitable location on disk.
 
 Input Description | Expected Output
 --- | ---
-Path to unused file | File at the expected location
+Path to cable definition file | Created/Amended file at location
 
-## 4.9. /LF90/ Export Cable Data as AML
+## 4.8. /LF80/ Export Cable Data as AML
 
 If not yet so, the application shall be able to convert a cable model to AML compliant format and export it for user download.
 
@@ -136,7 +128,7 @@ The system shall not need authentication by password, because the application sh
 
 ## 5.2. /NF20/ Reliability
 
-The application must be designed for optimal uptime. In the event of a fatal crash, the application container shall signal failure using an integrated health check. Outside action shall be necessary to determine cause of failure and to rectify any bugs.
+The application must be designed for optimal uptime. In the event of a fatal crash, the application container shall signal failure using an integrated health check. Outside action will be necessary to determine cause of failure and to rectify any bugs.
 
 ## 5.3. /NF30/ Performance
 
