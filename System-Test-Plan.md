@@ -1,61 +1,10 @@
-## **Table of Contents**
-
-
-[1.Introduction 2](#_Toc225217702)
-
-[1.1Purpose 2](#_Toc225217703)
-
-[1.2Objectives 2](#_Toc225217704)
-
-[2.Functional Scope 2](#_Toc225217705)
-
-[3.Overall Strategy and Approach 2](#_Toc225217706)
-
-[3.1Testing Strategy 2](#_Toc225217707)
-
-[3.2System Testing Entrance Criteria 2](#_Toc225217708)
-
-[3.3Testing Types 2](#_Toc225217709)
-
-[3.4Suspension Criteria and Resumption Requirements 3](#_Toc225217710)
-
-[3.5Test Data 3](#_Toc225217711)
-
-[4.Execution Plan 3](#_Toc225217712)
-
-[4.1Execution Plan 3](#_Toc225217713)
-
-[5.Defect Reporting 3](#_Toc225217714)
-
-[5.1Defect Tracking 3](#_Toc225217715)
-
-[5.2Defect Reporting and Reports 3](#_Toc225217716)
-
-[5.3Defect Management Process 4](#_Toc225217717)
-
-[5.4Defect Severity Definitions 4](#_Toc225217718)
-
-[6.Environment 4](#_Toc225217719)
-
-[6.1Environment 4](#_Toc225217720)
-
-[7.Test Schedule 4](#_Toc225217721)
-
-[8.Assumptions 4](#_Toc225217722)
-
-[9.Risks and Contingencies 4](#_Toc225217723)
-
-[10.Who to Call List 5](#_Toc225217724)
-
-[11.Appendices 5](#_Toc225217725)
-
 # 1.
 
 Introduction
 
 ## 1.1Purpose
 
-This document is a test plan for \&lt;Project Name\&gt; System Testing, produced by the System Testing team. It describes the testing strategy and approach to testing the team will use to verify that the application meets the established requirements of the business prior to release.
+This document is a test plan for the Modelling Wizard for Cables, produced by the System Test Manager. It describes the testing strategy and approach to testing the QA Team will use to verify that the application meets the established requirements of the System Requirement Specification to release.
 
 ## 1.2Objectives
 
