@@ -1,0 +1,177 @@
+# System Test Plan
+
+**Table of Contents**
+
+[1.Introduction 2](#_Toc225217702)
+
+[1.1Purpose 2](#_Toc225217703)
+
+[1.2Objectives 2](#_Toc225217704)
+
+[2.Functional Scope 2](#_Toc225217705)
+
+[3.Overall Strategy and Approach 2](#_Toc225217706)
+
+[3.1Testing Strategy 2](#_Toc225217707)
+
+[3.2System Testing Entrance Criteria 2](#_Toc225217708)
+
+[3.3Testing Types 2](#_Toc225217709)
+
+[3.4Suspension Criteria and Resumption Requirements 3](#_Toc225217710)
+
+[3.5Test Data 3](#_Toc225217711)
+
+[4.Execution Plan 3](#_Toc225217712)
+
+[4.1Execution Plan 3](#_Toc225217713)
+
+[5.Defect Reporting 3](#_Toc225217714)
+
+[5.1Defect Tracking 3](#_Toc225217715)
+
+[5.2Defect Reporting and Reports 3](#_Toc225217716)
+
+[5.3Defect Management Process 4](#_Toc225217717)
+
+[5.4Defect Severity Definitions 4](#_Toc225217718)
+
+[6.Environment 4](#_Toc225217719)
+
+[6.1Environment 4](#_Toc225217720)
+
+[7.Test Schedule 4](#_Toc225217721)
+
+[8.Assumptions 4](#_Toc225217722)
+
+[9.Risks and Contingencies 4](#_Toc225217723)
+
+[10.Who to Call List 5](#_Toc225217724)
+
+[11.Appendices 5](#_Toc225217725)
+
+# 1.
+
+Introduction
+
+## 1.1Purpose
+
+This document is a test plan for \&lt;Project Name\&gt; System Testing, produced by the System Testing team. It describes the testing strategy and approach to testing the team will use to verify that the application meets the established requirements of the business prior to release.
+
+## 1.2Objectives
+
+- Meets the requirements, specifications and the Business rules.
+- Supports the intended business functions and achieves the required software standards.
+- Satisfies the Entrance Criteria for User Acceptance Testing.
+
+# 2.Functional Scope
+
+The Modules in the scope of testing for the \&lt;Project Name\&gt; System Testing are mentioned in the document attached in the following path :
+
+# 3.Overall Strategy and Approach
+
+## 3.1Testing Strategy
+
+\&lt;Project Name\&gt; System Testing will include testing of all functionalities that are in scope (Refer Functional Scope Section) identified. System testing activities will include the testing of new functionalities, modified functionalities, screen level validations, work flows, functionality access, testing of internal &amp; external interfaces.
+
+## 3.2System Testing Entrance Criteria
+
+In order to start system testing, certain requirement must be met for testing readiness. The readiness can be classified into:
+
+## 3.3Testing Types
+
+### 3.3.1Usability Testing
+
+### User interface attributes, cosmetic presentation and content will be tested for accuracy and general usability. The goal of Usability Testing is to ensure that the User Interface is comfortable to use and provides the user with consistent and appropriate access and navigation through the functions of the application (e.g., access keys, consistent tab order, readable fonts etc.)
+
+### 3.3.2Functional Testing
+
+### The objective of this test is to ensure that each element of the component meets the functional requirements of the business as outlined in the:
+
+- Business / Functional Requirements
+- Business rules or conditions
+- Other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
+
+###
+
+
+## 3.4Suspension Criteria and Resumption Requirements
+
+This section will specify the criteria that will be used to suspend all or a portion of the testing activities on the items associated with this test plan.
+
+### 3.4.1Suspension Criteria
+
+### Testing will be suspended if the incidents found will not allow further testing of the system/application under-test. If testing is halted, and changes are made to the hardware, software or database, it is up to the Testing Manager to determine whether the test plan will be re-executed or part of the plan will be re-executed.
+
+###
+
+
+### 3.4.2Resumption Requirements
+
+### Resumption of testing will be possible when the functionality that caused the suspension of testing has been retested successfully.
+
+## 3.5Test Data
+
+Test data requirements are drawn up based on the functional requirements that are due for testing. The testing team will identify test cases that can be grouped into test scenarios and detail the data required to complete the testing activities.
+
+# 4.Execution Plan
+
+## 4.1Execution Plan
+
+The execution plan will detail the test cases to be executed. The Execution plan will be put together to ensure that all the requirements are covered. The execution plan will be designed to accommodate some changes if necessary, if testing is incomplete on any day. All the test cases of the projects under test in this release are arranged in a logical order depending upon their inter dependency.
+
+# 5.Defect Reporting
+
+## 5.1Defect Tracking
+
+\&lt;Tool Name\&gt; will be used for defect/Issue tracking.
+
+## 5.2Defect Reporting and Reports
+
+Defects will be reported until ------------------------- daily. Defect reports will be generated by ----------------------------------------------to be reviewed and analyzed during the daily ------------------------------------defects meeting. The reports will be saved on the network and can be found by accessing the below link:
+
+## 5.3Defect Management Process
+
+\&lt;Define defect management process\&gt;
+
+## 5.4Defect Severity Definitions
+
+| **Critical** | The defect causes a catastrophic or severe error that results in major problems and the functionality rendered is unavailable to the user. A manual procedure cannot be either implemented or a high effort is required to remedy the defect. Examples of a critical defect are as follows:
+- System abends
+- Data cannot flow through a business function/lifecycle
+- Data is corrupted or cannot post to the database
+ |
+| --- | --- |
+| **Medium** | The defect does not seriously impair system function can be categorized as a medium Defect. A manual procedure requiring medium effort can be implemented to remedy the defect. Examples of a medium defect are as follows:
+- Form navigation is incorrect
+- Field labels are not consistent with global terminology
+
+ |
+| **Low** | The defect is cosmetic or has little to no impact on system functionality. A manual procedure requiring low effort can be implemented to remedy the defect. Examples of a low defect are as follows:
+- Repositioning of fields on screens
+- Text font on reports is incorrect
+ |
+
+# 6.Environment
+
+## 6.1Environment
+
+- The System Testing Environment will be used for System Testing.
+
+# 7.Test Schedule
+
+System testing is scheduled for a period of x weeks starting mm/dd/yyyy to mm/dd/yyyy. The test team will complete the execution of all the tests during the first x weeks. The defects retesting and regression testing will occur in the last week of System Testing. The run dates for defect retesting period may be changed according to the need to retest and close the defects. The defects retesting will reduce the number of open defects that need to be carried to UAT.
+
+# 8.Assumptions
+
+- Define test plan assumptions..
+
+# 9.Risks and Contingencies
+
+Define risks and contingencies.
+
+# 10.Who to Call List
+
+To be Updated-----------------------------------------------
+
+# 11.Appendices
