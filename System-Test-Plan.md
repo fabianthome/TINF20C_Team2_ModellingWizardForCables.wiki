@@ -86,17 +86,16 @@ Defects discovered by testing will be fixed by the respective development team, 
 - System abends
 - Data cannot flow through a business function/lifecycle
 - Data is corrupted or cannot post to the database
- |
-| --- | --- |
+
+
 | **Medium** | The defect does not seriously impair system function can be categorized as a medium Defect. A manual procedure requiring medium effort can be implemented to remedy the defect. Examples of a medium defect are as follows:
 - Form navigation is incorrect
 - Field labels are not consistent with global terminology
 
- |
 | **Low** | The defect is cosmetic or has little to no impact on system functionality. A manual procedure requiring low effort can be implemented to remedy the defect. Examples of a low defect are as follows:
 - Repositioning of fields on screens
 - Text font on reports is incorrect
- |
+
 
 # 6. Environment
 
