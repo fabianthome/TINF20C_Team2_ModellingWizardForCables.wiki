@@ -2,17 +2,18 @@
 
 ## 1.1 Purpose
 
-This document is a test plan for the Modelling Wizard for Cables, produced by the System Test Manager. It describes the testing strategy and approach to testing the QA Team will use to verify that the application meets the established requirements of the System Requirement Specification to release.
+This document is a test plan for the Modelling Wizard for Cables, produced by the [System Test Manager](https://github.com/LeonAmtmann). It describes the testing strategy and approach to testing the QA Team will use to verify that the application meets the established requirements of the System Requirement Specification to release.
 
 ## 1.2 Objectives
 
-- Meets the requirements, specifications and the Business rules.
-- Supports the intended business functions and achieves the required software standards.
-- Satisfies the Entrance Criteria for User Acceptance Testing.
+Application
+- meets the System Requirement Specifications and System Architecture Specifications,
+- satisfies the business purpose
+- satisfies the testing thresholds laid out in this document
 
 # 2. Functional Scope
 
-The Modules in the scope of testing for the \&lt;Project Name\&gt; System Testing are mentioned in the document attached in the following path :
+The functions in the scope of testing for the Modelling Wizard for Cables are specified in the System Requirements Specification.
 
 # 3. Overall Strategy and Approach
 
@@ -114,7 +115,7 @@ Define risks and contingencies.
 
 # 10. Who to Call List
 
-To be Updated-----------------------------------------------
+Please mail [zensieren-feurig-0j@icloud.com](mailto:zensieren-feurig-0j@icloud.com) for contact with the Test Manager who will forward your questions.
 
 # 11.Appendices
 Based on [DoIT-TestPlan](https://doit.creighton.edu/sites/doit.creighton.edu/files/basic-page/file/DoIT-TestPlan-SystemPlan-Template.docx)
