@@ -44,14 +44,23 @@ The GUI module should implement the following aspects:
 ## 3.3. Module Context
 
 The GUI module makes up the frontend of this web application, it communicates with the backend by using the
-[[REST API]], using which it sends HTTP requests to the controller module and then awaits the related HTTP
-responses.
+[[REST API]], using which it sends HTTP requests to the controller module and then awaits the related HTTP responses.
 
 ![Module context](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/6ed62be043eed63ff1a9939bd093b8a941fd028a/PROJECT/Git/module-context.drawio.png)
 
 # 4. Analysis
 
 # 5. Design
+
+routes
+
+list page search filters
+
+details button edit
+
+create delete button
+
+api service
 
 ## 5.1. Risks
 
@@ -63,7 +72,28 @@ cors
 
 # 6. Implementation
 
-tbd
+The GUI is written using the Angular framework. This allows different elements of the GUI to be split into components,
+which contain their own html-template, css-styling and typescript code. The components are in the `app/components/`
+directory.
+
+| Component              | Description                                                                                  |
+|------------------------|----------------------------------------------------------------------------------------------|
+| App                    | The root component upon which the website is built.                                          |
+| Header                 | Is always displayed at the top of the page and contains the app title.                       |
+| CableSearch            | The main site that contains sidebar with search/filter options and a CableSearchGrid.        |
+| CableSearchGrid        | Displays a list of cables in a grid. Clicking on a cable will open the corresponding Editor. |
+| CableSearchNumberRange | Contains input fields for number ranges to filter attributes with.                           |
+| Editor                 | Displays detailed information about a cable and lets the user modify it.                     |
+
+The Angular AppRoutingModule is configured to map URL paths to their corresponding sites. The root route `<address>/`
+leads to the CableSearch component, while the `<address>/editor/{id}` route leads to the Editor component, with
+the `{id}` specifying which cable is being edited.
+
+api service
+
+filtering
+
+editing
 
 # 7. Module Tests
 
