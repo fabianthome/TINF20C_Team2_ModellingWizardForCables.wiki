@@ -28,17 +28,15 @@ In order to start system testing, certain requirement must be met for testing re
 
 ### 3.3.1 Usability Testing
 
-### User interface attributes, cosmetic presentation and content will be tested for accuracy and general usability. The goal of Usability Testing is to ensure that the User Interface is comfortable to use and provides the user with consistent and appropriate access and navigation through the functions of the application (e.g., access keys, consistent tab order, readable fonts etc.)
+User interface attributes, cosmetic presentation and content will be tested for accuracy and general usability. The goal of Usability Testing is to ensure that the User Interface is comfortable to use and provides the user with consistent and appropriate access and navigation through the functions of the application (e.g., access keys, consistent tab order, readable fonts etc.)
 
 ### 3.3.2 Functional Testing
 
-### The objective of this test is to ensure that each element of the component meets the functional requirements of the business as outlined in the:
+The objective of this test is to ensure that each element of the component meets the functional requirements of the business as outlined in the:
 
 - Business / Functional Requirements
 - Business rules or conditions
 - Other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
-
-###
 
 
 ## 3.4 Suspension Criteria and Resumption Requirements
