@@ -6,25 +6,38 @@ integration manual for the module.
 
 # 2. Abbreviations
 
-**AML** Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
+**AML** Automation Mark-up Language is an open standard data format for storing and exchanging plant planning data.
 
-**API** Application programming interface
+**API** Application Programming Interface
 
-**HTTP** Hypertext transfer protocol
+**CORS** Cross-Origin Resource Sharing
 
-**GUI** Graphical user interface
+**GUI** Graphical User Interface
 
-**REST** Representational state transfer
+**HTTP** Hypertext Transfer Protocol
 
-**SAS** Software architecture specification
+**JSON** JavaScript Object Notation
 
-**SRS** System requirements specification
+**REST** Representational State Transfer
+
+**SAS** Software Architecture Specification
+
+**SRS** System Requirements Specification
 
 # 3. Module Requirements
 
 ## 3.1. User View
 
+The GUI module provides an interface to the user to communicate with the application. It displays information in the
+user's browser windows, and takes the user inputs and forwards them to the controller module, by sending HTTP
+requests over the [[REST API]] and awaiting the controller's responses.
 
+The controller module should implement the following aspects:
+
+1. Run within the user's browser.
+2. Get and display information about cables.
+3. Offer an editor to create and modify cables.
+4. Send HTTP requests and receive the related responses.
 
 ## 3.2. Requirements
 

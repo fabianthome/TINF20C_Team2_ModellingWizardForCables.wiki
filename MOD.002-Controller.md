@@ -28,10 +28,10 @@ integration manual for the module.
 
 ## 3.1. User View
 
-The controller module is the core of this application as it connects the GUI (MOD.001) that provides communication with
-users with the AML serializer (MOD.003) that provides the main functionality of the application. It receives HTTP
-requests via the [[REST API]] validates them and then controls the AML serializer to generate the correct results, which
-it then responds to the GUI with.
+The controller module is the core of this application as it connects the GUI (MOD.001) and provides communication with
+the AML serializer (MOD.003), which provides the main functionality of the application. It receives HTTP requests via
+the [[REST API]] validates them and then controls the AML serializer to generate the correct results, which it then
+responds to the GUI with.
 
 The controller module should implement the following aspects:
 
@@ -120,7 +120,7 @@ The ASP.NET web-server used by the controller is initialised in the `Programm` c
 requests coming from the GUI using the `Access-Control-Allow-Origin` header.
 
 The controller uses the classes `ProductsController`, `ProductDetailsController` and `FileController` contained within
-the `Controllers/` directory in order to implement the endpoints for different areas of functionality. 
+the `Controllers/` directory in order to implement the endpoints for different areas of functionality.
 
 | Class                      | Routes                                                                                        |
 |----------------------------|-----------------------------------------------------------------------------------------------|

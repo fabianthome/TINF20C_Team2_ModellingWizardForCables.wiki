@@ -34,8 +34,8 @@ maintainable, which requires the usage of logs to deal with unexpected errors.
 
 ## 3.3. Module Context
 
-The logger module interacts with most of the other modules. The provided methods are called by these every time an error occurs,
-a warning is to be given or an important event arises.
+The logger module interacts with most of the other modules. The provided methods are called by these every time an error
+occurs, a warning is to be given or an important event arises.
 
 The modules that interface with the logger module are responsible for providing the logger with the information to log.
 
@@ -59,20 +59,32 @@ represent the severity of the event that is to be logged.
 | Error                           | An issue prevented a task from being completed successfully.                      |
 | Fatal                           | An issue has caused the application to stop functioning.                          |
 
-These four methods take a message of type string as an argument. When logging this message, the date, time and respective
-level of severity is prepended to the message before it is written to the Console and logfile.
+These four methods take a message of type string as an argument. When logging this message, the date, time and
+respective level of severity is prepended to the message before it is written to the Console and logfile.
 
-For each time the application is launched, a new logfile is created with the current date and time being part the filename
-and `.log` being the file extension.
+For each time the application is launched, a new logfile is created with the current date and time being part the
+filename and `.log` being the file extension.
 
 ## 5.1. Risks
 
-The logger module uses the File API built in C#. Writing files on the system the application is running enables the potential
-for directory traversal attacks. For this reason the filepath for the logfiles should be fully encapsulated from users.
+The logger module uses the File API built in C#. Writing files on the system the application is running enables the
+potential for directory traversal attacks. For this reason the filepath for the logfiles should be fully encapsulated
+from users.
+
+In order to write to log files, the application must have permission to access these files, which may be prevented by
+the operating system. In this case, the application can only write logs to the console.
 
 # 6. Implementation
 
-tbd
+The logger module is implemented in the static `Logger` class. It provides the methods `Info`,`Warn`,`Error` and `Fatal`
+to other modules, which take a message of type string as argument. Each of these methods pass the message as well as
+level of severity to the private `Log` method. This method prepends the current date, time and level of severity to the
+message and then writes it to the Console and logfile.
+
+In order to write to logfiles, the logger uses the builtin StreamWriter class. For each time a message gets logged, a
+new StreamWriter instance is created, written to and disposed off. This way, the logfile is only opened by the
+application for the exact moment, the file is being written to. This way, the data written to the file is not lost in
+case the application crashes.
 
 # 7. Module Tests
 
