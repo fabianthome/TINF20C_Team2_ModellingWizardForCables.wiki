@@ -29,10 +29,10 @@ integration manual for the module.
 ## 3.1. User View
 
 The GUI module provides an interface to the user to communicate with the application. It displays information in the
-user's browser windows, and takes the user inputs and forwards them to the controller module, by sending HTTP
-requests over the [[REST API]] and awaiting the controller's responses.
+user's browser windows, and takes the user inputs and forwards them to the controller module, by sending HTTP requests
+over the [[REST API]] and awaiting the controller's responses.
 
-The controller module should implement the following aspects:
+The GUI module should implement the following aspects:
 
 1. Run within the user's browser.
 2. Get and display information about cables.
@@ -41,23 +41,25 @@ The controller module should implement the following aspects:
 
 ## 3.2. Requirements
 
-
-
 ## 3.3. Module Context
+
+The GUI module makes up the frontend of this web application, it communicates with the backend by using the
+[[REST API]], using which it sends HTTP requests to the controller module and then awaits the related HTTP
+responses.
 
 ![Module context](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/6ed62be043eed63ff1a9939bd093b8a941fd028a/PROJECT/Git/module-context.drawio.png)
 
 # 4. Analysis
 
-
-
 # 5. Design
-
-
 
 ## 5.1. Risks
 
+browser support
 
+api
+
+cors
 
 # 6. Implementation
 
