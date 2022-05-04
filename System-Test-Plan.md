@@ -7,23 +7,23 @@ This document is a test plan for the Modelling Wizard for Cables, produced by th
 ## 1.2 Objectives
 
 Application
-- meets the System Requirement Specifications and System Architecture Specifications,
+- meets the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification) and [System Architecture Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Architecture-Specification),
 - satisfies the business purpose
 - satisfies the testing thresholds laid out in this document
 
 # 2. Functional Scope
 
-The functions in the scope of testing for the Modelling Wizard for Cables are specified in the System Requirements Specification.
+The functions in the scope of testing for the Modelling Wizard for Cables are specified in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification).
 
 # 3. Overall Strategy and Approach
 
 ## 3.1 Testing Strategy
 
-\&lt;Project Name\&gt; System Testing will include testing of all functionalities that are in scope (Refer Functional Scope Section) identified. System testing activities will include the testing of new functionalities, modified functionalities, screen level validations, work flows, functionality access, testing of internal &amp; external interfaces.
+The Modelling Wizard for Cables will be tested for all user-facing functionalities that are in scope (refer to Functional Scope section). Testing will include new functionalities, modified functionalities, work flows, functionality access and testing of external interfaces. Data verification is taken care of by logic both in the front and back end, evaluating API-functionality alone is not in scope for this project.
 
 ## 3.2 System Testing Entrance Criteria
 
-In order to start system testing, certain requirement must be met for testing readiness. The readiness can be classified into:
+In order to start system testing, the application has to be deemed ready for evaluation by the development team. 
 
 ## 3.3 Testing Types
 
