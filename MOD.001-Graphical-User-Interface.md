@@ -64,11 +64,15 @@ api service
 
 ## 5.1. Risks
 
-browser support
+The GUI uses the HTML5 standard, which is generally supported by common browsers, however the support for this on any
+browser cannot be guaranteed. Lack of support for this standard may introduce problems ranging from elements being
+displayed incorrectly to key functions being unusable, depending on which features are not supported by the browser.
 
-api
+In addition, communication between the GUI and controller may fail if:
 
-cors
+- Requests are not send to the correct address and path.
+- The frontend is hosted at an address unknown to the backend, resulting in requests being blocked by the CORS policy.
+- The API definition is updated, but the corresponding updates are missing on either frontend or backend.
 
 # 6. Implementation
 
@@ -86,14 +90,15 @@ directory.
 | Editor                 | Displays detailed information about a cable and lets the user modify it.                     |
 
 The Angular AppRoutingModule is configured to map URL paths to their corresponding sites. The root route `<address>/`
-leads to the CableSearch component, while the `<address>/editor/{id}` route leads to the Editor component, with
-the `{id}` specifying which cable is being edited.
+leads to the CableSearch component, while the `<address>/editor/<id>/` route leads to the Editor component, with
+the `<id>` specifying which cable is being edited.
 
-api service
+The components can use the DataService via dependency injection to send API requests to the backend and display the
+received data. It wraps the builtin HttpClient class, which offers functionality to send HTTP requests and return the
+deserialized response using observables.
 
-filtering
-
-editing
+The JSON schemata used for the [[REST API]] are mapped onto TypeScript interfaces, which can be found in
+the `app/models/` directory.
 
 # 7. Module Tests
 

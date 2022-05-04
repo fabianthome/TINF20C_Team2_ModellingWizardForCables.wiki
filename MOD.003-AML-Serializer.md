@@ -44,12 +44,28 @@ The AML serializer module also writes important information and potential error 
 
 # 4. Analysis
 
+load aml and amlx
+map aml to simplified models and back
+provide models to controller
+create custom aml and save
+provide caex files to controller
 
 # 5. Design
 
+aml engine
+
+## 5.1. Risks
+
+external library
+
+caex format
+
+In order to write AML files, the application must have permission to access these files, which may be prevented by
+the operating system. In this case, the application cannot fulfil its purpose.
 
 # 6. Implementation
 
+The AML serializer module is implemented in the AmlSerializer class.
 
 # 7. Module Tests
 

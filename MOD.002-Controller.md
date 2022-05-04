@@ -112,7 +112,7 @@ Communication between the frontend and backend may fail if:
 
 - Requests are not send to the correct address and path.
 - The frontend is hosted at an unknown address, resulting in requests being blocked by the CORS policy.
-- The api definition is updated, but the corresponding updates are missing on either frontend or backend.
+- The API definition is updated, but the corresponding updates are missing on either frontend or backend.
 
 # 6. Implementation
 
