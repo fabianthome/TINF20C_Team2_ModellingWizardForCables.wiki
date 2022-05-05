@@ -61,7 +61,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 ## 4.1 Testsuite <TS-001: Local installation> 
 
-### 4.1.1 
+### 4.1.1 <TC-001-001>
 
 | Testcase ID:            | TC-001-001                  |
 |-------------------------------|----------------------------------|
@@ -69,6 +69,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF10 |
 | Description: | This test cases verifies that the application can run on a local machine |
 
+### 4.1.2 <TC-001-002>
 
 
 # 5. Defect Reporting
