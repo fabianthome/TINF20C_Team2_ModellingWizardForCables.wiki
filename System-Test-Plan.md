@@ -11,11 +11,7 @@ Application
 - satisfies the business purpose
 - satisfies the testing thresholds laid out in this document
 
-# 2. Functional Scope
-
-The functions in the scope of testing for the Modelling Wizard for Cables are specified in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification). The results of testing produce the [System Test Report](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Report).
-
-# 3a. Definitions
+## 1.3 Definitions
 
 **TC:** Test Case
 
@@ -31,6 +27,28 @@ The functions in the scope of testing for the Modelling Wizard for Cables are sp
 
 **STP:** System Test Plan
 
+## 1.4 Product Names and Attributes
+
+| Ref.-ID | Product Number | Product Name | Product Description |
+|---------|----------------|--------------|---------------------|
+| 1       |  V 1.0         | Modelling Wizard for Cables | Program which can be used to view AML cable files, showing cable attributes. Also allows editing of these attributes. |
+
+# 2. Functional Scope
+
+The functions in the scope of testing for the Modelling Wizard for Cables are specified in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification). The results of testing produce the [System Test Report](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Report).
+
+# 3. Features
+
+| Req.-ID | Functionality | Priority | TS ID |
+|---------|---------------|----------|-------|
+| LF10:   | Allows for displaying the available cables as cable overview list | A | TS-001 |
+| LF20:   | Allows for navigating through the application by clicks on different areas | A | TS-001 |
+| LF30:   | Allows for filtering the display list by certain cable attributes | A | TS-001 |
+| LF40:   | Allows for deleting cables from the display list | B | TS-001 |
+| LF50:   | Allows for filtering the display list by cable name | A | TS-001 |
+| LF60:   | Allows for viewing cable details  | A | TS-001 |
+| LF70:   | Allows for saving edited cables | A | TS-001 |
+| LF80:   | Allows for exporting cables as CAEX 2.15 or CAEX 3.0 AML files | A | TS-001 |
 
 # 3. Overall Strategy and Approach
 
