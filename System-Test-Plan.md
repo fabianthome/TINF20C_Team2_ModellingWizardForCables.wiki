@@ -54,7 +54,7 @@ The functions in the scope of testing for the Modelling Wizard for Cables are sp
 
 ## 3.1 Testing Strategy
 
-The Modelling Wizard for Cables will be tested for all user-facing functionalities that are in scope (refer to Functional Scope section). Testing will include new functionalities, modified functionalities, work flows, functionality access and testing of external interfaces. Data verification is taken care of by logic both in the front and back end, evaluating API-functionality alone is not in scope for this project.
+The Modelling Wizard for Cables will be tested for all user-facing functionalities that are in scope (refer to Functional Scope section). Testing will include new functionalities, work flows, functionality access and testing of external interfaces. Data verification is taken care of by logic both in the front and back end, evaluating API-functionality alone is not in scope for this project.
 
 ## 3.2 System Testing Entrance Criteria
 
@@ -102,6 +102,9 @@ Resumption of testing will be possible when the functionality that caused the su
 
 Test data requirements are drawn up based on the functional requirements that are due for testing. The [System Test Manager](https://github.com/LeonAmtmann) will identify test cases that can be grouped into test scenarios and detail the data required to complete the testing activities.
 
+# 3.7 Test Equipment
+
+Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gigabit ethernet internet connection or greater. 
 
 # 4. Execution Plan
 
