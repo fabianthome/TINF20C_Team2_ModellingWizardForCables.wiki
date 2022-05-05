@@ -115,11 +115,11 @@ The application shall be able to display the details to any cable model in a lis
 
 ## 4.7. /LF70/ Save New Cable Data
 
-The application shall be able to take the user input data as file and save it in a suitable location on disk.
+The application shall be able to take user input data and permanently save it for later reference.
 
 | Input Description             | Expected Output                  |
 |-------------------------------|----------------------------------|
-| Path to cable definition file | Created/Amended file at location |
+| User input data | Created/Amended file at location on disk not accessible to user |
 
 ## 4.8. /LF80/ Export Cable Data as AML
 
