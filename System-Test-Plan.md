@@ -69,8 +69,31 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF10 |
 | Description: | This test cases verifies that the application can run on a local machine |
 
-### 4.1.2 <TC-001-002>
+## 4.2 Testsuite <TS-002: Overview and Navigation> 
 
+### 4.2.1 <TC-002-001>
+
+| Testcase ID:            | TC-002-001                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Filtering of displayed cables |
+| Req.-ID:       | LF10 LF30 LF50 |
+| Description: | This test cases verifies that not all cables are displayed all the time and that the user can be sure that a cable with the specified parameters really does not exist if the display list is empty |
+
+### 4.2.2 <TC-002-002>
+
+| Testcase ID:            | TC-002-001                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Accessing cable details view by clicking on overview cable |
+| Req.-ID:       | LF20 |
+| Description: | This test cases verifies that the intended functionality of the cable editor can be accessed by the user. |
+
+### 4.2.3 <TC-002-003>
+
+| Testcase ID:            | TC-002-003                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Accessing overview list by browser back button and GUI |
+| Req.-ID:       | LF20 LF60 |
+| Description: | This test cases verifies that the user can return to the cable overview list in order to view or edit another cable. |
 
 # 5. Defect Reporting
 
