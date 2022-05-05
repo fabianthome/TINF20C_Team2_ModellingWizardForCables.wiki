@@ -69,6 +69,13 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF10 |
 | Description: | This test cases verifies that the application can run on a local machine |
 
+**Test Steps:**
+
+|
+
+
+
+
 ## 4.2 Testsuite <TS-002: Overview and Navigation> 
 
 ### 4.2.1 <TC-002-001>
@@ -78,6 +85,8 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Testcase Name: | Filtering of displayed cables |
 | Req.-ID:       | LF10 LF30 LF50 |
 | Description: | This test cases verifies that not all cables are displayed all the time and that the user can be sure that a cable with the specified parameters really does not exist if the display list is empty |
+
+
 
 ### 4.2.2 <TC-002-002>
 
@@ -94,6 +103,48 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Testcase Name: | Accessing overview list by browser back button and GUI |
 | Req.-ID:       | LF20 LF60 |
 | Description: | This test cases verifies that the user can return to the cable overview list in order to view or edit another cable. |
+
+## 4.3 Testsuite <TS-003: Cable Editing> 
+
+### 4.3.1 <TC-003-001>
+
+| Testcase ID:            | TC-003-001                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Create new cable based on user specified input |
+| Req.-ID:       | LF70 |
+| Description: | This test cases verifies that the user can create his own cable based on the attributes and specifications they want. |
+
+### 4.3.2 <TC-003-002>
+
+| Testcase ID:            | TC-003-002                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Edit details of existing cable with valid data |
+| Req.-ID:       | LF60, LF70 |
+| Description: | This test cases verifies that the user can edit existing cables to their satisfaction. They can remove single connectors, etc. as long as the data stays valid. |
+
+### 4.3.3 <TC-003-003>
+
+| Testcase ID:            | TC-003-003                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Edit details of existing cable with invalid data |
+| Req.-ID:       | LF60, LF70 |
+| Description: | This test cases verifies that changes made by the user, that do not conform to the demanded data model can not be saved. |
+
+### 4.3.4 <TC-003-004>
+
+| Testcase ID:            | TC-003-004                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Export cable as AML |
+| Req.-ID:       | LF80 |
+| Description: | This test cases verifies that the user can export created, unmodified and edited cables as an AML file according to CAEX 2.15 and CAEX 3.0. |
+
+### 4.3.5 <TC-003-005>
+
+| Testcase ID:            | TC-003-005                  |
+|-------------------------------|----------------------------------|
+| Testcase Name: | Remove entire cable |
+| Req.-ID:       | LF40 |
+| Description: | This test cases verifies that the user can safely delete unwanted cables. |
 
 # 5. Defect Reporting
 
