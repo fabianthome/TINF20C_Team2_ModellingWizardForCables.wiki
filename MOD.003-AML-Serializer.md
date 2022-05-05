@@ -20,17 +20,25 @@ integration manual for the module.
 
 ## 3.1. User View
 
-The aml serializer module is an essential module to the application as it writes and reads AML files and AMLX containers.
+The aml serializer module is an essential module to the application as it writes and reads AML files and AMLX
+containers.
 
-The logger module should implement the following aspects:
+- /LF10/: The application must be able to present the user with a listing of currently available cables.
 
-1. Import components AML-files and XAML-containers.
-2. Modify loaded components based on changes defined by the controller.
-3. Generate and export AML-files for components.
+- /LF40/: The application must be able to delete a cable connector from the file system to remove it from the list of
+  available cable connectors.
+
+- /LF60/: The application shall be able to display the details to any cable model in a list of cables.
+
+- /LF70/: The application shall be able to take the user input data as file and save it in a suitable location on disk.
+
+- /LF80/: The application shall be able to convert a cable model to AML compliant format and export it for user
+  download.
 
 ## 3.2. Requirements
 
-
+The AML module implements the product requirements that require the serialization and deserialization of AML data. These
+requirements include:
 
 ## 3.3. Module Context
 
@@ -44,11 +52,8 @@ The AML serializer module also writes important information and potential error 
 
 # 4. Analysis
 
-load aml and amlx
-map aml to simplified models and back
-provide models to controller
-create custom aml and save
-provide caex files to controller
+load aml and amlx map aml to simplified models and back provide models to controller create custom aml and save provide
+caex files to controller
 
 # 5. Design
 
@@ -59,8 +64,8 @@ In order to serialize and deserialize AML files and AMLX containers, the AML ser
 The AML serializer is built upon AML Engine, which is an external library. If this library is updated in the future, it
 may no longer be compatible with the application.
 
-In order to write AML files, the application must have permission to access these files, which may be prevented by
-the operating system. In this case, the application cannot fulfil its purpose.
+In order to write AML files, the application must have permission to access these files, which may be prevented by the
+operating system. In this case, the application cannot fulfil its purpose.
 
 # 6. Implementation
 

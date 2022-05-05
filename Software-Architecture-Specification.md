@@ -29,6 +29,7 @@
     - [7.10. Testability](#710-testability)
     - [7.11. Availability](#711-availability)
 -->
+
 # 1. Introduction
 
 The goal of this project is to develop a web-based application which allows the user to easily configure cables, add
@@ -37,18 +38,26 @@ rules for AML component models are to be created as file output.
 
 ## 1.1. Glossary
 
-**.NET** The .NET Framework is a software development and runtime environment developed by Microsoft for Microsoft
-Windows.
+**.NET** The .NET Framework is a software development and runtime environment developed by Microsoft for the C#
+programming language.
 
-**AML** Automation mark-up language is an open standard data format for storing and exchanging plant planning data.
+**AML** Automation Mark-up Language is an open standard data format for storing and exchanging plant planning data.
 
-**Angular** Angular is an open-source web application framework based on TypeScript.
+**Angular** An open-source web application framework based on TypeScript.
+
+**ASP.NET** ASP.NET is an open-source, server-side web-application framework built upon the .NET framework.
+
+**API** Application Programming Interface.
 
 **HTML** HyperText Markup Language is the standard language for documents meant to be displayed in browsers.
 
-**GUI** Graphical User Interface.
+**HTTP** Hypertext Transfer Protocol.
 
-**Node.js** Node.js is an open-source back-end JavaScript runtime environment.
+**JSON** JavaScript Object Notation.
+
+**Node.js** Node.js is an open-source JavaScript runtime environment.
+
+**REST** Representational State Transfer.
 
 # 2. System Overview
 
@@ -59,19 +68,23 @@ application will parse these desired properties to an AutomationML file.
 ## 2.1. System Environment
 
 The modelling wizard for cable-models is accessible through the Angular front-end within the website of the cable online
-shop. Users are able to export their configurations to AutomationML-compliant files. This export alongside other logic, is
-handled by a C# .NET backend.
+shop. Users are able to export their configurations to AutomationML-compliant files. This export alongside other logic,
+is handled by an ASP.NET backend.
 
 ## 2.2. Software Environment
 
-The application relies on the framework [Angular](https://angular.io/), which uses the back-end JavaScript runtime
-environment [Node.js](https://nodejs.org/). When the application is running, the user can access the GUI with any browser
-supporting the [HTML 5 standard](https://html.spec.whatwg.org/multipage/).
+The frontend of this application relies on the framework [Angular](https://angular.io/), which uses the back-end
+JavaScript runtime environment [Node.js](https://nodejs.org/). When the application is running, the user can access the
+GUI with any browser supporting the [HTML 5 standard](https://html.spec.whatwg.org/multipage/).
+
+The backend of the application used the framework [ASP.NET](https://www.asp.net/), which is designed for
+the [Windows](https://www.microsoft.com/en-us/windows) operating systems. Other operations may not support this
+framework.
+
+The frontend and backend communicate via a [[REST API]]. Therefore, both the frontend and backend must be configured to
+use available ports.
 
 # 3. Quality Concept
-
-The primary goal of this system is to surpass the solutions of other cable online shops. In order to archive this,
-different criteria have to be considered. These include:
 
 ## 3.1. Functionality
 
@@ -127,19 +140,36 @@ In order for the GUI to maintain these characteristics, the following guidelines
 
 # 4. Architectural Concept
 
-Almost all the logic is contained in the controller, which forms the center of the entire system architecture and
-contains all functionality. There is only one layer that is user-facing, the GUI.<br>
+The application is split into two layers, the presentation layer and the execution layer.
 
 ![Architecture diagram](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/blob/master/PROJECT/Git/Architectural_Concept.png)
 
-The controller is the main control unit. It is responsible for the communication between the GUI and host system. This controller is the core of the application and is responsible for all AML file management and file system access.
+The presentation layer consists of the graphical user interface, which is tasked with handling user interaction. It
+displays information to the user using data received from the execution layer, and sends requested changes to it.
+
+The execution layer contains most of the complex business logic. It receives requests from the presentation layer and
+responds to these with the requested data, or makes changes to the existing data based on these requests. It manages the
+files used the store the data and creates log files to write down information about important events and potential
+errors that may occur.
 
 # 5. System Design
 
+The application is designed in a frontend-backend architecture. The frontend represents the presentation layer, while
+the backend represents the execution layer. They communicate via the [[REST API]], with the frontend sending HTTP
+requests and the backend returning matching HTTP responses.
+
 ![System Design](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/8e5291930f9c0e69cd63591a0489499303567195/PROJECT/Git/system-design.drawio.png)
 
-The system of the modelling wizard for cable-models is characterized by its web-GUI for cable online-shops. This web-GUI is implemented with Angular. 
-The users need the system for configuration of their cables within the browser interface. Afterwards they can download the current configuration in form of an AutomationML-package that applies to the rules for AML-Component models (AML-DDs).
+The frontend consists of one module, the GUI (MOD.001). The GUI is an Angular website, which can be accessed from the
+user's web browser. It is tasked with displaying information to the user and taking their inputs. This works by sending
+HTTP requests to the backend, which responds with the data to display. The GUI also performs minor logic like filtering
+and ordering search results.
+
+The backend takes care of the complex business logic. It consists of three modules, the controller (MOD.002), the AML
+serializer (MOD.003) and the logger (MOD.004). The controller handles the incoming HTTP requests sent from the GUI. It
+validates and interprets them, and then controls the AML serializer to perform the desired tasks. The AML serializer
+reads and writes AML data to AML files and AMLX containers. The logger is used by both the AML serializer and controller
+to log important events and potential errors.
 
 # 6. Subsystem Specification
 
@@ -147,55 +177,55 @@ The users need the system for configuration of their cables within the browser i
 
 This module specifies and implements the graphical user interface (GUI) and manages all possible in- and outputs.
 
-<MOD.001> | Graphical User Interface
---- | ---
-System requirements covered | /LF10/, /LF20/, /LF50/
-Services | - Handle the user input <br>- View existing cables <br>- Create, modify and delete cables<br>- Provide images and documents for specific cables <br>- Communicate changes to backend
-Interfaces | Frontend of the [[REST API]]
-External Data | ---
-Storage Location | frontend/src/app/
-Module documentation | [[MOD.001 Graphical User Interface]]
+| <MOD.001>                   | Graphical User Interface                                                                                                                                                             |
+|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| System requirements covered | /LF10/, /LF20/, /LF30/, /LF50/, /LF60/                                                                                                                                               |
+| Services                    | - Handle the user input <br>- View existing cables <br>- Create, modify and delete cables<br>- Provide images and documents for specific cables <br>- Communicate changes to backend |
+| Interfaces                  | Frontend of the [[REST API]]                                                                                                                                                         |
+| External Data               | ---                                                                                                                                                                                  |
+| Storage Location            | Frontend/src/app/                                                                                                                                                                    |
+| Module documentation        | [[MOD.001 Graphical User Interface]]                                                                                                                                                 |
 
 ## 6.2. MOD.002 Controller
 
 The controller manages incoming request and the conversation between the user and the database.
 
-<MOD.002> | Controller
---- | ---
-System requirements covered | /LF10/, /LF30/, /LF40/
-Services | - Respond to the GUI requests <br>- Load requested files and other data <br>- Get AML data from AML Serizalizer
-Interfaces | - Backend of the [[REST API]]<br>- Send information to Logger<br>- Control operations in AML Serializer
-External Data | ---
-Storage Location | CableWizardBackend/Controllers/
-Module documentation | [[MOD.002 Controller]]
+| <MOD.002>                   | Controller                                                                                                     |
+|-----------------------------|----------------------------------------------------------------------------------------------------------------|
+| System requirements covered | /LF10/, /LF30/, /LF40/, /LF60/, /LF70/, /LF80/                                                                 |
+| Services                    | - Respond to the GUI requests <br>- Load requested files and other data <br>- Get AML data from AML serializer |
+| Interfaces                  | - Backend of the [[REST API]]<br>- Send information to logger<br>- Control operations in AML serializer        |
+| External Data               | ---                                                                                                            |
+| Storage Location            | CableWizardBackend/Controllers/                                                                                |
+| Module documentation        | [[MOD.002 Controller]]                                                                                         |
 
 ## 6.3. MOD.003 AML Serializer
 
 The serializer converts the information about a particular cable in the database into a AutomationML-compliant format
 and transfer that data to the controller.
 
-<MOD.003> | AML Serializer
---- | ---
-System requirements covered | /LF50/
-Services | - Convert cable information to file <br>- Provide structured AML packages
-Interfaces | - Getting and setting AML data for Controller <br>- Logging events and errors
-External Data | - AML files
-Storage Location | CableWizardBackend/AmlSerializer.cs
-Module documentation | [[MOD.003 AML Serializer]]
+| <MOD.003>                   | AML Serializer                                                                |
+|-----------------------------|-------------------------------------------------------------------------------|
+| System requirements covered | /LF10/, /LF40/, /LF60/, /LF70/, /LF80/                                        |
+| Services                    | - Convert cable information to file <br>- Provide structured AML packages     |
+| Interfaces                  | - Getting and setting AML data for Controller <br>- Logging events and errors |
+| External Data               | - AML files                                                                   |
+| Storage Location            | Backend/AmlSerializer.cs                                                      |
+| Module documentation        | [[MOD.003 AML Serializer]]                                                    |
 
 ## 6.4. MOD.004 Logger
 
 The Logging module provides the logic for logging the systems status and the current state of <br>conversion. This
 information will help the users to understand the converting process and achieve error information if necessary.
 
-<MOD.004> | Logger
---- | ---
-System requirements covered | /LF10/, /LF40/
-Services | - Write timestamped information about events to the console and logfiles.
-Interfaces | - Info, Warn, Error and Fatal methods to communicate messaged to be logged.
-External Data | - Log files
-Storage Location | CableWizardBackend/Logger.cs
-Module documentation | [[MOD.004 Logger]]
+| <MOD.004>                   | Logger                                                                      |
+|-----------------------------|-----------------------------------------------------------------------------|
+| System requirements covered | /NF40/                                                                      |
+| Services                    | - Write timestamped information about events to the console and logfiles.   |
+| Interfaces                  | - Info, Warn, Error and Fatal methods to communicate messaged to be logged. |
+| External Data               | - Log files                                                                 |
+| Storage Location            | Backend/Logger.cs                                                           |
+| Module documentation        | [[MOD.004 Logger]]                                                          |
 
 # 7. Technical Concepts
 
@@ -223,8 +253,10 @@ into other websites.
 
 ## 7.5. Deployment
 
-To deploy the application, the content of production build directory must be moved to a web server. Because these files
-are static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
+To deploy the frontend, the content of production build directory must be moved to a web server. Because these files are
+static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
+
+To deploy the backend, a production build must be generated and the executable simply has to be launched.
 
 ## 7.6. Data Validation
 
