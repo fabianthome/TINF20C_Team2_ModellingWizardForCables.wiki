@@ -174,7 +174,11 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 | Step | Action | Expected result |
 |------|--------|-----------------|
-| 1    |  |  |
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on cable to be edited | Cable details present themselves | 
+| 3    | Click on attribute or specification list | List containing attributes or specifications opens | 
+| 4    | Enter test data into the field | Field now contains edited data | 
+| 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. |
 
 ### 4.3.4 <TC-003-004>
 
@@ -188,7 +192,9 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 | Step | Action | Expected result |
 |------|--------|-----------------|
-| 1    |  |  |
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on cable to be downloaded | Cable details present themselves | 
+| 3    | Click on the download button for specified CAEX version | Cable is downloaded to user machine | 
 
 ### 4.3.5 <TC-003-005>
 
@@ -200,9 +206,12 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 **Test Steps:**
 
+
 | Step | Action | Expected result |
 |------|--------|-----------------|
-| 1    |  |  |
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on cable to be deleted | Cable details present themselves | 
+| 3    | Click on the delete button | Cable is deleted from disk and user is returned to display list. |
 
 # 5. Defect Reporting
 
