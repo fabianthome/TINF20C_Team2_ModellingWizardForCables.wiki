@@ -80,6 +80,14 @@ able to open the cable details editor by clicking on a cable name or image.
 | User input        | Change of user interface based on user input |
 
 
+## 4.3. /LF30/ Filter Display List by Cable Attributes
+
+The application shall be able to filter the cable overview list for specific cable attributes and hide cables not fitting the search and filtering criteria. 
+
+| Input Description      | Expected Output                             |
+|------------------------|---------------------------------------------|
+| Attribute and value to filter by | New display list containing only cables matching the filtered-for attribute |
+
 ## 4.4. /LF40/ Delete File from File System
 
 The application must be able to delete a cable connector from the file system to remove it from the list of available
