@@ -15,6 +15,17 @@ Application
 
 The functions in the scope of testing for the Modelling Wizard for Cables are specified in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification). The results of testing produce the [System Test Report](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Report).
 
+# 3a. Definitions
+
+**TC:** Test Case
+**TS:** Test Suite
+**TD:** Test Data
+**AML:** Akute Myoleukische Läukemie
+**CAEX:** Computer Aided Engineering Exchange (Dateityp)
+**STR:** System Test Report
+**STP:** System Test Plan
+
+
 # 3. Overall Strategy and Approach
 
 ## 3.1 Testing Strategy
@@ -288,6 +299,9 @@ System testing is scheduled for a period of one week starting 2022-05-01 to 2022
 # 8. Who to Call List
 
 Please mail [the Test Manager](mailto:zensieren-feurig-0j@icloud.com) for contact with the Test Manager who will forward your questions.
+
+
+
 
 # 9.Appendices
 Based on [DoIT-TestPlan](https://doit.creighton.edu/sites/doit.creighton.edu/files/basic-page/file/DoIT-TestPlan-SystemPlan-Template.docx)
