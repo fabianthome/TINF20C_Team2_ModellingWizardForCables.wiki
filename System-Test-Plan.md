@@ -71,9 +71,9 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 **Test Steps:**
 
-|
-
-
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list will present itself. |
 
 
 ## 4.2 Testsuite <TS-002: Overview and Navigation> 
@@ -86,7 +86,13 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF10 LF30 LF50 |
 | Description: | This test cases verifies that not all cables are displayed all the time and that the user can be sure that a cable with the specified parameters really does not exist if the display list is empty |
 
+**Test Steps:**
 
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself |
+| 2    | Enter a string into the search bar | Display list narrows down to only show cables which names contain the search string. |
+| 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. |
 
 ### 4.2.2 <TC-002-002>
 
@@ -96,6 +102,13 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF20 |
 | Description: | This test cases verifies that the intended functionality of the cable editor can be accessed by the user. |
 
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on cable name or image | Cable details are presented to the user |
+
 ### 4.2.3 <TC-002-003>
 
 | Testcase ID:            | TC-002-003                  |
@@ -103,6 +116,13 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Testcase Name: | Accessing overview list by browser back button and GUI |
 | Req.-ID:       | LF20 LF60 |
 | Description: | This test cases verifies that the user can return to the cable overview list in order to view or edit another cable. |
+
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on browser back button or cancel button | Cable overview list is again presented to the user |
 
 ## 4.3 Testsuite <TS-003: Cable Editing> 
 
@@ -112,7 +132,17 @@ Test data requirements are drawn up based on the functional requirements that ar
 |-------------------------------|----------------------------------|
 | Testcase Name: | Create new cable based on user specified input |
 | Req.-ID:       | LF70 |
-| Description: | This test cases verifies that the user can create his own cable based on the attributes and specifications they want. |
+| Description: | This test cases verifies that the user can create their own cable based on the attributes and specifications they want. |
+
+
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on add button | Cable editor is presented to the user |
+| 3    | Input cable data | Cable data is shown in editable form to the user, cable is not yet saved. |
+| 4    | Hit save button | Cable is saved and now available in the cable overview list. |
 
 ### 4.3.2 <TC-003-002>
 
@@ -122,6 +152,16 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF60, LF70 |
 | Description: | This test cases verifies that the user can edit existing cables to their satisfaction. They can remove single connectors, etc. as long as the data stays valid. |
 
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself |
+| 2    | Click on cable to be edited | Cable details present themselves | 
+| 3    | Click on attribute or specification list | List containing attributes or specifications opens | 
+| 4    | Enter test data into the field | Field now contains edited data | 
+| 5    | Hit save button | Cable is saved and now available in the cable overview list. |
+
 ### 4.3.3 <TC-003-003>
 
 | Testcase ID:            | TC-003-003                  |
@@ -129,6 +169,12 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Testcase Name: | Edit details of existing cable with invalid data |
 | Req.-ID:       | LF60, LF70 |
 | Description: | This test cases verifies that changes made by the user, that do not conform to the demanded data model can not be saved. |
+
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    |  |  |
 
 ### 4.3.4 <TC-003-004>
 
@@ -138,6 +184,12 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Req.-ID:       | LF80 |
 | Description: | This test cases verifies that the user can export created, unmodified and edited cables as an AML file according to CAEX 2.15 and CAEX 3.0. |
 
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    |  |  |
+
 ### 4.3.5 <TC-003-005>
 
 | Testcase ID:            | TC-003-005                  |
@@ -145,6 +197,12 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Testcase Name: | Remove entire cable |
 | Req.-ID:       | LF40 |
 | Description: | This test cases verifies that the user can safely delete unwanted cables. |
+
+**Test Steps:**
+
+| Step | Action | Expected result |
+|------|--------|-----------------|
+| 1    |  |  |
 
 # 5. Defect Reporting
 
