@@ -370,7 +370,7 @@ System testing is scheduled for a period of one week starting 2022-05-01 to 2022
 
 ![schedule](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/dev/PROJECT/STP/stp-schedule.png)
 
-No budget is required as they are all performed by hand. 
+No budget is required as all tests are all performed by hand. 
 
 # 9. Who to Call List
 
