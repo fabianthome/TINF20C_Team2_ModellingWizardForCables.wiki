@@ -50,17 +50,17 @@ The functions in the scope of testing for the Modelling Wizard for Cables are sp
 | LF70:   | Allows for saving edited cables | A | TS-003 |
 | LF80:   | Allows for exporting cables as CAEX 2.15 or CAEX 3.0 AML files | A | TS-003 |
 
-# 3. Overall Strategy and Approach
+# 4. Overall Strategy and Approach
 
-## 3.1 Testing Strategy
+## 4.1 Testing Strategy
 
 The Modelling Wizard for Cables will be tested for all user-facing functionalities that are in scope (refer to Functional Scope section). Testing will include new functionalities, work flows, functionality access and testing of external interfaces. Data verification is taken care of by logic both in the front and back end, evaluating API-functionality alone is not in scope for this project.
 
-## 3.2 System Testing Entrance Criteria
+## 4.2 System Testing Entrance Criteria
 
 In order to start system testing, the application has to be deemed ready for evaluation by the development team. 
 
-## 3.3 Test Preparation
+## 4.3 Test Preparation
 
 The creation of tests will be application case-based. Three main application cases can be identified, the Local installation, Overview & Navigation and Cable Editing.
 
@@ -70,13 +70,13 @@ The Overview and Navigation is another application case, that ensures a safe and
 
 The last main application case is the Cable Editing itself. Whenever the user wants to create a cable, work on an existing one or delete any cable, the system should respond correct and save the changes to its database as that is the core feature of the Modelling Wizard.
 
-## 3.4 Testing Types
+## 4.4 Testing Types
 
-### 3.4.1 Usability Testing
+### 4.4.1 Usability Testing
 
 User interface attributes, cosmetic presentation and content will be tested for accuracy and general usability. The goal of Usability Testing is to ensure that the User Interface is comfortable to use and provides the user with consistent and appropriate access and navigation through the functions of the application (e.g., access keys, consistent filter view, readable fonts etc.)
 
-### 3.4.2 Functional Testing
+### 4.4.2 Functional Testing
 
 The objective of this test is to ensure that each element of the component meets the functional requirements as outlined in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification):
 
@@ -85,32 +85,32 @@ The objective of this test is to ensure that each element of the component meets
 - other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
 
 
-## 3.5 Suspension Criteria and Resumption Requirements
+## 4.5 Suspension Criteria and Resumption Requirements
 
 This section will specify the criteria that will be used to suspend all or a portion of the testing activities on the items associated with this test plan.
 
-### 3.5.1 Suspension Criteria
+### 4.5.1 Suspension Criteria
 
 Testing will be suspended if the incidents found will not allow further testing of the Wizard. If testing is halted, and changes are made to the front end or back end, it is up to the Testing Manager to determine when the test plan will be re-executed.
 
 
-### 3.5.2 Resumption Requirements
+### 4.5.2 Resumption Requirements
 
 Resumption of testing will be possible when the functionality that caused the suspension of testing has been retested successfully.
 
-## 3.6 Test Data
+## 4.6 Test Data
 
 Test data requirements are drawn up based on the functional requirements that are due for testing. The [System Test Manager](https://github.com/LeonAmtmann) will identify test cases that can be grouped into test scenarios and detail the data required to complete the testing activities.
 
-# 3.7 Test Equipment
+# 4.7 Test Equipment
 
 Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gigabit ethernet internet connection or greater. 
 
-# 4. Execution Plan
+# 5. Execution Plan
 
-## 4.1 Testsuite <TS-001: Local installation> 
+## 5.1 Testsuite <TS-001: Local installation> 
 
-### 4.1.1 <TC-001-001>
+### 5.1.1 <TC-001-001>
 
 | Testcase ID:            | TC-001-001                  |
 |-------------------------------|----------------------------------|
@@ -125,9 +125,9 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list will present itself. |
 
 
-## 4.2 Testsuite <TS-002: Overview and Navigation> 
+## 5.2 Testsuite <TS-002: Overview and Navigation> 
 
-### 4.2.1 <TC-002-001>
+### 5.2.1 <TC-002-001>
 
 | Testcase ID:            | TC-002-001                  |
 |-------------------------------|----------------------------------|
@@ -152,7 +152,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 3       | 🍆 | \<empty\> |
 | 4       | M41 | Length: Minimum: 5 |
 
-### 4.2.2 <TC-002-002>
+### 5.2.2 <TC-002-002>
 
 | Testcase ID:            | TC-002-001                  |
 |-------------------------------|----------------------------------|
@@ -167,7 +167,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 1    | Open front end | Display list presents itself |
 | 2    | Click on cable name or image | Cable details are presented to the user |
 
-### 4.2.3 <TC-002-003>
+### 5.2.3 <TC-002-003>
 
 | Testcase ID:            | TC-002-003                  |
 |-------------------------------|----------------------------------|
@@ -182,9 +182,9 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 1    | Open front end | Display list presents itself |
 | 2    | Click on browser back button or cancel button | Cable overview list is again presented to the user |
 
-## 4.3 Testsuite <TS-003: Cable Editing> 
+## 5.3 Testsuite <TS-003: Cable Editing> 
 
-### 4.3.1 <TC-003-001>
+### 5.3.1 <TC-003-001>
 
 | Testcase ID:            | TC-003-001                  |
 |-------------------------------|----------------------------------|
@@ -209,7 +209,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 # TODO EVERYTHING DATA RELATED
 
-### 4.3.2 <TC-003-002>
+### 5.3.2 <TC-003-002>
 
 | Testcase ID:            | TC-003-002                  |
 |-------------------------------|----------------------------------|
@@ -227,7 +227,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Cable is saved and now available in the cable overview list. |
 
-### 4.3.3 <TC-003-003>
+### 5.3.3 <TC-003-003>
 
 | Testcase ID:            | TC-003-003                  |
 |-------------------------------|----------------------------------|
@@ -245,7 +245,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. |
 
-### 4.3.4 <TC-003-004>
+### 5.3.4 <TC-003-004>
 
 | Testcase ID:            | TC-003-004                  |
 |-------------------------------|----------------------------------|
@@ -268,7 +268,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 1       | "BCC M415-M415-3A-312-PX0534-035" | 2.15 |
 | 2       | "BCC M415-M415-3A-312-PX0534-035" | 3.0 |
 
-### 4.3.5 <TC-003-005>
+### 5.3.5 <TC-003-005>
 
 | Testcase ID:            | TC-003-005                  |
 |-------------------------------|----------------------------------|
@@ -291,21 +291,21 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 |---------|--------------|
 | 1       | "BCC M313-M313-30-300-EX43T2-050"
 
-# 5. Defect Reporting
+# 6. Defect Reporting
 
-## 5.1 Defect Tracking
+## 6.1 Defect Tracking
 
 GitHub Issues will be used to keep track of any failed tests.
 
-## 5.2 Defect Reporting and Reports
+## 6.2 Defect Reporting and Reports
 
 Defects will be reported by the [System Test Manager](https://github.com/LeonAmtmann) to the [Front End](https://github.com/thorsten-rausch) [Development Team](https://github.com/kevinpauer) and [Back End Development Team](https://github.com/fabianthome) directly via arbitrary communication channel.
 
-## 5.3 Defect Management Process
+## 6.3 Defect Management Process
 
 Defects discovered by testing will be fixed by the respective development team, status reports are delivered in the regularly scheduled meetings. 
 
-## 5.4 Defect Severity Definitions
+## 6.4 Defect Severity Definitions
 
 | **Critical** | The defect causes a catastrophic or severe error that results in major problems and the functionality rendered is unavailable to the user. A manual procedure cannot be either implemented or a high effort is required to remedy the defect. Examples of a critical defect are as follows:
 - System abends
@@ -322,13 +322,13 @@ Defects discovered by testing will be fixed by the respective development team, 
 - Text font on reports is incorrect
 
 
-# 6. Environment
+# 7. Environment
 
-## 6.1 Environment
+## 7.1 Environment
 
 System tests will be conducted by cloning the most recent status of the git repository, running the code in a suitable program environment and loading the front end in various browsers of choice. Then, inputs are taken and any unexpected behavior noted.
 
-# 7. Test Schedule and Budget
+# 8. Test Schedule and Budget
 
 System testing is scheduled for a period of one week starting 2022-05-01 to 2022-05-06. The System Test Manager will complete the execution of all the tests during the first week. The defects retesting will occur in the last day of System Testing. The run dates for defect retesting period may be changed according to the need to retest and close the defects. The defects retesting will reduce the number of open defects to a minimum, a complete closure of all defects should be strived towards but is not strictly necessary, as long as the defects are not critical.
 
@@ -336,12 +336,12 @@ System testing is scheduled for a period of one week starting 2022-05-01 to 2022
 
 No budget is required as they are all performed by hand. 
 
-# 8. Who to Call List
+# 9. Who to Call List
 
 Please mail [the Test Manager](mailto:zensieren-feurig-0j@icloud.com) for contact with the Test Manager who will forward your questions.
 
 
 
 
-# 9.Appendices
+# 10.Appendices
 Based on [DoIT-TestPlan](https://doit.creighton.edu/sites/doit.creighton.edu/files/basic-page/file/DoIT-TestPlan-SystemPlan-Template.docx)
