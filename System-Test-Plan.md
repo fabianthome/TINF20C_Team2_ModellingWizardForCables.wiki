@@ -18,7 +18,7 @@
     + [4.5.1 Suspension Criteria](#451-suspension-criteria)
     + [4.5.2 Resumption Requirements](#452-resumption-requirements)
   * [4.6 Test Data](#46-test-data)
-- [4.7 Test Equipment](#47-test-equipment)
+  * [4.7 Test Equipment](#47-test-equipment)
 - [5. Execution Plan](#5-execution-plan)
   * [5.1 Testsuite \<TS-001\>: Local installation>](#51-testsuite--ts-001--local-installation-)
   * [5.2 Testsuite \<TS-002\>: Overview and Navigation>](#52-testsuite--ts-002--overview-and-navigation-)
