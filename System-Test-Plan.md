@@ -13,7 +13,7 @@ Application
 
 # 2. Functional Scope
 
-The functions in the scope of testing for the Modelling Wizard for Cables are specified in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification).
+The functions in the scope of testing for the Modelling Wizard for Cables are specified in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification). The results of testing produce the [System Test Report](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Report).
 
 # 3. Overall Strategy and Approach
 
