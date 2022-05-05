@@ -94,6 +94,15 @@ Test data requirements are drawn up based on the functional requirements that ar
 | 2    | Enter a string into the search bar | Display list narrows down to only show cables which names contain the search string. |
 | 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. |
 
+**Testdata: TD-002-001**
+
+| Dataset | Searchstring | Attributes |
+|---------|--------------|------------|
+| 1       | M41 | \<empty\> |
+| 2       | \<empty\> | Length: Minimum: 5 |
+| 3       | 🍆 | \<empty\> |
+| 4       | M41 | Length: Minimum: 5 |
+
 ### 4.2.2 <TC-002-002>
 
 | Testcase ID:            | TC-002-001                  |
@@ -143,6 +152,13 @@ Test data requirements are drawn up based on the functional requirements that ar
 | 2    | Click on add button | Cable editor is presented to the user |
 | 3    | Input cable data | Cable data is shown in editable form to the user, cable is not yet saved. |
 | 4    | Hit save button | Cable is saved and now available in the cable overview list. |
+
+**Testdata: TD-003-001**
+
+| Dataset | Cablename |           |
+|---------|--------------|------------|
+
+# TODO EVERYTHING DATA RELATED
 
 ### 4.3.2 <TC-003-002>
 
@@ -195,6 +211,13 @@ Test data requirements are drawn up based on the functional requirements that ar
 | 1    | Open front end | Display list presents itself |
 | 2    | Click on cable to be downloaded | Cable details present themselves | 
 | 3    | Click on the download button for specified CAEX version | Cable is downloaded to user machine | 
+
+**Testdata: TD-003-004**
+
+| Dataset | Cablename | CAEX Version |
+|---------|--------------|------------|
+| 1       | "BCC M415-M415-3A-312-PX0534-035" | 2.15 |
+| 2       | "BCC M415-M415-3A-312-PX0534-035" | 3.0 |
 
 ### 4.3.5 <TC-003-005>
 
