@@ -60,13 +60,23 @@ The Modelling Wizard for Cables will be tested for all user-facing functionaliti
 
 In order to start system testing, the application has to be deemed ready for evaluation by the development team. 
 
-## 3.3 Testing Types
+## 3.3 Test Preparation
 
-### 3.3.1 Usability Testing
+The creation of tests will be application case-based. Three main application cases can be identified, the Local installation, Overview & Navigation and Cable Editing.
+
+The Local Installation is the smallest application case. It is necessary to make sure, that the program works properly when installed and hosted on a local machine. The other test cases use the version hosted on a webserver, as it is assumed that the local version is safer and less error prone.
+
+The Overview and Navigation is another application case, that ensures a safe and user-friendly navigation through the app. It also ensures, that the filter options work as intended, because without a good overview the navigation would not work as intended.  
+
+The last main application case is the Cable Editing itself. Whenever the user wants to create a cable, work on an existing one or delete any cable, the system should respond correct and save the changes to its database as that is the core feature of the Modelling Wizard.
+
+## 3.4 Testing Types
+
+### 3.4.1 Usability Testing
 
 User interface attributes, cosmetic presentation and content will be tested for accuracy and general usability. The goal of Usability Testing is to ensure that the User Interface is comfortable to use and provides the user with consistent and appropriate access and navigation through the functions of the application (e.g., access keys, consistent filter view, readable fonts etc.)
 
-### 3.3.2 Functional Testing
+### 3.4.2 Functional Testing
 
 The objective of this test is to ensure that each element of the component meets the functional requirements as outlined in the [System Requirement Specification](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification):
 
@@ -75,22 +85,23 @@ The objective of this test is to ensure that each element of the component meets
 - other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
 
 
-## 3.4 Suspension Criteria and Resumption Requirements
+## 3.5 Suspension Criteria and Resumption Requirements
 
 This section will specify the criteria that will be used to suspend all or a portion of the testing activities on the items associated with this test plan.
 
-### 3.4.1 Suspension Criteria
+### 3.5.1 Suspension Criteria
 
 Testing will be suspended if the incidents found will not allow further testing of the Wizard. If testing is halted, and changes are made to the front end or back end, it is up to the Testing Manager to determine when the test plan will be re-executed.
 
 
-### 3.4.2 Resumption Requirements
+### 3.5.2 Resumption Requirements
 
 Resumption of testing will be possible when the functionality that caused the suspension of testing has been retested successfully.
 
-## 3.5 Test Data
+## 3.6 Test Data
 
 Test data requirements are drawn up based on the functional requirements that are due for testing. The [System Test Manager](https://github.com/LeonAmtmann) will identify test cases that can be grouped into test scenarios and detail the data required to complete the testing activities.
+
 
 # 4. Execution Plan
 
