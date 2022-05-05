@@ -328,11 +328,13 @@ Defects discovered by testing will be fixed by the respective development team, 
 
 System tests will be conducted by cloning the most recent status of the git repository, running the code in a suitable program environment and loading the front end in various browsers of choice. Then, inputs are taken and any unexpected behavior noted.
 
-# 7. Test Schedule
+# 7. Test Schedule and Budget
 
 System testing is scheduled for a period of one week starting 2022-05-01 to 2022-05-06. The System Test Manager will complete the execution of all the tests during the first week. The defects retesting will occur in the last day of System Testing. The run dates for defect retesting period may be changed according to the need to retest and close the defects. The defects retesting will reduce the number of open defects to a minimum, a complete closure of all defects should be strived towards but is not strictly necessary, as long as the defects are not critical.
 
 ![schedule](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/dev/PROJECT/STP/stp-schedule.png)
+
+No budget is required as they are all performed by hand. 
 
 # 8. Who to Call List
 
