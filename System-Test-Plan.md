@@ -281,7 +281,7 @@ System tests will be conducted by cloning the most recent status of the git repo
 
 # 7. Test Schedule
 
-System testing is scheduled for a period of 4 weeks starting 2022-03-01 to 2022-05-06. The System Test Manager will complete the execution of all the tests during the first 3 weeks. The defects retesting will occur in the last week of System Testing. The run dates for defect retesting period may be changed according to the need to retest and close the defects. The defects retesting will reduce the number of open defects to a minimum, a complete closure of all defects should be strived towards but is not strictly necessary, as long as the defects are not critical.
+System testing is scheduled for a period of one weeks starting 2022-05-01 to 2022-05-06. The System Test Manager will complete the execution of all the tests during the first 3 weeks. The defects retesting will occur in the last week of System Testing. The run dates for defect retesting period may be changed according to the need to retest and close the defects. The defects retesting will reduce the number of open defects to a minimum, a complete closure of all defects should be strived towards but is not strictly necessary, as long as the defects are not critical.
 
 # 8. Assumptions
 
