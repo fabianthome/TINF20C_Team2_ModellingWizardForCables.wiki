@@ -41,6 +41,20 @@ The GUI module should implement the following aspects:
 
 ## 3.2. Requirements
 
+The GUI module is responsible for displaying information and taking user inputs, and thus takes part in fulfilling all
+requirements that involve direct user interaction. These requirements include:
+
+- /LF10/: The application must be able to present the user with a listing of currently available cables.
+
+- /LF20/: The user shall be able to navigate through the application by clickable user interface.
+
+- /LF30/: The application shall be able to refresh the list of available cable connectors.
+
+- /LF40/: The application shall be capable of receiving a search string by a user and then filter the current display
+  list for that string.
+
+- /LF60/: The application shall be able to display the details to any cable model in a list of cables.
+
 ## 3.3. Module Context
 
 The GUI module makes up the frontend of this web application, it communicates with the backend by using the
@@ -50,17 +64,29 @@ The GUI module makes up the frontend of this web application, it communicates wi
 
 # 4. Analysis
 
+The GUI should have the ability to both present all existing cables and display detailed information about a specific
+cable to the user. In order to do this, the application should be split into different pages that can be navigated
+between, one of these being a page to browse cables and the other a page to view and modify a specific cable.
+
+The pages must communicate to the backend using the [[REST API]], however they should not individually be concerned with
+the specifics of this. Therefore, a shared API service class is required to encapsulate the communication to the
+backend.
+
 # 5. Design
 
-routes
+The GUI is split into a page to browse existing cables and a page to view and edit specific cables. These pages are
+mapped to different paths within the URL.
 
-list page search filters
+The browsing page loads every cable and displays them in a grid of cards that contain basic information about the cable.
+It features a sidebar with options to search and filter these cables, which results in cables being hidden from this
+list. At the end of the list is an empty card for creating new cables.
 
-details button edit
+The cable editor page takes the ID of the desired cable as a parameter from the URL. If no ID is given, a new cable is
+created from a blank template instead. All properties are editable except the ID. The editor features buttons to cancel
+and to save the changes.
 
-create delete button
-
-api service
+Both pages communicate with the backend using a shared API service class, that provides methods that handle the HTTP
+requests and responses.
 
 ## 5.1. Risks
 

@@ -52,13 +52,12 @@ provide caex files to controller
 
 # 5. Design
 
-aml engine
+In order to serialize and deserialize AML files and AMLX containers, the AML serializer uses the library AML engine.
 
 ## 5.1. Risks
 
-external library
-
-caex format
+The AML serializer is built upon AML Engine, which is an external library. If this library is updated in the future, it
+may no longer be compatible with the application.
 
 In order to write AML files, the application must have permission to access these files, which may be prevented by
 the operating system. In this case, the application cannot fulfil its purpose.
