@@ -285,15 +285,7 @@ System testing is scheduled for a period of one week starting 2022-05-01 to 2022
 
 ![schedule](https://raw.githubusercontent.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/dev/PROJECT/STP/stp-schedule.png)
 
-# 8. Assumptions
-
-- Define test plan assumptions..
-
-# 9. Risks and Contingencies
-
-Define risks and contingencies.
-
-# 10. Who to Call List
+# 8. Who to Call List
 
 Please mail [zensieren-feurig-0j@icloud.com](mailto:zensieren-feurig-0j@icloud.com) for contact with the Test Manager who will forward your questions.
 
