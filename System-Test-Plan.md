@@ -287,7 +287,7 @@ System testing is scheduled for a period of one week starting 2022-05-01 to 2022
 
 # 8. Who to Call List
 
-Please mail [zensieren-feurig-0j@icloud.com](mailto:zensieren-feurig-0j@icloud.com) for contact with the Test Manager who will forward your questions.
+Please mail [the Test Manager](mailto:zensieren-feurig-0j@icloud.com) for contact with the Test Manager who will forward your questions.
 
-# 11.Appendices
+# 9.Appendices
 Based on [DoIT-TestPlan](https://doit.creighton.edu/sites/doit.creighton.edu/files/basic-page/file/DoIT-TestPlan-SystemPlan-Template.docx)
