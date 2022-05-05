@@ -63,10 +63,11 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 ### 4.1.1 
 
-| Input Description             | Expected Output                  |
+| Testcase ID:            | TC-001-001                  |
 |-------------------------------|----------------------------------|
-| User input data | Created/Amended file at location on disk not accessible to user |
-
+| Testcase Name: | Access front end on local machine |
+| Req.-ID:       | LF10 |
+| Description: | This test cases verifies that the application can run on a local machine |
 
 
 
