@@ -196,7 +196,7 @@ The controller manages incoming request and the conversation between the user an
 | Services                    | - Respond to the GUI requests <br>- Load requested files and other data <br>- Get AML data from AML serializer |
 | Interfaces                  | - Backend of the [[REST API]]<br>- Send information to logger<br>- Control operations in AML serializer        |
 | External Data               | ---                                                                                                            |
-| Storage Location            | CableWizardBackend/Controllers/                                                                                |
+| Storage Location            | Backend/Controllers/                                                                                           |
 | Module documentation        | [[MOD.002 Controller]]                                                                                         |
 
 ## 6.3. MOD.003 AML Serializer
@@ -209,7 +209,7 @@ and transfer that data to the controller.
 | System requirements covered | /LF10/, /LF40/, /LF60/, /LF70/, /LF80/                                        |
 | Services                    | - Convert cable information to file <br>- Provide structured AML packages     |
 | Interfaces                  | - Getting and setting AML data for Controller <br>- Logging events and errors |
-| External Data               | - AML files                                                                   |
+| External Data               | - AML files and AMLX containers                                               |
 | Storage Location            | Backend/AmlSerializer.cs                                                      |
 | Module documentation        | [[MOD.003 AML Serializer]]                                                    |
 
