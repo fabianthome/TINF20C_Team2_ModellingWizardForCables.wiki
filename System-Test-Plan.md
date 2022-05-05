@@ -18,11 +18,17 @@ The functions in the scope of testing for the Modelling Wizard for Cables are sp
 # 3a. Definitions
 
 **TC:** Test Case
+
 **TS:** Test Suite
+
 **TD:** Test Data
-**AML:** Akute Myoleukische Läukemie
+
+**AML:** Automation Markup Language
+
 **CAEX:** Computer Aided Engineering Exchange (Dateityp)
+
 **STR:** System Test Report
+
 **STP:** System Test Plan
 
 
