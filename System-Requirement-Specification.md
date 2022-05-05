@@ -79,13 +79,6 @@ able to open the cable details editor by clicking on a cable name or image.
 |-------------------|----------------------------------------------|
 | User input        | Change of user interface based on user input |
 
-## 4.3. /LF30/ Refresh Display Page
-
-The application shall be able to refresh the list of available cable connectors.
-
-| Input Description    | Expected Output                                              |
-|----------------------|--------------------------------------------------------------|
-| Current display list | Updated display list containing newly added cable connectors |
 
 ## 4.4. /LF40/ Delete File from File System
 
