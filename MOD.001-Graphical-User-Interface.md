@@ -50,7 +50,7 @@ requirements that involve direct user interaction. These requirements include:
 
 - /LF30/: The application shall be able to refresh the list of available cable connectors.
 
-- /LF40/: The application shall be capable of receiving a search string by a user and then filter the current display
+- /LF50/: The application shall be capable of receiving a search string by a user and then filter the current display
   list for that string.
 
 - /LF60/: The application shall be able to display the details to any cable model in a list of cables.
