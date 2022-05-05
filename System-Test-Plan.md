@@ -41,14 +41,14 @@ The functions in the scope of testing for the Modelling Wizard for Cables are sp
 
 | Req.-ID | Functionality | Priority | TS ID |
 |---------|---------------|----------|-------|
-| LF10:   | Allows for displaying the available cables as cable overview list | A | TS-001 |
-| LF20:   | Allows for navigating through the application by clicks on different areas | A | TS-001 |
-| LF30:   | Allows for filtering the display list by certain cable attributes | A | TS-001 |
-| LF40:   | Allows for deleting cables from the display list | B | TS-001 |
-| LF50:   | Allows for filtering the display list by cable name | A | TS-001 |
-| LF60:   | Allows for viewing cable details  | A | TS-001 |
-| LF70:   | Allows for saving edited cables | A | TS-001 |
-| LF80:   | Allows for exporting cables as CAEX 2.15 or CAEX 3.0 AML files | A | TS-001 |
+| LF10:   | Allows for displaying the available cables as cable overview list | A | TS-001, TS-002 |
+| LF20:   | Allows for navigating through the application by clicks on different areas | A | TS-002 |
+| LF30:   | Allows for filtering the display list by certain cable attributes | A | TS-002 |
+| LF40:   | Allows for deleting cables from the display list | B | TS-003 |
+| LF50:   | Allows for filtering the display list by cable name | A | TS-002 |
+| LF60:   | Allows for viewing cable details  | A | TS-002, TS-003 |
+| LF70:   | Allows for saving edited cables | A | TS-003 |
+| LF80:   | Allows for exporting cables as CAEX 2.15 or CAEX 3.0 AML files | A | TS-003 |
 
 # 3. Overall Strategy and Approach
 
