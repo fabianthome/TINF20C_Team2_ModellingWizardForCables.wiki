@@ -236,6 +236,12 @@ Test data requirements are drawn up based on the functional requirements that ar
 | 2    | Click on cable to be deleted | Cable details present themselves | 
 | 3    | Click on the delete button | Cable is deleted from disk and user is returned to display list. |
 
+**Testdata: TD-003-005**
+
+| Dataset | Cablename |
+|---------|--------------|
+| 1       | "BCC M313-M313-30-300-EX43T2-050"
+
 # 5. Defect Reporting
 
 ## 5.1 Defect Tracking
