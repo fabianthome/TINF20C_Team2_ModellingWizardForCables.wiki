@@ -3,7 +3,7 @@
 - [1. Purpose](#1-purpose)
 - [2. Product Environment](#2-product-environment)
 - [3. Use Cases](#3-use-cases)
-  * [3.1. <UC.001> New Cable Registration](#31--uc001--new-cable-registration)
+  * [3.1. <UC.001> New Cable Registration](#31-uc001-new-cable-registration)
   * [3.2 <UC.002> Lookup/Search of Cable Information](#32--uc002--lookup-search-of-cable-information)
   * [3.3 <UC.003> Download of Cable Information in AML format](#33--uc003--download-of-cable-information-in-aml-format)
 - [4. Product Requirements](#4-product-requirements)
