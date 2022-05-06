@@ -128,15 +128,18 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 3    | Input cable data | Cable data is shown in editable form to the user, cable is not yet saved. | Cable data is shown in editable form to the user, cable is not yet saved. |
 | 4    | Hit save button | Cable is saved and now available in the cable overview list. | Cable is saved and now available in the cable overview list. The resulting cable can be found below |
 
-| Dataset | Filename | Result |
-|---------|----------|--------|
-***TBD***
+| Dataset | Cable in overview? | Attributes connected with cable? | Result |
+|---------|--------------------|---------------------|--------|
+| 1 | Yes | Yes | PASS |
+| 2 | Yes | Yes | PASS |
+| 3 | Yes | Yes | PASS |
+| 4 | No | No | PASS |
 
 **Tester:** Leon Amtmann, Calvin Friedrich
 
 **Date:** 06.05.2022
 
-**Testcase Result:** PASS
+**Testcase Result:** FAIL
 ## 6.2 Results of \<TC-003-002\> (Edit details of existing cable with valid data)
 |**Testcase ID:**| TC-003-002 |
 |--|--|
