@@ -213,7 +213,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 1 | No | None | FAIL |
 | 2 | No | None | FAIL |
 
-The feature is not implemented and therefore can not be tested. Only the entire cable library can be downloaded can be disassembled into files as in [Testfiles/TC-003-002](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/PROJECT/STR/TC-003-002)
+The feature is not implemented and therefore can not be tested. Only the entire cable library can be downloaded and disassembled into files as in [Testfiles/TC-003-002](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/PROJECT/STR/TC-003-002)
 
 **Tester:** Leon Amtmann
 
