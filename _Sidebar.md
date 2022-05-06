@@ -1,5 +1,5 @@
 - [[System Requirement Specification]]
-- [[Software Architecture Specification]]
+- [[System Architecture Specification]]
 - Module Documentation
   - [[MOD.001 Graphical User Interface]]
   - [[MOD.002 Controller]]
