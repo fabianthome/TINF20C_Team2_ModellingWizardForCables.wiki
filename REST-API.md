@@ -86,6 +86,7 @@ JSON
   "connectors": [
     {
       "type": "M12A3PinFemale",
+      "path": "ConnectorLib_IEC61076/IEC61076-2/IEC61076-2-104/M8A/M8A3Pin",
       "pins": [
         {
           "type": "PinType",
@@ -106,6 +107,7 @@ JSON
     },
     {
       "type": "M12A3PinMale",
+      "path": "ConnectorLib_IEC61076/IEC61076-2/IEC61076-2-104/M8A/M8A3Pin",
       "pins": [
         {
           "type": "PinType",
