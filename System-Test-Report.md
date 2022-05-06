@@ -50,14 +50,14 @@ The System Test Report details the tests run and their results. Eventual unit te
 |--|--|
 |**Testcase Name:** | Filtering of displayed cables |
 |**Req.-ID:**| LF10 LF30 LF50 |
-|**Test Setup:** | See TD-002-001 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. |
 
 **Test Steps:**
 | Step | Action | Expected result | Actual result |
 |------|--------|-----------------|---------------|
 | 1    | Open front end | Display list presents itself | Display list presents itself |
 | 2    | Enter a string into the search bar | Display list narrows down to only show cables which names contain the search string. | see below for different test cases |
-| 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. | see below for different test cases |
+| 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. | See below for different test cases based on TD-002-001 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan)|
 
 | Dataset | Expected indices | Actual indices | Result |
 |---------|------------------|----------------|--------|
@@ -77,7 +77,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 |--|--|
 |**Testcase Name:** |Accessing cable details view by clicking on overview cable|
 |**Req.-ID:**| LF20 |
-|**Test Setup:** | not necessary |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. |
 
 **Test Steps:**
 | Step | Action | Expected result | Actual result |
@@ -96,7 +96,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 |--|--|
 |**Testcase Name:** | Accessing overview list by browser back button and GUI |
 |**Req.-ID:**| LF20 LF60 |
-|**Test Setup:** | Tested four times: Browser back button, Cancel Button, Save Button (save functionality tested in TC-003-002 and TC-003-003), Icon in top left corner |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. Tested four times: Browser back button, Cancel Button, Save Button (save functionality tested in TC-003-002 and TC-003-003), Icon in top left corner |
 
 **Test Steps:**
 | Step | Action | Expected result | Actual result |
