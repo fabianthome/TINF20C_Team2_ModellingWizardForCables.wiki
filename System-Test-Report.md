@@ -133,7 +133,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 1 | Yes | Yes | PASS |
 | 2 | Yes | Yes | PASS |
 | 3 | Yes | Yes | PASS |
-| 4 | No | No | PASS |
+| 4 | No | No | FAIL |
 
 **Tester:** Leon Amtmann, Calvin Friedrich
 
