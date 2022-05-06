@@ -125,3 +125,4 @@ modified. For freshly created cables a template AML file is used to specify the 
 
 # 7. Module Tests
 
+Due to the chosen software architecture, each controller calls the AML Serializer functions directly. Controllers are only responsible for wrapping the AML Serializer responses up into JSON objects. This is why testing the AML Serializer again is superfluous. All data input and processing is done by the superseding controllers, which have already been tested.
