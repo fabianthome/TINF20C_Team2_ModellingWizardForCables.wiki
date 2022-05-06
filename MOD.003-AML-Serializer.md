@@ -83,11 +83,23 @@ to following features:
 
 # 5. Design
 
-In order to serialize and deserialize AML files and AMLX containers, the AML serializer uses the library AML engine.
+In order to serialize and deserialize AML files and AMLX containers, the AML serializer uses the library
+[AMLEngine](https://github.com/AutomationML/AMLEngine2.1). Using this library, the module can access the cables
+contained in the CAEX documents, modify them and generate new ones.
+
+In order to be used by the controller module, the AML serializer module provides public methods to get, modify, create
+and delete cables, which make use of the AMLEngine library.
+
+| Method            | Description                              | Parameters              | Return-type         |
+|-------------------|------------------------------------------|-------------------------|---------------------|
+| GetProducts       | Provides a list of existing cables IDs.  | ---                     | IEnumerable<string> |
+| GetProductDetails | Gets the details of a cable by ID.       | id: string              | ProductDetails      |
+| DeleteProduct     | Deletes a cable by ID.                   | id: string              | void                |
+| CreateProduct     | Creates or overwrites an existing cable. | product: ProductDetails | void                |
 
 ## 5.1. Risks
 
-The AML serializer is built upon AML Engine, which is an external library. If this library is updated in the future, it
+The AML serializer is built upon AMLEngine, which is an external library. If this library is updated in the future, it
 may no longer be compatible with the application.
 
 In order to write AML files, the application must have permission to access these files, which may be prevented by the
