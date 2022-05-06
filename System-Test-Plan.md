@@ -304,7 +304,7 @@ The cables from TD-003-002 are used again, but this time the attributes are chan
 | Dataset | Used Cable File | Changed Attributes |
 |---------|--------------|------------|
 | 1 | BCC M314-M414-3E-304-PX0434-035 | Width: -15, Height: -20 |
-| 2 | BCC M313-M413-3E-300-PW3334-015 | Weight: Madagascar |
+| 2 | BCC M313-M413-3E-300-PW3334-015 | Weight: Madagaskar |
 | 3 | BCC M324-M414-3E-304-VX8434-100 | Name: Ketchup, Manufacturer: Heinz GmbH |
 
 ### 5.3.4 <TC-003-004>
