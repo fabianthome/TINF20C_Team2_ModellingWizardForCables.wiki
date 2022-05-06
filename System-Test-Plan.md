@@ -241,7 +241,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 **Testdata: TD-003-001**
 
-| Dataset | Cablename |           |
+| Dataset | Cablename | Attributes |
 |---------|--------------|------------|
 
 # TODO EVERYTHING DATA RELATED
@@ -263,6 +263,11 @@ Test data requirements are drawn up based on the functional requirements that ar
 | 3    | Click on attribute or specification list | List containing attributes or specifications opens | 
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Cable is saved and now available in the cable overview list. |
+
+**Testdata: TD-003-002**
+
+| Dataset | Used Cable File | Changed Attributes |
+|---------|--------------|------------|
 
 ### 5.3.3 <TC-003-003>
 
