@@ -216,7 +216,8 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Step | Action | Expected result |
 |------|--------|-----------------|
 | 1    | Open front end | Display list presents itself |
-| 2    | Click on browser back button or cancel button | Cable overview list is again presented to the user |
+| 2    | Open cable details view by clicking on a cable | Cable details are displayed |
+| 3    | Click on specified button | Cable overview list is again presented to the user |
 
 ## 5.3 Testsuite <TS-003: Cable Editing> 
 
