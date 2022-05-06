@@ -90,12 +90,12 @@ contained in the CAEX documents, modify them and generate new ones.
 In order to be used by the controller module, the AML serializer module provides public methods to get, modify, create
 and delete cables, which make use of the AMLEngine library.
 
-| Method            | Description                              | Parameters              | Return-type         |
-|-------------------|------------------------------------------|-------------------------|---------------------|
-| GetProducts       | Provides a list of existing cables IDs.  | ---                     | IEnumerable<string> |
-| GetProductDetails | Gets the details of a cable by ID.       | id: string              | ProductDetails      |
-| DeleteProduct     | Deletes a cable by ID.                   | id: string              | void                |
-| CreateProduct     | Creates or overwrites an existing cable. | product: ProductDetails | void                |
+| Method            | Description                              | Parameters              | Return-type          |
+|-------------------|------------------------------------------|-------------------------|----------------------|
+| GetProducts       | Provides a list of existing cables IDs.  | ---                     | IEnumerable\<string> |
+| GetProductDetails | Gets the details of a cable by ID.       | id: string              | ProductDetails       |
+| DeleteProduct     | Deletes a cable by ID.                   | id: string              | void                 |
+| CreateProduct     | Creates or overwrites an existing cable. | product: ProductDetails | void                 |
 
 ## 5.1. Risks
 
@@ -107,7 +107,21 @@ operating system. In this case, the application cannot fulfil its purpose.
 
 # 6. Implementation
 
-The AML serializer module is implemented in the AmlSerializer class.
+The AML serializer module is implemented in the AmlSerializer class. It is initiated with a workdir path, which by
+default is set to `data/`. It contains all AML files and AMLX containers to use. In addition, there is a template AML
+file to specify the format for the newly created cables.
+
+Each CAEXDocument contains a SystemUnitClassLib that can contain multiple product libraries which contain cables. These
+product libraries are structured in a hierarchy of SystemUnitClasses and therefore require a recursive search to find
+all contained cables, which can be identified by the SystemUnitClass' role attribute.
+
+For each discovered cable a CableDetails instance is created and the ID and product library is copied, as well as cable
+specific properties. Some of these properties, such as the wires and pins also require recursive searching due to
+potential differences in formatting between cables.
+
+The modification of cables works by mapping the CableDetails back to SystemUnitClasses for cables. The process for this
+is the exact reverse of loading cable data, with the format of the cable being specified by the cable that is being
+modified. For freshly created cables a template AML file is used to specify the exact format.
 
 # 7. Module Tests
 
