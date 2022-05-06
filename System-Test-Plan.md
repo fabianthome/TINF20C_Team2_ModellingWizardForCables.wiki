@@ -18,7 +18,6 @@
     + [4.5.1 Suspension Criteria](#451-suspension-criteria)
     + [4.5.2 Resumption Requirements](#452-resumption-requirements)
   * [4.6 Test Data](#46-test-data)
-  * [4.7 Test Equipment](#47-test-equipment)
 - [5. Execution Plan](#5-execution-plan)
   * [5.1 Testsuite <TS-001: Local installation>](#51-testsuite-ts-001-local-installation)
   * [5.2 Testsuite <TS-002: Overview and Navigation>](#52-testsuite-ts-002-overview-and-navigation)
@@ -138,10 +137,6 @@ Resumption of testing will be possible when the functionality that caused the su
 
 Test data requirements are drawn up based on the functional requirements that are due for testing. The [System Test Manager](https://github.com/LeonAmtmann) will identify test cases that can be grouped into test scenarios and detail the data required to complete the testing activities.
 
-# 4.7 Test Equipment
-
-Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gigabit ethernet internet connection or greater. 
-
 # 5. Execution Plan
 
 ## 5.1 Testsuite <TS-001: Local installation> 
@@ -158,7 +153,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 | Step | Action | Expected result |
 |------|--------|-----------------|
-| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list will present itself. |
+| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list is displayed. |
 
 
 ## 5.2 Testsuite <TS-002: Overview and Navigation> 
@@ -181,12 +176,17 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 **Testdata: TD-002-001**
 
+| Index | Cablename | Length |
+| 1 | BCC M415-M415-3A-312-PX0534-020 | 200 |
+| 2 | BCC M415-M415-3A-312-PX0534-035 | 350 |
+| 3 | BCC M313-M313-30-300-EX43T2-050 | 500 |
+
 | Dataset | Searchstring | Attributes |
 |---------|--------------|------------|
 | 1       | M41 | \<empty\> |
-| 2       | \<empty\> | Length: Minimum: 5 |
+| 2       | \<empty\> | Length: Minimum: 300 |
 | 3       | 🍆 | \<empty\> |
-| 4       | M41 | Length: Minimum: 5 |
+| 4       | M41 | Length: Minimum: 300 |
 
 ### 5.2.2 <TC-002-002>
 
@@ -216,7 +216,8 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | Step | Action | Expected result |
 |------|--------|-----------------|
 | 1    | Open front end | Display list presents itself |
-| 2    | Click on browser back button or cancel button | Cable overview list is again presented to the user |
+| 2    | Open cable details view by clicking on a cable | Cable details are displayed |
+| 3    | Click on specified button | Cable overview list is again presented to the user |
 
 ## 5.3 Testsuite <TS-003: Cable Editing> 
 
@@ -240,7 +241,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 **Testdata: TD-003-001**
 
-| Dataset | Cablename |           |
+| Dataset | Cablename | Attributes |
 |---------|--------------|------------|
 
 # TODO EVERYTHING DATA RELATED
@@ -263,6 +264,11 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Cable is saved and now available in the cable overview list. |
 
+**Testdata: TD-003-002**
+
+| Dataset | Used Cable File | Changed Attributes |
+|---------|--------------|------------|
+
 ### 5.3.3 <TC-003-003>
 
 | Testcase ID:            | TC-003-003                  |
@@ -280,6 +286,14 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 | 3    | Click on attribute or specification list | List containing attributes or specifications opens | 
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. |
+
+**Testdata: TD-003-002**
+
+| Dataset | Used Cable File | Changed Attributes |
+|---------|--------------|------------|
+| 1 | tbd | tbd |
+| 2 | tbd | tbd |
+| 3 | tbd | tbd |
 
 ### 5.3.4 <TC-003-004>
 
