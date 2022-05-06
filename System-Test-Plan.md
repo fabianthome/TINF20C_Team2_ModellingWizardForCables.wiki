@@ -242,7 +242,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 **Testdata: TD-003-001**
 
-Is based on the cables by the manufacturer Balluff GmbH. The cable names given below reference the underlying cable models, which are tried to recreate using the Cable Wizard
+Based on the cables by the manufacturer Balluff GmbH. The cable names given below reference the underlying cable models, which are tried to recreate using the Cable Wizard
 
 | Dataset | Cablename | altered Attributes |
 |---------|--------------|------------|
@@ -250,8 +250,6 @@ Is based on the cables by the manufacturer Balluff GmbH. The cable names given b
 | 2 | none | all values 0 |
 | 3 | BCC M314-M414-3E-304-PX0434-035 | none |
 | 4 | BCC M425-M314-3F-304-VX44T2-010 | Height: \<empty\> |
-
-# TODO EVERYTHING DATA RELATED
 
 ### 5.3.2 <TC-003-002>
 
@@ -273,8 +271,13 @@ Is based on the cables by the manufacturer Balluff GmbH. The cable names given b
 
 **Testdata: TD-003-002**
 
-| Dataset | Used Cable File | Changed Attributes |
-|---------|--------------|------------|
+Based on the cables by the manufacturer Balluff GmbH. The cable names given below reference the underlying cable models, which were recreated using the Cable Wizard. The finished cables have then been altered by the listed attribute(s).
+
+| Dataset | Cablename | Changed Attributes |
+|---------|-----------|--------------------|
+| 1 | BCC M314-M414-3E-304-PX0434-035 | Width: 10, Height: 10 |
+| 2 | BCC M313-M413-3E-300-PW3334-015 | Weight: 20 |
+| 3 | BCC xxx | Manufacturer: LAPP Kabel |
 
 ### 5.3.3 <TC-003-003>
 
@@ -294,13 +297,15 @@ Is based on the cables by the manufacturer Balluff GmbH. The cable names given b
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. |
 
-**Testdata: TD-003-002**
+**Testdata: TD-003-003**
+
+The cables from TD-003-002 are used again, but this time the attributes are changed to an invalid value.
 
 | Dataset | Used Cable File | Changed Attributes |
 |---------|--------------|------------|
-| 1 | tbd | tbd |
-| 2 | tbd | tbd |
-| 3 | tbd | tbd |
+| 1 | BCC M314-M414-3E-304-PX0434-035 | Width: -15, Height: -20 |
+| 2 | BCC M313-M413-3E-300-PW3334-015 | Weight: Madagascar |
+| 3 | BCC xxx | Name: Ketchup, Manufacturer: Heinz GmbH |
 
 ### 5.3.4 <TC-003-004>
 
