@@ -242,8 +242,14 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 **Testdata: TD-003-001**
 
-| Dataset | Cablename | Attributes |
+Is based on the cables by the manufacturer Balluff GmbH. The cable names given below reference the underlying cable models, which are tried to recreate using the Cable Wizard
+
+| Dataset | Cablename | altered Attributes |
 |---------|--------------|------------|
+| 1 | none | all values default |
+| 2 | none | all values 0 |
+| 3 | BCC M314-M414-3E-304-PX0434-035 | none |
+| 4 | BCC M425-M314-3F-304-VX44T2-010 | Height: \<empty\> |
 
 # TODO EVERYTHING DATA RELATED
 
