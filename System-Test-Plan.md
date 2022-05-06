@@ -158,7 +158,7 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 | Step | Action | Expected result |
 |------|--------|-----------------|
-| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list will present itself. |
+| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list is displayed. |
 
 
 ## 5.2 Testsuite <TS-002: Overview and Navigation> 
