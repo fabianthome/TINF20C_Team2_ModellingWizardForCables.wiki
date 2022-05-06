@@ -22,7 +22,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 | Ref.-ID | Product Number | Product Name | 
 |---------|----------------|--------------|
-| 1       |  V 1.0         | Modelling Wizard for Cables |
+| 1       |  V 0.9 (Commit e04822c) | Modelling Wizard for Cables |
 
 # 4. Results of Testsuite \<TS-001: Local installation\> 
 ## 4.1 Results of \<TC-001-001\> Access front end on local machine
