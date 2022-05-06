@@ -351,7 +351,7 @@ The cables from TD-003-002 are used again, but this time the attributes are chan
 
 | Dataset | Cablename |
 |---------|--------------|
-| 1       | "BCC M313-M313-30-300-EX43T2-050"
+| 1       | "BCC M313-M313-30-300-EX43T2-050" |
 
 # 6. Defect Reporting
 
