@@ -177,6 +177,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 **Testdata: TD-002-001**
 
 | Index | Cablename | Length |
+|-------|-----------|--------|
 | 1 | BCC M415-M415-3A-312-PX0534-020 | 200 |
 | 2 | BCC M415-M415-3A-312-PX0534-035 | 350 |
 | 3 | BCC M313-M313-30-300-EX43T2-050 | 500 |
