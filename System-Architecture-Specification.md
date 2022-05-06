@@ -300,58 +300,58 @@ An approximate overview of the data model can be found in the [SRS](https://gith
 }
 ```
 
-## 7.1. Persistence
+## 7.2. Persistence
 
 The application does not require storing data between sessions. The data required for possible connectors and cable
 attributes is read but never modified by the application. The files containing this data can be manually edited to
 change the product range.
 
-## 7.2. User Interface
+## 7.3. User Interface
 
 The graphical user interface (GUI) is the interface between user and program logic. The user can use this GUI to select
 from connector types and cable properties and then download the product data in the form of an AML file.
 
-## 7.3. Ergonomics
+## 7.4. Ergonomics
 
 It is important for an ergonomic GUI to be intuitive, and the user experience as appealing as possible. This includes
 making sure that the GUI is visually appealing and that it is designed in such a way that the user intuitively
 understands how to use it.
 
-## 7.4. Communication with other IT-Systems
+## 7.5. Communication with other IT-Systems
 
 The software currently does not require communication with external IT-Systems. Developers can integrate the application
 into other websites.
 
-## 7.5. Deployment
+## 7.6. Deployment
 
 To deploy the frontend, the content of production build directory must be moved to a web server. Because these files are
 static, they can be hosted on any web server capable of serving files, such as Node.js or .NET.
 
 To deploy the backend, a production build must be generated and the executable simply has to be launched.
 
-## 7.6. Data Validation
+## 7.7. Data Validation
 
 Data validation is guaranteed by only providing the user valid cable properties to choose from.
 
-## 7.7. Exception Handling
+## 7.8. Exception Handling
 
 If unexpected exceptions arise, its stack trace will be written out in order to allow finding and resolving the issue in
 future builds.
 
-## 7.8. Logging
+## 7.9. Logging
 
 The application generates log files while running. These logs contain relevant information about occurring events within
 the application combined with timestamps.
 
-## 7.9. Internationalisation
+## 7.10. Internationalisation
 
 The language used within the GUI as well as the manual and readme files is english. Other languages are not supported.
 
-## 7.10. Testability
+## 7.11. Testability
 
 The software is composed of different modules. These modules are tested separately. The system tests the system test
 plan will provide more information, and the system test report will contain the results.
 
-## 7.11. Availability
+## 7.12. Availability
 
 The software is only distributed on GitHub.
