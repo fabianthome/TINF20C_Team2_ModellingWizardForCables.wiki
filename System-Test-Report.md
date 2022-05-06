@@ -183,11 +183,11 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 4    | Enter test data into the field | Field now contains edited data | Field now contains edited data |
 | 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. | For results based on TD-003-003 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
 
-| Dataset | Error Message? | Result |
-|---------|----------------|--------|
-| 1       | No | FAIL |
-| 2       | No | FAIL |
-| 3       | No | FAIL |
+| Dataset | Error Message? | Side Effects | Result |
+|---------|----------------|--------------|--------|
+| 1       | No | None | FAIL |
+| 2       | No | Change is rejected, but without error message | FAIL |
+| 3       | No | New cable is created due to name change, all changes are made in this new cable | FAIL |
 
 **Tester:** Leon Amtmann
 
