@@ -158,9 +158,9 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 | Dataset | Resulting cable file | Result |
 |---------|----------------------|--------|
-| 1       | firstcable.aml       | PASS   |
-***TBD***
-
+| 1       | BCC M314-M414-3E-304-PX0434-035.aml | PASS |
+| 2       | BCC M313-M413-3E-300-PW3334-015.aml | PASS |
+| 3       | BCC_M324-M414-3E-304-VX8434-100.aml | PASS |
 
 **Tester:** Leon Amtmann, Calvin Friedrich
 
@@ -234,7 +234,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 | Dataset | Deleted in backend? | Shown in Overview? | Result |
 |---------|---------------------|--------------------|--------|
-| 1 | Yes | Yes | PASS |
+| 1 | Yes | No | PASS |
 
 **Tester:** Leon Amtmann
 
