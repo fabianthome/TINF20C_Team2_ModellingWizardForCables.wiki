@@ -206,7 +206,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 3    | Click on the download button for specified CAEX version | Cable is downloaded to user machine | Cable is downloaded to user machine, for resulting files, based on TD-003-004 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
 
 | Dataset | Download on click? | Resulting File | Result |
-|--------.|--------------------|----------------|--------|
+|---------|--------------------|----------------|--------|
 | 1 | Yes | \<filename\> | PASS |
 | 2 | Yes | \<filename\> | PASS |
 
@@ -230,6 +230,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 3    | Click on the delete button | Cable is deleted from disk and user is returned to display list. | Cable is deleted from disk and user is returned to display list, for test cases, based on TD-003-005 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
 
 | Dataset | Deleted in backend? | Shown in Overview? | Result |
+|---------|---------------------|--------------------|--------|
 | 1 | Yes | Yes | PASS |
 
 **Tester:** Leon Amtmann
