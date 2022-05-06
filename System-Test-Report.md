@@ -146,7 +146,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 **Test Steps:**
 | Step | Action | Expected result | Actual Result |
-|------|--------|-----------------|
+|------|--------|-----------------|---------------|
 | 1    | Open front end | Display list presents itself | Display list presents itself |
 | 2    | Click on cable to be edited | Cable details present themselves | Cable details present themselves |
 | 3    | Click on attribute or specification list | List containing attributes or specifications opens | List containing attributes or specifications opens | 
@@ -173,7 +173,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 **Test Steps:**
 | Step | Action | Expected result | Actual Result |
-|------|--------|-----------------|
+|------|--------|-----------------|---------------|
 | 1    | Open front end | Display list presents itself | Display list presents itself |
 | 2    | Click on cable to be edited | Cable details present themselves | Cable details present themselves |
 | 3    | Click on attribute or specification list | List containing attributes or specifications opens | List containing attributes or specifications opens | 
@@ -226,7 +226,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 |------|--------|-----------------|---------------|
 | 1    | Open front end | Display list presents itself | Display list presents itself |
 | 2    | Click on cable to be downloaded | Cable details present themselves | Cable details present themselves |
-| 3    | 3    | Click on the delete button | Cable is deleted from disk and user is returned to display list. |
+| 3    | Click on the delete button | Cable is deleted from disk and user is returned to display list. |
 Cable is deleted from disk and user is returned to display list, for test cases, based on TD-003-005 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
 
 | Dataset | Deleted in backend? | Shown in Overview? | Result |
