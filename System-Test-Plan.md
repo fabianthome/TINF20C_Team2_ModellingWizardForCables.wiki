@@ -153,7 +153,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 | Step | Action | Expected result |
 |------|--------|-----------------|
-| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list is displayed. |
+| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:5000/). | The front end cable display list is displayed. |
 
 
 ## 5.2 Testsuite <TS-002: Overview and Navigation> 
