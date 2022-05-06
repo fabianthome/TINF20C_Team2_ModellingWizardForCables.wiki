@@ -287,6 +287,14 @@ Test data requirements are drawn up based on the functional requirements that ar
 | 4    | Enter test data into the field | Field now contains edited data | 
 | 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. |
 
+**Testdata: TD-003-002**
+
+| Dataset | Used Cable File | Changed Attributes |
+|---------|--------------|------------|
+| 1 | tbd | tbd |
+| 2 | tbd | tbd |
+| 3 | tbd | tbd |
+
 ### 5.3.4 <TC-003-004>
 
 | Testcase ID:            | TC-003-004                  |
