@@ -277,7 +277,7 @@ Based on the cables by the manufacturer Balluff GmbH. The cable names given belo
 |---------|-----------|--------------------|
 | 1 | BCC M314-M414-3E-304-PX0434-035 | Width: 10, Height: 10 |
 | 2 | BCC M313-M413-3E-300-PW3334-015 | Weight: 20 |
-| 3 | BCC xxx | Manufacturer: LAPP Kabel |
+| 3 | BCC M324-M414-3E-304-VX8434-100 | Manufacturer: LAPP Kabel |
 
 ### 5.3.3 <TC-003-003>
 
@@ -305,7 +305,7 @@ The cables from TD-003-002 are used again, but this time the attributes are chan
 |---------|--------------|------------|
 | 1 | BCC M314-M414-3E-304-PX0434-035 | Width: -15, Height: -20 |
 | 2 | BCC M313-M413-3E-300-PW3334-015 | Weight: Madagascar |
-| 3 | BCC xxx | Name: Ketchup, Manufacturer: Heinz GmbH |
+| 3 | BCC M324-M414-3E-304-VX8434-100 | Name: Ketchup, Manufacturer: Heinz GmbH |
 
 ### 5.3.4 <TC-003-004>
 
