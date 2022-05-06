@@ -142,6 +142,28 @@ namely `ProductDetails`, `ProductAttributes`, `ProductConnector` and `ProductPin
 
 For more information about the JSON-schemata and the specific endpoints visit the [[REST API]]-documentation.
 
-# 7. Module Tests
+# 7. Module Test
+## 7.1. Component Testplan
+ 
 
-tbd
+
+
+|**Test-ID**|**Feature ID**|**Test Specification**|
+|:-:|-|-|
+|TS-001|LF70| This test is done from a black-box-view. This test verifies that the CreateProduct() method works correctly. |
+|TS-002|LF40 |This test is done from a black-box-view. This test verifies that the DeleteProduct() method works correctly. |
+|TS-003|LF60| This test is done from a black-box-view. This test verifies that GetPossibleConnectors() works correctly. |
+|TS-004|LF60 |This test is done from a black-box-view. This test verifies that the GetProductDetails() works correctly.|
+|TS-005|LF10| This test is done from a black-box-view. This test verifies that the GetProducts() works correctly. |
+
+
+## 7.2. Component Testreport
+|**Test-ID**|**Pass/Fail**|It failed: Test Observation |Date|Tester|
+|:-:|-|:-:|:-:|:-:|
+|TS-001|PASS||2022-05-06|Leon Amtmann |
+|TS-002|PASS||2022-05-06|Leon Amtmann |
+|TS-003|PASS||2022-05-06|Leon Amtmann |
+|TS-004|PASS||2022-05-06|Leon Amtmann |
+|TS-005|PASS||2022-05-06|Leon Amtmann |
+|TS-006|PASS||2022-05-06|Leon Amtmann |
+|TS-007|PASS||2022-05-06|Leon Amtmann |
