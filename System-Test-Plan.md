@@ -18,7 +18,6 @@
     + [4.5.1 Suspension Criteria](#451-suspension-criteria)
     + [4.5.2 Resumption Requirements](#452-resumption-requirements)
   * [4.6 Test Data](#46-test-data)
-  * [4.7 Test Equipment](#47-test-equipment)
 - [5. Execution Plan](#5-execution-plan)
   * [5.1 Testsuite <TS-001: Local installation>](#51-testsuite-ts-001-local-installation)
   * [5.2 Testsuite <TS-002: Overview and Navigation>](#52-testsuite-ts-002-overview-and-navigation)
@@ -138,10 +137,6 @@ Resumption of testing will be possible when the functionality that caused the su
 
 Test data requirements are drawn up based on the functional requirements that are due for testing. The [System Test Manager](https://github.com/LeonAmtmann) will identify test cases that can be grouped into test scenarios and detail the data required to complete the testing activities.
 
-# 4.7 Test Equipment
-
-Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gigabit ethernet internet connection or greater. 
-
 # 5. Execution Plan
 
 ## 5.1 Testsuite <TS-001: Local installation> 
@@ -181,12 +176,17 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 **Testdata: TD-002-001**
 
+| Index | Cablename | Length |
+| 1 | BCC M415-M415-3A-312-PX0534-020 | 200 |
+| 2 | BCC M415-M415-3A-312-PX0534-035 | 350 |
+| 3 | BCC M313-M313-30-300-EX43T2-050 | 500 |
+
 | Dataset | Searchstring | Attributes |
 |---------|--------------|------------|
 | 1       | M41 | \<empty\> |
-| 2       | \<empty\> | Length: Minimum: 5 |
+| 2       | \<empty\> | Length: Minimum: 300 |
 | 3       | 🍆 | \<empty\> |
-| 4       | M41 | Length: Minimum: 5 |
+| 4       | M41 | Length: Minimum: 300 |
 
 ### 5.2.2 <TC-002-002>
 
