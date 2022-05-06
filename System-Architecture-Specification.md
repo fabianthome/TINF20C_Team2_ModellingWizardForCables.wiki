@@ -17,17 +17,18 @@
     * [6.3. MOD.003 AML Serializer](#63-mod003-aml-serializer)
     * [6.4. MOD.004 Logger](#64-mod004-logger)
 - [7. Technical Concepts](#7-technical-concepts)
-    * [7.1. Persistence](#71-persistence)
-    * [7.2. User Interface](#72-user-interface)
-    * [7.3. Ergonomics](#73-ergonomics)
-    * [7.4. Communication with other IT-Systems](#74-communication-with-other-it-systems)
-    * [7.5. Deployment](#75-deployment)
-    * [7.6. Data Validation](#76-data-validation)
-    * [7.7. Exception Handling](#77-exception-handling)
-    * [7.8. Logging](#78-logging)
-    * [7.9. Internationalisation](#79-internationalisation)
-    * [7.10. Testability](#710-testability)
-    * [7.11. Availability](#711-availability)
+    * [7.1. Data model](#71-data-model)
+    * [7.2. Persistence](#72-persistence)
+    * [7.3. User Interface](#73-user-interface)
+    * [7.4. Ergonomics](#74-ergonomics)
+    * [7.5. Communication with other IT-Systems](#75-communication-with-other-it-systems)
+    * [7.6. Deployment](#76-deployment)
+    * [7.7. Data Validation](#77-data-validation)
+    * [7.8. Exception Handling](#78-exception-handling)
+    * [7.9. Logging](#79-logging)
+    * [7.10. Internationalisation](#710-internationalisation)
+    * [7.11. Testability](#711-testability)
+    * [7.12. Availability](#712-availability)
 
 # 1. Introduction
 
@@ -227,6 +228,77 @@ information will help the users to understand the converting process and achieve
 | Module documentation        | [[MOD.004 Logger]]                                                          |
 
 # 7. Technical Concepts
+
+## 7.1. Data model
+
+An approximate overview of the data model can be found in the [SRS](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirements-Specification/). Considering the aspects that are necessary a JSON model has been created that is usable to communicate between frontend and backend. The model looks as follows:
+
+
+```json
+{
+  "id": "a9c79bdb-81d4-4098-9eb8-bebb796d2842",
+  "name": "BCC M313-M313-30-300-EX43T2-050",
+  "library": "ProductLibrary_BALLUFF",
+  "attributes": {
+    "manufacturer": "Balluff GmbH",
+    "manufacturerUri": "www.balluff.com",
+    "deviceClass": "Double-Ended Cordsets",
+    "model": "BCC M313-M313-30-300-EX43T2-050",
+    "productCode": "BCC051J",
+    "ipCode": "IP67",
+    "material": "Zinc",
+    "length": 224,
+    "width": 68,
+    "height": 38,
+    "weight": 695,
+    "temperatureMin": -5,
+    "temperatureMax": 70
+  },
+  "wires": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "connectors": [
+    {
+      "type": "M12A3PinFemale",
+      "path": "ConnectorLib_IEC61076/IEC61076-2/IEC61076-2-104/M8A/M8A3Pin",
+      "pins": [
+        {
+          "name": "1",
+          "connectedWire": "C1"
+        },
+        {
+          "name": "2",
+          "connectedWire": "C2"
+        },
+        {
+          "name": "3",
+          "connectedWire": "C3"
+        }
+      ]
+    },
+    {
+      "type": "M12A3PinMale",
+      "path": "ConnectorLib_IEC61076/IEC61076-2/IEC61076-2-104/M8A/M8A3Pin",
+      "pins": [
+        {
+          "name": "1",
+          "connectedWire": "C1"
+        },
+        {
+          "name": "2",
+          "connectedWire": "C2"
+        },
+        {
+          "name": "3",
+          "connectedWire": "C3"
+        }
+      ]
+    }
+  ]
+}
+```
 
 ## 7.1. Persistence
 
