@@ -231,7 +231,7 @@ information will help the users to understand the converting process and achieve
 
 ## 7.1. Data model
 
-An approximate overview of the data model can be found in the [SRS](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirements-Specification/). Considering the aspects that are necessary a JSON model has been created that is usable to communicate between frontend and backend. The model looks as follows:
+An approximate overview of the data model can be found in the [SRS](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Requirement-Specification). Considering the aspects that are necessary a JSON model has been created that is usable to communicate between frontend and backend. The model looks as follows:
 
 
 ```json
