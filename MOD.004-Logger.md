@@ -102,4 +102,4 @@ case the application crashes.
 
 # 7. Module Tests
 
-tbd
+Logger functionality is not implemented nor required yet. Tests are postponed.
