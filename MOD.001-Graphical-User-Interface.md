@@ -142,4 +142,4 @@ the `app/models/` directory.
 
 # 7. Module Tests
 
-tbd
+Automated Unit Test cases are not possible because there is interaction with a user necessary. Instead, this module is also covered by test in the [System Test Report](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Report).
