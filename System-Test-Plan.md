@@ -202,7 +202,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 | Step | Action | Expected result |
 |------|--------|-----------------|
 | 1    | Open front end | Display list presents itself |
-| 2    | Click on cable name or image | Cable details are presented to the user |
+| 2    | Click on cable name | Cable details are presented to the user |
 
 ### 5.2.3 <TC-002-003>
 
@@ -242,7 +242,7 @@ Test data requirements are drawn up based on the functional requirements that ar
 
 **Testdata: TD-003-001**
 
-Based on the cables by the manufacturer Balluff GmbH. The cable names given below reference the underlying cable models, which are tried to recreate using the Cable Wizard
+Based on the cables by the manufacturer Balluff GmbH. The cable names given below reference the underlying cable models, which are recreated using the Cable Wizard
 
 | Dataset | Cablename | altered Attributes |
 |---------|--------------|------------|
