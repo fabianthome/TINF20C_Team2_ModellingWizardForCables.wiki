@@ -40,16 +40,16 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 **Tester:** Leon Amtmann
 
-**Date:** 06-05-2022
+**Date:** 06.05.2022
 
 **Testcase Result:** PASS
 
-# 6. Results of Testsuite  \<TS-002: Overview and Navigation\>
-## 6.1 Results of \<TC-002-001\> (Filtering of displayed cables)
+# 5. Results of Testsuite  \<TS-002: Overview and Navigation\>
+## 5.1 Results of \<TC-002-001\> (Filtering of displayed cables)
 |**Testcase ID:**| TC-002-001 |
 |--|--|
 |**Testcase Name:** | Filtering of displayed cables |
-|**Req.-ID:**| LF10 LF 30 LF50|
+|**Req.-ID:**| LF10 LF30 LF50 |
 |**Test Setup:** | See TD-002-001 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) |
 
 **Test Steps:**
@@ -59,12 +59,12 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 2    | Enter a string into the search bar | Display list narrows down to only show cables which names contain the search string. | see below for different test cases |
 | 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. | see below for different test cases |
 
-| Dataset | Expected indices | Actual indices |
-|---------|------------------|----------------|
-| 1       | 1, 2 | 1, 2 |
-| 2       | 2, 3 | 2, 3 |
-| 3       | \<empty\> | \<empty\> |
-| 4       | 2 | 2 |
+| Dataset | Expected indices | Actual indices | Result |
+|---------|------------------|----------------|--------|
+| 1       | 1, 2 | 1, 2 | PASS |
+| 2       | 2, 3 | 2, 3 | PASS |
+| 3       | \<empty\> | \<empty\> | PASS |
+| 4       | 2 | 2 | PASS |
 
 **Tester:** Leon Amtmann, Calvin Friedrich
 
@@ -72,65 +72,99 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 **Testcase Result:** PASS
 
-## 6.2 Results of \<TC-002-002\> (Converting without output flag)
+## 5.2 Results of \<TC-002-002\> (Accessing cable details view by clicking on overview cable)
 |**Testcase ID:**| TC-002-002 |
 |--|--|
-|**Testcase Name:** |Converting without output flag|
-|**Req.-ID:**| LF60|
-|**Test Setup:** | The Balluff-BNI_IOL_355_S02_Z013-20170315-IODD1.1.xml is used as test file.|
+|**Testcase Name:** |Accessing cable details view by clicking on overview cable|
+|**Req.-ID:**| LF20 |
+|**Test Setup:** | not necessary |
 
 **Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual result**|
-|:-:|-|-|-|
-|1|Install the DD2AML tool and open the CLI by typing cmd in the windows search.| The DD2AML tool is installed on the system. The CLI is open.|The DD2AML tool is installed on the system. The CLI is open.|
-|2|Run the DD2AML CLI with valid input flag, for example: dd2aml –input /filePathTo/Balluff-BNI_IOL_355_S02_Z013-20170315-IODD1.1.xml -v 2|The conversion is executed successfully. Since no output path is given, the output file is saved in the file path of the input file.|The output file will be saved in the input directory without further inquiry. If an output file with the same name already exists, the system will first ask whether it is allowed to overwrite it.|
+| Step | Action | Expected result | Actual result |
+|------|--------|-----------------|---------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Click on cable name or image | Cable details are presented to the user | Cable details are presented to the user |
 
-**Tester:** Antonia Wermerskirch
+**Tester:** Leon Amtmann
 
-**Date:** 04.05.2020
+**Date:** 06.05.2022
 
 **Testcase Result:** PASS
 
+## 5.3 Results of \<TC-002-003\> (Accessing cable details view by clicking on overview cable)
+|**Testcase ID:**| TC-002-003 |
+|--|--|
+|**Testcase Name:** | Accessing overview list by browser back button and GUI |
+|**Req.-ID:**| LF20 LF60 |
+|**Test Setup:** | Tested four times: Browser back button, Cancel Button, Save Button (save functionality tested in TC-003-002 and TC-003-003), Icon in top left corner |
 
-# 7. Results of Testsuite \<TS-003: Graphical User Interface\>
-## 7.1 Results of \<TC-003-001\> (GUI Input field verification)
+**Test Steps:**
+| Step | Action | Expected result | Actual result |
+|------|--------|-----------------|---------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself
+| 2    | Open cable details view by clicking on a cable | Cable details are displayed | Cable details are displayed |
+| 3    | Click on specified button | Cable overview list is again presented to the user | see below for different executions |
+
+| Button | Effect | Result |
+|--------|--------|--------|
+| Browser back button | Cable overview list is again presented to the user | PASS |
+| Cancel button | Cable overview list is again presented to the user | PASS |
+| Save button | Cable overview list is again presented to the user | PASS |
+| Icon | Cable overview list is again presented to the user | PASS |
+
+# 6. Results of Testsuite \<TS-003: Cable Editing\>
+## 6.1 Results of \<TC-003-001\> (Create new cable based on user specified input)
 |**Testcase ID:**| TC-003-001 |
 |--|--|
-|**Testcase Name:** | GUI Input field verification |
-|**Req.-ID:**| LF70, LF90|
-|**Test Setup:** | The DD2AML software should be downloaded and ready to run the setup for installation.|
+|**Testcase Name:** | Create new cable based on user specified input |
+|**Req.-ID:**| LF70 |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. |
 
 **Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual Result**|
-|:-:|-|-|-|
-|1|Install the DD2AML Software and open the GUI.|The software is installed and the GUI window opens.|With installed DD2AML Software the GUI window opens.|
-|2|Try to start the conversion by pressing the “Convert” button at the bottom center.|Conversion not possible, because "Convert" button stays deactivated.|It is not possible to start the conversation by clicking "Convert" while the input field is empty.|
+| Step | Action | Expected result | Actual result |
+|------|--------|-----------------|---------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Click on add button | Cable editor is presented to the user | Cable editor is presented to the user |
+| 3    | Input cable data | Cable data is shown in editable form to the user, cable is not yet saved. | Cable data is shown in editable form to the user, cable is not yet saved. |
+| 4    | Hit save button | Cable is saved and now available in the cable overview list. | Cable is saved and now available in the cable overview list. The resulting cable can be found below |
 
-**Tester:** Antonia Wermerskirch
+| Dataset | Filename | Result |
+|---------|----------|--------|
+***TBD***
 
-**Date:** 04.05.2020
+**Tester:** Leon Amtmann, Calvin Friedrich
+
+**Date:** 06.05.2022
 
 **Testcase Result:** PASS
-## 7.2 Results of \<TC-003-002\> (GUI Input file selection via file explorer)
+## 6.2 Results of \<TC-003-002\> (Edit details of existing cable with valid data)
 |**Testcase ID:**| TC-003-002 |
 |--|--|
-|**Testcase Name:** | GUI Input file selection via file explorer |
-|**Req.-ID:**| LF70, LF90|
-|**Test Setup:** | The DD2AML software should be downloaded and ready to run the setup for installation.|
+|**Testcase Name:** | Edit details of existing cable with valid data |
+|**Req.-ID:**| LF60, LF70 |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. At least one valid cable should exist, else at least one needs to be created. |
 
 **Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual Result**|
-|:-:|-|-|-|
-|1|Install the DD2AML Software and open the GUI.|The software is installed and the GUI window opens.|With installed DD2AML Software the GUI window opens.|
-|2|Click on the "..." button at the end of the input text field.|CThe file explorer opens in a new window.|By clicking on "..." the file explorer opens.|
-|3|Click on "Files" in the lower right corner directly above the buttons for open and cancel|A drop-down menu opens showing that only file suffix with .xml or .cspp are allowed.| The drop-down list shows that only files with .xml or .cspp as suffix are allowed. To be exact, it shows: Files (*.xml;*.cspp)|
+| Step | Action | Expected result | Actual Result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Click on cable to be edited | Cable details present themselves | Cable details present themselves |
+| 3    | Click on attribute or specification list | List containing attributes or specifications opens | List containing attributes or specifications opens | 
+| 4    | Enter test data into the field | Field now contains edited data | Field now contains edited data |
+| 5    | Hit save button | Cable is saved and now available in the cable overview list. | For resulting files, based on TD-003-002 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
+
+| Dataset | Resulting cable file | Result |
+|---------|----------------------|--------|
+| 1       | firstcable.aml       | PASS   |
+***TBD***
+
 
 **Tester:** Antonia Wermerskirch
 
 **Date:** 04.05.2020
 
 **Testcase Result:** PASS
-## 7.3 Results of \<TC-003-003\> (GUI Input file selection via drag and drop)
+## 6.3 Results of \<TC-003-003\> (GUI Input file selection via drag and drop)
 |**Testcase ID:**| TC-003-003 |
 |--|--|
 |**Testcase Name:** | GUI Input file selection via drag and drop |
@@ -148,7 +182,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 **Date:** 04.05.2020
 
 **Testcase Result:** PASS
-## 7.4 Results of \<TC-003-004\> (GUI Output file path generation)
+## 6.4 Results of \<TC-003-004\> (GUI Output file path generation)
 |**Testcase ID:**| TC-003-004 |
 |--|--|
 |**Testcase Name:** | GUI Output file path generation |
@@ -167,4 +201,4 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 **Testcase Result:** PASS
 
-# 8. References
+# 7. References
