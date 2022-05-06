@@ -23,24 +23,20 @@ The System Test Report details the tests run and their results. Eventual unit te
 | Ref.-ID | Product Number | Product Name | 
 |---------|----------------|--------------|
 | 1       |  V 1.0         | Modelling Wizard for Cables |
-
-# 4. Test Equipment
-
-Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gigabit ethernet internet connection or greater. 
  
-# 5. Results of Testsuite \<TS-001: Local installation\> 
-## 5.1 Results of \<TC-001-001\> Access front end on local machine
+# 4. Results of Testsuite \<TS-001: Local installation\> 
+## 4.1 Results of \<TC-001-001\> Access front end on local machine
 |**Testcase ID:**| TC-001-001 |
 |--|--|
-|**Testcase Name:** | File Validation with valid input file |
-|**Req.-ID:**| LF20, LF10, LF30, LF40, LF50, LF100|
-|**Test Setup:** | The Balluff-BNI_IOL_355_S02_Z013-20170315-IODD1.1.xml is used as test file.|
+|**Testcase Name:** | Access front end on local machine |
+|**Req.-ID:**| LF10 |
+|**Test Setup:** | Install the wizard following the steps in the [Installation Guide](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables#installation-and-usage) |
 
 **Test Steps:**
 
 | Step | Action | Expected result | Actual Result |
 |------|--------|-----------------|---------------|
-| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list is displayed. | 
+| 1    | Execute the front end and back end and open the front end webpage at [localhost](http://localhost:4200/). | The front end cable display list is displayed. | The front end cable display list is displayed. |
 
 **Tester:** Leon Amtmann
 
@@ -48,45 +44,30 @@ Any x86 computer with at least 16GB of RAM and 8 CPU cores with a symmetrical gi
 
 **Testcase Result:** PASS
 
-## 5.2  Results of \<TC-001-002\> (File Validation with invalid input file)
-
-|**Testcase ID:**| TC-001-001 |
-|--|--|
-|**Testcase Name:** | File Validation with valid input file |
-|**Req.-ID:**| LF20, LF80, LF100|
-|**Test Setup:** | The BrokenBalluff-BNI_IOL_355_S02_Z013-20170315-IODD1.1.xml is used as test file.|
-
-**Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual result**|
-|:-:|-|-|-|
-|1|Install the DD2AML tool and open the CLI by typing cmd in the windows search.| The DD2AML tool is installed on the system. The CLI is open.|The DD2AML tool is installed on the system. The CLI is open.|
-|2|Select a valid input file for the validation, for example: dd2aml –input /filePathTo/BrokenBalluff-BNI_IOL_355_S02_Z013-20170315-IODD1.1.xml -v 2|The conversion is aborted after the failed validation.|The conversion is terminated with an error message. |
-|3|Then open the logs of the CLI. These can be found under: C:\Users\USERNAME\ AppData\Local\DD2AML\ Logs\CLI |After replacing the USERNAME tag with the real username, the CLI folder with all logs opens. The most recent log is opened.| After navigating to the CLI log folder, the latest log can be opened.|
-|4|Look at the first error message in the logs.| The error message can be found approximately in the 5th line. Detailed information about the error, as well as line details are given.| The error message was found in the 5th line. In the test case it contains the following: The 'Feature' start tag on line 31 position 8 does not match the end tag of 'Features'. Line 33, position 9.|
-
-**Tester:** Antonia Wermerskirch
-
-**Date:** 07.05.2020
-
-**Testcase Result:** PASS
-
-# 6. Results of Testsuite Testsuite \<TS-002: Command Line Interface\>
-## 6.1 Results of \<TC-002-001\> (View CLI help text)
+# 6. Results of Testsuite  \<TS-002: Overview and Navigation\>
+## 6.1 Results of \<TC-002-001\> (Filtering of displayed cables)
 |**Testcase ID:**| TC-002-001 |
 |--|--|
-|**Testcase Name:** | View CLI help text |
-|**Req.-ID:**| LF60|
-|**Test Setup:** | The Balluff-BNI_IOL_355_S02_Z013-20170315-IODD1.1.xml is used as test file.|
+|**Testcase Name:** | Filtering of displayed cables |
+|**Req.-ID:**| LF10 LF 30 LF50|
+|**Test Setup:** | See TD-002-001 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) |
 
 **Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual result**|
-|:-:|-|-|-|
-|1|Install the DD2AML tool and open the CLI by typing cmd in the windows search.| The DD2AML tool is installed on the system. The CLI is open.|The DD2AML tool is installed on the system. The CLI is open.|
-|2|Run the DD2AML CLI with valid arguments and use the help flag. |Regardless of the other valid arguments, only "--help" is executed and a help text is displayed, showing all possible functions.|As long as --help is included in the transfer parameters, the help text is displayed, which gives information about all possible transfer parameters.|
+| Step | Action | Expected result | Actual result |
+|------|--------|-----------------|---------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Enter a string into the search bar | Display list narrows down to only show cables which names contain the search string. | see below for different test cases |
+| 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. | see below for different test cases |
 
-**Tester:** Antonia Wermerskirch
+| Dataset | Expected indices | Actual indices |
+| 1       | 1, 2 | 1, 2 |
+| 2       | 2, 3 | 2, 3 |
+| 3       | \<empty\> | \<empty\> |
+| 4       | 2 | 2 |
 
-**Date:** 04.05.2020
+**Tester:** Leon Amtmann, Calvin Friedrich
+
+**Date:** 06.05.2022
 
 **Testcase Result:** PASS
 
