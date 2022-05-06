@@ -159,45 +159,82 @@ The System Test Report details the tests run and their results. Eventual unit te
 ***TBD***
 
 
-**Tester:** Antonia Wermerskirch
+**Tester:** Leon Amtmann, Calvin Friedrich
 
-**Date:** 04.05.2020
+**Date:** 06.05.2022
 
 **Testcase Result:** PASS
-## 6.3 Results of \<TC-003-003\> (GUI Input file selection via drag and drop)
+## 6.3 Results of \<TC-003-003\> (Edit details of existing cable with invalid data)
 |**Testcase ID:**| TC-003-003 |
 |--|--|
-|**Testcase Name:** | GUI Input file selection via drag and drop |
-|**Req.-ID:**| LF70, LF90|
-|**Test Setup:** | The DD2AML software should be downloaded and ready to run the setup for installation.|
+|**Testcase Name:** | Edit details of existing cable with invalid data |
+|**Req.-ID:**| LF60, LF70 |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. At least one valid cable should exist, else at least one needs to be created. |
 
 **Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual Result**|
-|:-:|-|-|-|
-|1|Install the DD2AML Software and open the GUI.|The software is installed and the GUI window opens.|With installed DD2AML Software the GUI window opens.|
-|2|Open the file explorer and select any file. Drag the selected file and drop it into the GUI input text field.| If the selected file has a valid file suffix, its absolute file path will appear in the input field. If it has an invalid suffix, it is not possible to drop the file into the input field.| If a suffix is allowed, the file can be placed in the input field, then the absolute file path of the file is in the input field. For each invalid suffix, the mouse pointer changes to a no-drop symbol, when the file is dragged into the input field and it is not possible to drop the file.|
+| Step | Action | Expected result | Actual Result |
+|------|--------|-----------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Click on cable to be edited | Cable details present themselves | Cable details present themselves |
+| 3    | Click on attribute or specification list | List containing attributes or specifications opens | List containing attributes or specifications opens | 
+| 4    | Enter test data into the field | Field now contains edited data | Field now contains edited data |
+| 5    | Hit save button | Error message is presented to the user informing them that the provided information is invalid. | For results based on TD-003-003 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
 
-**Tester:** Antonia Wermerskirch
+| Dataset | Error Message? | Result |
+|---------|----------------|--------|
+| 1       | NO | PASS |
+| 2       | NO | FAIL |
+| 3       | NO | FAIL |
 
-**Date:** 04.05.2020
+**Tester:** Leon Amtmann
 
-**Testcase Result:** PASS
-## 6.4 Results of \<TC-003-004\> (GUI Output file path generation)
+**Date:** 06.05.2022
+
+**Testcase Result:** FAIL
+## 6.4 Results of \<TC-003-004\> (Export cable as AML)
 |**Testcase ID:**| TC-003-004 |
 |--|--|
-|**Testcase Name:** | GUI Output file path generation |
-|**Req.-ID:**| LF70, LF90|
-|**Test Setup:** | The DD2AML software should be downloaded and ready to run the setup for installation. Example files from GSD, IODD and CSP+ must be available.|
+|**Testcase Name:** | Export cable as AML |
+|**Req.-ID:**| LF80 |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. At least one valid cable should exist, else at least one needs to be created. |
 
 **Test Steps:**
-|**Step**|**Action**|**Expected result**|**Actual Result**|
-|:-:|-|-|-|
-|1|Install the DD2AML Software and open the GUI.|The software is installed and the GUI window opens.|With installed DD2AML Software the GUI window opens.|
-|2|Select a valid file of IODD, CSP+ or GSD format in the Input text box.| As soon as the file including file path is in the input field, an output file is suggested for the same directory. The output file has the suffix .amlx and does not have the file format of the input file in its name.|For an IODD file, "-IODD1.1" is removed from the file name. For a CSP+ file, only the extension .cspp is replaced by .amlx. With the GSD file "GSD-" is removed from the name. The output file with the file path of the input file is displayed in the output text field.|
+| Step | Action | Expected result | Actual result |
+|------|--------|-----------------|---------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Click on cable to be downloaded | Cable details present themselves | Cable details present themselves |
+| 3    | Click on the download button for specified CAEX version | Cable is downloaded to user machine | Cable is downloaded to user machine, for resulting files, based on TD-003-004 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
 
-**Tester:** Antonia Wermerskirch
+| Dataset | Download on click? | Resulting File | Result |
+| 1 | Yes | \<filename\> | PASS |
+| 2 | Yes | \<filename\> | PASS |
 
-**Date:** 04.05.2020
+**Tester:** Leon Amtmann
+
+**Date:** 06.05.2022
+
+**Testcase Result:** PASS
+## 6.5 Results of \<TC-003-005\> (Remove entire cable)
+|**Testcase ID:**| TC-003-005 |
+|--|--|
+|**Testcase Name:** | Remove entire cable |
+|**Req.-ID:**| LF40 |
+|**Test Setup:** | The application should be run locally or the wizard should be used via the website. At least one valid cable should exist, else at least one needs to be created. |
+
+**Test Steps:**
+| Step | Action | Expected result | Actual result |
+|------|--------|-----------------|---------------|
+| 1    | Open front end | Display list presents itself | Display list presents itself |
+| 2    | Click on cable to be downloaded | Cable details present themselves | Cable details present themselves |
+| 3    | 3    | Click on the delete button | Cable is deleted from disk and user is returned to display list. |
+Cable is deleted from disk and user is returned to display list, for test cases, based on TD-003-005 in the [STP](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/wiki/System-Test-Plan) see below |
+
+| Dataset | Deleted in backend? | Shown in Overview? | Result |
+| 1 | Yes | Yes | PASS |
+
+**Tester:** Leon Amtmann
+
+**Date:** 06.05.2022
 
 **Testcase Result:** PASS
 
