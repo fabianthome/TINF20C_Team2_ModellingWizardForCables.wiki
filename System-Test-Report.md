@@ -187,7 +187,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 |---------|----------------|--------------|--------|
 | 1       | No | None | FAIL |
 | 2       | No | Change is rejected, but without error message | FAIL |
-| 3       | No | New cable is created due to name change, all changes are made in this new cable | FAIL |
+| 3       | No | Change is accepted, but affected fields are set empty | FAIL |
 
 **Tester:** Leon Amtmann
 
