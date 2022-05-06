@@ -3,12 +3,12 @@
 - [1. Scope](#1-scope)
 - [2. Abbreviations](#2-abbreviations)
 - [3. Module Requirements](#3-module-requirements)
-  * [3.1. User View](#31-user-view)
-  * [3.2. Requirements](#32-requirements)
-  * [3.3. Module Context](#33-module-context)
+    * [3.1. User View](#31-user-view)
+    * [3.2. Requirements](#32-requirements)
+    * [3.3. Module Context](#33-module-context)
 - [4. Analysis](#4-analysis)
 - [5. Design](#5-design)
-  * [5.1. Risks](#51-risks)
+    * [5.1. Risks](#51-risks)
 - [6. Implementation](#6-implementation)
 - [7. Module Tests](#7-module-tests)
 
@@ -34,8 +34,19 @@ integration manual for the module.
 
 ## 3.1. User View
 
-The aml serializer module is an essential module to the application as it writes and reads AML files and AMLX
+The AML serializer module is an essential module to the application as it writes and reads AML files and AMLX
 containers.
+
+The AML serializer module should implement the following aspects:
+
+1. Load cable data from AML files and AMLX containers.
+2. Provide interfaces to get and edit cable data.
+3. Modify cable data in AML files and AMLX containers and create new ones.
+
+## 3.2. Requirements
+
+The AML module implements the product requirements that require the serialization and deserialization of AML data. These
+requirements include:
 
 - /LF10/: The application must be able to present the user with a listing of currently available cables.
 
@@ -49,11 +60,6 @@ containers.
 - /LF80/: The application shall be able to convert a cable model to AML compliant format and export it for user
   download.
 
-## 3.2. Requirements
-
-The AML module implements the product requirements that require the serialization and deserialization of AML data. These
-requirements include:
-
 ## 3.3. Module Context
 
 The AML serializer module mainly communicates with the controller module, as the controller module uses it to handle
@@ -66,8 +72,14 @@ The AML serializer module also writes important information and potential error 
 
 # 4. Analysis
 
-load aml and amlx map aml to simplified models and back provide models to controller create custom aml and save provide
-caex files to controller
+The AML serializer is responsible for all interactions with AML files and AMLX containers. Therefore, it has to provide
+to following features:
+
+- Read CAEX documents from AML files and AMLX containers.
+- Translate between CAEX document data to custom models.
+- Provide data using these models to the controller.
+- Change existing CAEX documents and create new ones.
+- Insert CAEX documents back into AML files or AMLX containers.
 
 # 5. Design
 
