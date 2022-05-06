@@ -60,6 +60,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 | 3    | Enter an attribute value in the appropriate field below the search bar and choose whether cables where the attribute is unknown should be shown | Display list further narrows down to only show cables which also fit the attributes provided. | see below for different test cases |
 
 | Dataset | Expected indices | Actual indices |
+|---------|------------------|----------------|
 | 1       | 1, 2 | 1, 2 |
 | 2       | 2, 3 | 2, 3 |
 | 3       | \<empty\> | \<empty\> |
