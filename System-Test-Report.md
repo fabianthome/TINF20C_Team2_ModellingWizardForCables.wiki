@@ -210,8 +210,10 @@ The System Test Report details the tests run and their results. Eventual unit te
 
 | Dataset | Download on click? | Resulting File | Result |
 |---------|--------------------|----------------|--------|
-| 1 | Yes | \<filename\> | PASS |
-| 2 | Yes | \<filename\> | PASS |
+| 1 | No | None | FAIL |
+| 2 | No | None | FAIL |
+
+The feature is not implemented and therefore can not be tested. Only the entire cable library can be downloaded which results in files as in [Testfiles/TC-003-002](https://github.com/fabianthome/TINF20C_Team2_ModellingWizardForCables/PROJECT/STR/TC-003-002)
 
 **Tester:** Leon Amtmann
 
