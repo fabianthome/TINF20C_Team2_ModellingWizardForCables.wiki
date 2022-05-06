@@ -1,4 +1,4 @@
-### Table of contents
+# Index
 
 - [1. Introduction](#1-introduction)
     * [1.1. Glossary](#11-glossary)
