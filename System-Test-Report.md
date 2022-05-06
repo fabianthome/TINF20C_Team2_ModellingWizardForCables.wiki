@@ -101,7 +101,7 @@ The System Test Report details the tests run and their results. Eventual unit te
 | Step | Action | Expected result | Actual result |
 |------|--------|-----------------|---------------|
 | 1    | Open front end | Display list presents itself | Display list presents itself |
-| 2    | Click on cable name or image | Cable details are presented to the user | Cable details are presented to the user |
+| 2    | Click on cable name | Cable details are presented to the user | Cable details are presented to the user |
 
 **Tester:** Leon Amtmann
 
